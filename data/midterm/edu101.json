@@ -1,0 +1,1361 @@
+{
+  "course": "EDU101 - Foundations of Education (Virtual University)",
+  "exam_type": "Midterm Exam Preparation (Lectures 1-18, Quizzes 1 & 2)",
+  "total_raw_extracted": 93,
+  "total_unique_mcqs": 81,
+  "sources": [
+    {
+      "video_id": "GPi92_7FKh4",
+      "url": "https://www.youtube.com/watch?v=GPi92_7FKh4",
+      "title": "EDU101 Quiz No 1 Solution Spring 2026",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 10
+    },
+    {
+      "video_id": "JCziCsHqCuc",
+      "url": "https://www.youtube.com/watch?v=JCziCsHqCuc",
+      "title": "EDU101 - Foundations of Education (Quiz No. 1) 6-May-26",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 10
+    },
+    {
+      "video_id": "tSE_pt0KTZY",
+      "url": "https://www.youtube.com/watch?v=tSE_pt0KTZY",
+      "title": "EDU101 Important MCQ'S | EDU101 Quiz No 01 | EDU101 Quiz Solution",
+      "status": "extracted_from_transcript",
+      "raw_mcqs_count": 8
+    },
+    {
+      "video_id": "WiNiYspJR7w",
+      "url": "https://www.youtube.com/watch?v=WiNiYspJR7w",
+      "title": "Foundations of Education (EDU 101) | Quiz No 02 | Virtual University | Spring Semester 2026",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 10
+    },
+    {
+      "video_id": "iqVDt3nTnZM",
+      "url": "https://www.youtube.com/watch?v=iqVDt3nTnZM",
+      "title": "edu 101 quiz 2 solution fall 2025",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 10
+    },
+    {
+      "video_id": "RKV7oXR-4LM",
+      "url": "https://www.youtube.com/watch?v=RKV7oXR-4LM&t=10s",
+      "title": "EDU101 LECTURE 1 18 40+ MCQ'S FOR MIDTERM PREPARATION",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 45
+    }
+  ],
+  "mcqs": [
+    {
+      "id": 1,
+      "source_video_ids": [
+        "GPi92_7FKh4"
+      ],
+      "question": "Which of the following would an essentialist teacher at the elementary level consider most appropriate?",
+      "options": [
+        "History",
+        "Fine arts",
+        "Interdisciplinary Science classes",
+        "Creative play time"
+      ],
+      "correct_answer": "History",
+      "video_answer_verified": true,
+      "explanation": "Essentialism emphasizes core academic subjects such as reading, writing, mathematics, and history rather than unstructured play or electives, especially at the elementary level."
+    },
+    {
+      "id": 2,
+      "source_video_ids": [
+        "GPi92_7FKh4"
+      ],
+      "question": "Behavior of a student is the product of:",
+      "options": [
+        "neither A nor B",
+        "hereditary traits",
+        "both A and B",
+        "environmental traits"
+      ],
+      "correct_answer": "both A and B",
+      "video_answer_verified": true,
+      "verification_note": "In the VULMS quiz interface, 'both A and B' refers to both hereditary traits and environmental traits.",
+      "explanation": "Human behavior and development result from the interaction of both inherited biological traits (heredity) and external surroundings/experiences (environment)."
+    },
+    {
+      "id": 3,
+      "source_video_ids": [
+        "GPi92_7FKh4"
+      ],
+      "question": "The behaviour of a child is the product of:",
+      "options": [
+        "environmental factors",
+        "hereditary traits and environmental factors",
+        "none of the above",
+        "hereditary traits only"
+      ],
+      "correct_answer": "hereditary traits and environmental factors",
+      "video_answer_verified": true,
+      "explanation": "A child's behavior is shaped jointly by genetic inheritance (hereditary traits) and upbringing, culture, and surroundings (environmental factors)."
+    },
+    {
+      "id": 4,
+      "source_video_ids": [
+        "GPi92_7FKh4",
+        "tSE_pt0KTZY"
+      ],
+      "question": "What is the need to teach Philosophy of Education?",
+      "options": [
+        "Different ways of teaching and learning",
+        "Different systems of education exist in different countries",
+        "All students are not alike",
+        "Different philosophies express varying points of view on aspects of education"
+      ],
+      "correct_answer": "Different philosophies express varying points of view on aspects of education",
+      "video_answer_verified": true,
+      "explanation": "Because different philosophical schools (Idealism, Realism, Pragmatism, etc.) hold distinct views on aims, curriculum, and methods, studying philosophy of education helps teachers understand and adopt coherent practices."
+    },
+    {
+      "id": 5,
+      "source_video_ids": [
+        "GPi92_7FKh4"
+      ],
+      "question": "Progressivism believes that education comes from the experience of the:",
+      "options": [
+        "principal",
+        "child",
+        "teacher",
+        "society"
+      ],
+      "correct_answer": "child",
+      "video_answer_verified": false,
+      "verification_note": "The video initially selected 'child' (00:37-00:49) before an accidental click on 'principal' at 00:50 right before advancing.",
+      "explanation": "Progressivism (championed by John Dewey) is a learner-centered philosophy holding that meaningful education grows directly out of the child's own active experiences and interests."
+    },
+    {
+      "id": 6,
+      "source_video_ids": [
+        "GPi92_7FKh4"
+      ],
+      "question": "What is the main focus of the Essentialism educational philosophy?",
+      "options": [
+        "Encouraging complete freedom in curriculum design",
+        "Teaching through games and informal activities",
+        "Emphasizing a common core of basic knowledge and skills needed for responsible citizenship",
+        "Promoting only vocational training for students"
+      ],
+      "correct_answer": "Emphasizing a common core of basic knowledge and skills needed for responsible citizenship",
+      "video_answer_verified": true,
+      "explanation": "Essentialism stresses teaching a structured common core of essential academic knowledge, intellectual discipline, and civic skills required to become a productive, responsible citizen."
+    },
+    {
+      "id": 7,
+      "source_video_ids": [
+        "GPi92_7FKh4"
+      ],
+      "question": "The aims of education of any system are:",
+      "options": [
+        "flexible",
+        "partly permanent and partly temporary",
+        "temporary",
+        "permanent"
+      ],
+      "correct_answer": "partly permanent and partly temporary",
+      "video_answer_verified": true,
+      "explanation": "Educational aims contain permanent elements rooted in enduring human and ideological values, alongside temporary elements that adapt to changing societal and technological needs."
+    },
+    {
+      "id": 8,
+      "source_video_ids": [
+        "GPi92_7FKh4"
+      ],
+      "question": "World of physical object is ultimate reality is basic concept of this ideology:",
+      "options": [
+        "Pragmatism",
+        "Idealism",
+        "Realism",
+        "All of theses"
+      ],
+      "correct_answer": "Realism",
+      "video_answer_verified": false,
+      "verification_note": "The video incorrectly selected 'Idealism'. Idealism holds that mind/ideas are ultimate reality, whereas Realism holds that the physical world is ultimate reality.",
+      "explanation": "Realism (founded by Aristotle) asserts that the physical, material world exists independently of the human mind and constitutes ultimate reality."
+    },
+    {
+      "id": 9,
+      "source_video_ids": [
+        "GPi92_7FKh4",
+        "RKV7oXR-4LM"
+      ],
+      "question": "Which branch of philosophy deals with knowledge, its structure, method and validity?",
+      "options": [
+        "Logic",
+        "Aesthetics",
+        "Epistemology",
+        "Metaphysics"
+      ],
+      "correct_answer": "Epistemology",
+      "video_answer_verified": true,
+      "explanation": "Epistemology is the philosophical study of knowledge—examining its nature, sources, structure, methods of acquisition, and criteria for validity."
+    },
+    {
+      "id": 10,
+      "source_video_ids": [
+        "GPi92_7FKh4"
+      ],
+      "question": "'A framework for thinking about educational issues and a guide for professional practice' best describes which of the following?",
+      "options": [
+        "An axiology of education",
+        "An epistemology of education",
+        "An ontology of education",
+        "A philosophy of education"
+      ],
+      "correct_answer": "A philosophy of education",
+      "video_answer_verified": true,
+      "explanation": "A philosophy of education integrates ontology, epistemology, and axiology into a coherent framework for analyzing educational issues and guiding teaching practice."
+    },
+    {
+      "id": 11,
+      "source_video_ids": [
+        "JCziCsHqCuc",
+        "RKV7oXR-4LM"
+      ],
+      "question": "Islamic education provides the opportunities of education to:",
+      "options": [
+        "particular members of society",
+        "all members of society",
+        "influential members of society",
+        "the elite class of society"
+      ],
+      "correct_answer": "all members of society",
+      "video_answer_verified": true,
+      "explanation": "In Islam, seeking knowledge is an obligation upon every Muslim regardless of gender, wealth, or social rank, extending educational opportunity to all members of society."
+    },
+    {
+      "id": 12,
+      "source_video_ids": [
+        "JCziCsHqCuc",
+        "RKV7oXR-4LM"
+      ],
+      "question": "On what depend the values of an educational experience in the eyes of the idealist?",
+      "options": [
+        "Whether or not it preserves accepted traditions",
+        "Whether or not the student has been properly motivated",
+        "The manner in which it affects future experience",
+        "The extent to which it satisfies student desires"
+      ],
+      "correct_answer": "The manner in which it affects future experience",
+      "video_answer_verified": true,
+      "verification_note": "Both videos mark 'The manner in which it affects future experience' per the standard VU EDU101 quiz bank key (though some study guides also note 'Whether or not it preserves accepted traditions').",
+      "explanation": "In the EDU101 quiz bank, an educational experience's value is judged by how constructively it shapes and enriches future intellectual and moral experience."
+    },
+    {
+      "id": 13,
+      "source_video_ids": [
+        "JCziCsHqCuc",
+        "tSE_pt0KTZY"
+      ],
+      "question": "Philosophy is tied to education to answer which of the following questions?",
+      "options": [
+        "What is right and wrong?",
+        "What is truth and how do we teach it?",
+        "All of the above",
+        "How does teaching reflect one's beliefs about truth and values?"
+      ],
+      "correct_answer": "All of the above",
+      "video_answer_verified": true,
+      "explanation": "Educational philosophy addresses ethics (right and wrong), epistemology (truth and how it is taught), and personal values in teaching practice."
+    },
+    {
+      "id": 14,
+      "source_video_ids": [
+        "JCziCsHqCuc",
+        "RKV7oXR-4LM"
+      ],
+      "question": "According to the philosophy pragmatist the curriculum should be:",
+      "options": [
+        "Teacher centered",
+        "Learner centered",
+        "Content centered",
+        "Skill based"
+      ],
+      "correct_answer": "Learner centered",
+      "video_answer_verified": true,
+      "explanation": "Pragmatism emphasizes active learning, problem-solving, and student interests, making the curriculum learner-centered rather than strictly subject- or teacher-centered."
+    },
+    {
+      "id": 15,
+      "source_video_ids": [
+        "JCziCsHqCuc"
+      ],
+      "question": "Which school of philosophy of education advocates the project method of teaching?",
+      "options": [
+        "Idealism",
+        "Naturalism",
+        "Pragmatism",
+        "Realism"
+      ],
+      "correct_answer": "Pragmatism",
+      "video_answer_verified": true,
+      "explanation": "The Project Method (developed by W.H. Kilpatrick from John Dewey's philosophy) stems directly from Pragmatism's emphasis on learning by doing and solving real-world problems."
+    },
+    {
+      "id": 16,
+      "source_video_ids": [
+        "JCziCsHqCuc"
+      ],
+      "question": "According to the Islamic perspective, all are aims of education EXCEPT:",
+      "options": [
+        "To teach students to do good, respectful and noble deeds",
+        "To educate the soul to be refined and perfect",
+        "To make them able to serve the nation",
+        "To inculcate a noble character"
+      ],
+      "correct_answer": "To make them able to serve the nation",
+      "video_answer_verified": true,
+      "explanation": "Islamic education focuses on spiritual purification of the soul, noble character (akhlaq), and righteous deeds before God and humanity, rather than secular nationalism."
+    },
+    {
+      "id": 17,
+      "source_video_ids": [
+        "JCziCsHqCuc"
+      ],
+      "question": "Plato and Socrates both are originators of which philosophy?",
+      "options": [
+        "Idealism",
+        "Pragmatism",
+        "None of these",
+        "Realism"
+      ],
+      "correct_answer": "Idealism",
+      "video_answer_verified": true,
+      "explanation": "Socrates and his student Plato laid the foundational doctrines of Idealism, asserting that eternal ideas and universal truths are the highest reality."
+    },
+    {
+      "id": 18,
+      "source_video_ids": [
+        "JCziCsHqCuc",
+        "RKV7oXR-4LM"
+      ],
+      "question": "Which method of instruction is focused in Idealism?",
+      "options": [
+        "Demonstrating method",
+        "Dialectic method",
+        "Experimental method",
+        "Diagnostic method"
+      ],
+      "correct_answer": "Dialectic method",
+      "video_answer_verified": false,
+      "verification_note": "Correctly selected as 'Dialectic method' in video JCziCsHqCuc, whereas the PDF in video RKV7oXR-4LM mistakenly highlighted 'Diagnostic method'.",
+      "explanation": "Idealism relies on the dialectic (Socratic) method—structured questioning, dialogue, and critical reasoning—to draw out innate truth and universal ideas."
+    },
+    {
+      "id": 19,
+      "source_video_ids": [
+        "JCziCsHqCuc"
+      ],
+      "question": "Progressive education is most closely associated with:",
+      "options": [
+        "Idealism",
+        "Essentialism",
+        "Realism",
+        "Pragmatism"
+      ],
+      "correct_answer": "Pragmatism",
+      "video_answer_verified": true,
+      "explanation": "Progressive education (led by John Dewey) is the direct educational application of Pragmatism, emphasizing experiential learning, democracy, and problem-solving."
+    },
+    {
+      "id": 20,
+      "source_video_ids": [
+        "JCziCsHqCuc"
+      ],
+      "question": "What does the term 'Tabula Rasa' mean in the context of education?",
+      "options": [
+        "A blank slate ready to be shaped by experience and learning",
+        "A mind full of inherited knowledge",
+        "A method of memorization",
+        "A traditional approach to teaching religion"
+      ],
+      "correct_answer": "A blank slate ready to be shaped by experience and learning",
+      "video_answer_verified": true,
+      "explanation": "Introduced by empiricist philosopher John Locke, 'Tabula Rasa' means a blank slate—the view that humans are born without innate ideas and acquire knowledge through sensory experience."
+    },
+    {
+      "id": 21,
+      "source_video_ids": [
+        "tSE_pt0KTZY"
+      ],
+      "question": "Teamwork is a key feature of which school?",
+      "options": [
+        "Humanistic school"
+      ],
+      "correct_answer": "Humanistic school",
+      "video_answer_verified": true,
+      "verification_note": "Extracted from spoken narration; distractors were not read aloud in the video.",
+      "explanation": "The Humanistic school emphasizes collaboration, interpersonal relationships, group cooperation, and mutual respect among learners."
+    },
+    {
+      "id": 22,
+      "source_video_ids": [
+        "tSE_pt0KTZY"
+      ],
+      "question": "What is the behavior and conduct of the teacher for students?",
+      "options": [
+        "A role model for students"
+      ],
+      "correct_answer": "A role model for students",
+      "video_answer_verified": true,
+      "verification_note": "Extracted from spoken narration; distractors were not read aloud in the video.",
+      "explanation": "In EDU101, a teacher's ethical conduct, attitude, and behavior directly influence student character, making the teacher a primary role model."
+    },
+    {
+      "id": 23,
+      "source_video_ids": [
+        "tSE_pt0KTZY"
+      ],
+      "question": "Which philosophy proposes that learning progresses from experience to hypothesis?",
+      "options": [
+        "Reconstructionism"
+      ],
+      "correct_answer": "Reconstructionism",
+      "video_answer_verified": true,
+      "verification_note": "Extracted from spoken narration; distractors were not read aloud in the video.",
+      "explanation": "Reconstructionism (building on Pragmatism) holds that learners analyze real-world social experiences to formulate and test hypotheses for improving society."
+    },
+    {
+      "id": 24,
+      "source_video_ids": [
+        "tSE_pt0KTZY"
+      ],
+      "question": "According to the concept of Perennialism in education, which two concepts go together?",
+      "options": [
+        "Knowledge and power"
+      ],
+      "correct_answer": "Knowledge and power",
+      "video_answer_verified": true,
+      "verification_note": "Extracted from spoken narration; distractors were not read aloud in the video.",
+      "explanation": "In educational philosophy, knowledge and power operate together because mastering enduring knowledge confers intellectual agency and authority."
+    },
+    {
+      "id": 25,
+      "source_video_ids": [
+        "tSE_pt0KTZY"
+      ],
+      "question": "Every system of education is based on:",
+      "options": [
+        "Ideology of nation",
+        "Social development",
+        "Intellectual development",
+        "Skill development"
+      ],
+      "correct_answer": "Ideology of nation",
+      "video_answer_verified": true,
+      "explanation": "A nation's ideology defines its fundamental beliefs, values, and goals, which determine the aims, curriculum, and policies of its education system."
+    },
+    {
+      "id": 26,
+      "source_video_ids": [
+        "tSE_pt0KTZY"
+      ],
+      "question": "What is the role of the teacher according to believers of Realism?",
+      "options": [
+        "Active and skill competent",
+        "Passive",
+        "Active and content competent",
+        "All of these"
+      ],
+      "correct_answer": "Active and content competent",
+      "video_answer_verified": true,
+      "explanation": "Realism prioritizes objective knowledge of the physical world and structured disciplines, requiring the teacher to be active and thoroughly competent in subject content."
+    },
+    {
+      "id": 27,
+      "source_video_ids": [
+        "WiNiYspJR7w"
+      ],
+      "question": "The strength of a connection depends on:",
+      "options": [
+        "intensity",
+        "frequency",
+        "duration",
+        "all of the above"
+      ],
+      "correct_answer": "all of the above",
+      "video_answer_verified": true,
+      "explanation": "In connectionism and behaviorist learning theory, the strength of a stimulus-response bond increases with the intensity, frequency, and duration of the pairing."
+    },
+    {
+      "id": 28,
+      "source_video_ids": [
+        "WiNiYspJR7w"
+      ],
+      "question": "According to Bandura, aggressive behaviors can be learned from:",
+      "options": [
+        "playing certain types of video games",
+        "watching adults fight",
+        "all of the above",
+        "viewing violent movies"
+      ],
+      "correct_answer": "all of the above",
+      "video_answer_verified": true,
+      "explanation": "Albert Bandura's Social Learning Theory (and Bobo doll studies) shows that aggression is learned via observation of both live models (adults fighting) and symbolic media models (violent movies and video games)."
+    },
+    {
+      "id": 29,
+      "source_video_ids": [
+        "WiNiYspJR7w",
+        "RKV7oXR-4LM"
+      ],
+      "question": "Rehman feeds his cat canned cat food. He noticed that every time he uses his electric can opener, his cat comes to the kitchen. What is the conditioned stimulus?",
+      "options": [
+        "The sound of the electric can opener",
+        "The cat food",
+        "Rehman",
+        "The cat coming to the kitchen"
+      ],
+      "correct_answer": "The sound of the electric can opener",
+      "video_answer_verified": true,
+      "explanation": "In Pavlovian classical conditioning, the cat food is the unconditioned stimulus (UCS) and coming to the kitchen is the conditioned response (CR). Through repeated pairing with food, the previously neutral sound of the electric can opener becomes the conditioned stimulus (CS)."
+    },
+    {
+      "id": 30,
+      "source_video_ids": [
+        "WiNiYspJR7w"
+      ],
+      "question": "What is the teacher's role in cognitivism?",
+      "options": [
+        "Reward behavior",
+        "Prepare environment",
+        "Deliver content",
+        "Give punishment"
+      ],
+      "correct_answer": "Prepare environment",
+      "video_answer_verified": true,
+      "explanation": "In cognitivism, the teacher prepares and structures the learning environment to support mental organization, schema building, and active cognitive processing."
+    },
+    {
+      "id": 31,
+      "source_video_ids": [
+        "WiNiYspJR7w"
+      ],
+      "question": "Which of the following aim of education is more generally acceptable by modern educationists?",
+      "options": [
+        "Contribution to the welfare of the society",
+        "several aims regarding individual, society, family, the nation etc.",
+        "one grand objective of education i.e., development of the inner nature of the child",
+        "single aim: education is unchangeable over time and space"
+      ],
+      "correct_answer": "several aims regarding individual, society, family, the nation etc.",
+      "video_answer_verified": true,
+      "explanation": "Modern educationists recognize that education cannot be reduced to a single rigid goal; instead, it encompasses multiple balanced aims serving the individual, family, society, and nation."
+    },
+    {
+      "id": 32,
+      "source_video_ids": [
+        "WiNiYspJR7w"
+      ],
+      "question": "_______________ contributed to the understanding of learning through observation and modeling.",
+      "options": [
+        "James Watson",
+        "Ivan Pavlov",
+        "Bandura",
+        "B. F. Skinner"
+      ],
+      "correct_answer": "Bandura",
+      "video_answer_verified": true,
+      "explanation": "Albert Bandura pioneered Social Learning Theory, demonstrating how people acquire new behaviors through observational learning and imitation (modeling)."
+    },
+    {
+      "id": 33,
+      "source_video_ids": [
+        "WiNiYspJR7w",
+        "iqVDt3nTnZM"
+      ],
+      "question": "Which theories study developmental stages?",
+      "options": [
+        "Humanistic",
+        "Phenomenological",
+        "Cognitive",
+        "Behaviorist"
+      ],
+      "correct_answer": "Cognitive",
+      "video_answer_verified": true,
+      "explanation": "Cognitive developmental theories (such as Jean Piaget's stage theory) specifically examine how thinking and reasoning evolve across distinct developmental stages."
+    },
+    {
+      "id": 34,
+      "source_video_ids": [
+        "WiNiYspJR7w"
+      ],
+      "question": "Operant Conditioning operates on the principle that behaviors occur more often when they are:",
+      "options": [
+        "punished",
+        "modeled",
+        "ignored",
+        "reinforced"
+      ],
+      "correct_answer": "reinforced",
+      "video_answer_verified": true,
+      "explanation": "In B.F. Skinner's operant conditioning, behaviors followed by positive or negative reinforcement are strengthened and occur more frequently."
+    },
+    {
+      "id": 35,
+      "source_video_ids": [
+        "WiNiYspJR7w",
+        "iqVDt3nTnZM"
+      ],
+      "question": "The Law of Effect justifies using:",
+      "options": [
+        "rewards only",
+        "Both rewards and punishments",
+        "neither rewards nor punishments",
+        "punishment only"
+      ],
+      "correct_answer": "Both rewards and punishments",
+      "video_answer_verified": true,
+      "explanation": "Edward Thorndike's Law of Effect states that responses followed by satisfying consequences (rewards) are stamped in, while those followed by unpleasant consequences (punishments) are stamped out."
+    },
+    {
+      "id": 36,
+      "source_video_ids": [
+        "WiNiYspJR7w",
+        "RKV7oXR-4LM"
+      ],
+      "question": "According to Bandura, modelling is used by:",
+      "options": [
+        "all of the above",
+        "researchers",
+        "coaches",
+        "trainers"
+      ],
+      "correct_answer": "all of the above",
+      "video_answer_verified": true,
+      "explanation": "According to Bandura and the EDU101 handouts, observational modeling is widely applied by trainers, coaches, and researchers."
+    },
+    {
+      "id": 37,
+      "source_video_ids": [
+        "iqVDt3nTnZM"
+      ],
+      "question": "Classical conditioning was presented by:",
+      "options": [
+        "B.F Skinner",
+        "J.B Watson",
+        "Ivan Pavlov",
+        "Dewey"
+      ],
+      "correct_answer": "Ivan Pavlov",
+      "video_answer_verified": true,
+      "explanation": "Russian physiologist Ivan Pavlov discovered and formulated classical conditioning through his research on conditioned reflexes."
+    },
+    {
+      "id": 38,
+      "source_video_ids": [
+        "iqVDt3nTnZM"
+      ],
+      "question": "Who is best known for his experiment with salivating dogs?",
+      "options": [
+        "James watson",
+        "Ivan pavlov",
+        "John Dewey",
+        "Edward Thorndike"
+      ],
+      "correct_answer": "Ivan pavlov",
+      "video_answer_verified": true,
+      "explanation": "Ivan Pavlov famously demonstrated classical conditioning by pairing a neutral bell tone with food until dogs salivated at the sound of the bell alone."
+    },
+    {
+      "id": 39,
+      "source_video_ids": [
+        "iqVDt3nTnZM"
+      ],
+      "question": "Humanistic theories look at the following:",
+      "options": [
+        "psychological development",
+        "social development",
+        "all of the above",
+        "cognitive development"
+      ],
+      "correct_answer": "all of the above",
+      "video_answer_verified": true,
+      "explanation": "Humanistic psychology (Maslow, Rogers) adopts a holistic approach to educating the whole person across psychological, social, and cognitive dimensions."
+    },
+    {
+      "id": 40,
+      "source_video_ids": [
+        "iqVDt3nTnZM"
+      ],
+      "question": "Thorndike presented the following Laws of Learning:",
+      "options": [
+        "Law of Effect",
+        "Law of Readiness",
+        "All of the above",
+        "Law of Exercise"
+      ],
+      "correct_answer": "All of the above",
+      "video_answer_verified": true,
+      "explanation": "Edward Thorndike formulated three primary laws of learning: the Law of Readiness, the Law of Exercise, and the Law of Effect."
+    },
+    {
+      "id": 41,
+      "source_video_ids": [
+        "iqVDt3nTnZM"
+      ],
+      "question": "\"Feelings and emotions developed from positive and negative experiences.\" Is the definition of which of these terms?",
+      "options": [
+        "Behavior",
+        "Attitudes",
+        "Concept",
+        "Learning"
+      ],
+      "correct_answer": "Attitudes",
+      "video_answer_verified": true,
+      "explanation": "In the EDU101 handouts, attitudes are defined as enduring feelings and emotions formed through positive and negative experiences."
+    },
+    {
+      "id": 42,
+      "source_video_ids": [
+        "iqVDt3nTnZM"
+      ],
+      "question": "Which type of societies are at the forefront in the transformation to postmodernity?",
+      "options": [
+        "Traditional societies",
+        "Computer-literate societies",
+        "Agricultural societies",
+        "Low-tech societies"
+      ],
+      "correct_answer": "Computer-literate societies",
+      "video_answer_verified": true,
+      "explanation": "In EDU101's sociological overview of postmodernism, computer-literate, information-driven societies lead the transition into postmodernity."
+    },
+    {
+      "id": 43,
+      "source_video_ids": [
+        "iqVDt3nTnZM"
+      ],
+      "question": "How many learning outcomes did Robert Gagne describe?",
+      "options": [
+        "Four",
+        "Five",
+        "Seven",
+        "Six"
+      ],
+      "correct_answer": "Five",
+      "video_answer_verified": true,
+      "explanation": "Robert Gagné classified human learning outcomes into five categories: verbal information, intellectual skills, cognitive strategies, attitudes, and motor skills."
+    },
+    {
+      "id": 44,
+      "source_video_ids": [
+        "iqVDt3nTnZM"
+      ],
+      "question": "Permanent change in behavior as a result of experience is called:",
+      "options": [
+        "Education",
+        "Experiment",
+        "Learning",
+        "Innovation"
+      ],
+      "correct_answer": "Learning",
+      "video_answer_verified": true,
+      "explanation": "In educational psychology, learning is defined as a relatively permanent change in behavior or behavioral potential resulting from experience or practice."
+    },
+    {
+      "id": 45,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Which of the following means \"analyzing smaller features and building up to a complete perception\"?",
+      "options": [
+        "Hypothesis formation",
+        "Bottom-up processing",
+        "Perceptual construction",
+        "Top-down processing"
+      ],
+      "correct_answer": "Bottom-up processing",
+      "video_answer_verified": true,
+      "explanation": "Bottom-up processing (data-driven processing) begins with raw sensory features and pieces them together to form a complete perception."
+    },
+    {
+      "id": 46,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "The study of nature of GOD and religious belief is called:",
+      "options": [
+        "Theology",
+        "Ideology",
+        "Ontology",
+        "Epistemology"
+      ],
+      "correct_answer": "Theology",
+      "video_answer_verified": true,
+      "explanation": "Theology is the systematic study of the nature of the Divine (God) and religious beliefs."
+    },
+    {
+      "id": 47,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Social reconstructivists contend that there is a serious lag in cultural adaptation to the realities of:",
+      "options": [
+        "Changing moral codes",
+        "A technological society",
+        "Increased economic competition",
+        "An international culture"
+      ],
+      "correct_answer": "A technological society",
+      "video_answer_verified": true,
+      "explanation": "Social reconstructionists argue that human cultural norms and institutions lag behind rapid scientific advances and the realities of a technological society."
+    },
+    {
+      "id": 48,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "A course examining the moral values and rules of right conduct would deal with:",
+      "options": [
+        "Logic",
+        "Ethics",
+        "Aesthetics",
+        "Epistemology"
+      ],
+      "correct_answer": "Ethics",
+      "video_answer_verified": true,
+      "explanation": "Ethics is the branch of philosophy (under axiology) concerned with moral values, principles, and rules of right and wrong conduct."
+    },
+    {
+      "id": 49,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "The concept of pragmatism in educational philosophy says that education should be about:",
+      "options": [
+        "Virtue",
+        "Obedience",
+        "Life and growth",
+        "Shaping good citizens"
+      ],
+      "correct_answer": "Life and growth",
+      "video_answer_verified": true,
+      "explanation": "Pragmatists like John Dewey maintain that education is not merely preparation for future life—education is life and continuous growth itself."
+    },
+    {
+      "id": 50,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Which of the following terms best describes the philosophy of Realism?",
+      "options": [
+        "Individuality, subjectivity, abstraction",
+        "Reality, subjectivity, essence",
+        "Objectivity, sensation, absolutes",
+        "Spirituality, change, relativity"
+      ],
+      "correct_answer": "Objectivity, sensation, absolutes",
+      "video_answer_verified": true,
+      "explanation": "Realism emphasizes an objective external reality, knowledge acquired through sensory perception (sensation), and universal natural laws (absolutes)."
+    },
+    {
+      "id": 51,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "The Humanistic School focuses on:",
+      "options": [
+        "Great Books",
+        "A broad based curriculum",
+        "Math and science",
+        "No specific curriculum"
+      ],
+      "correct_answer": "A broad based curriculum",
+      "video_answer_verified": true,
+      "explanation": "The Humanistic school promotes holistic student development through a broad-based curriculum covering humanities, arts, sciences, and interpersonal growth."
+    },
+    {
+      "id": 52,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Viewing the school as an agency of society and as a means for transmitting the cultural heritage is a fundamental position of:",
+      "options": [
+        "Perennialism",
+        "Realism",
+        "Pragmatism",
+        "Idealism"
+      ],
+      "correct_answer": "Idealism",
+      "video_answer_verified": true,
+      "explanation": "In EDU101, Idealism views the school as a vital social agency entrusted with preserving and transmitting enduring cultural and spiritual heritage."
+    },
+    {
+      "id": 53,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "The educational theory that emphasizes the authority of the teacher and the value of subject-matter curriculum is:",
+      "options": [
+        "Idealism",
+        "Perennialism",
+        "Essentialism",
+        "None of the above"
+      ],
+      "correct_answer": "Essentialism",
+      "video_answer_verified": true,
+      "explanation": "Essentialism places the teacher at the center of classroom authority and emphasizes mastery of a structured subject-matter curriculum."
+    },
+    {
+      "id": 54,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "The real focus of pragmatists is:",
+      "options": [
+        "Skill development",
+        "Cognitive development",
+        "Experience",
+        "Learning"
+      ],
+      "correct_answer": "Experience",
+      "video_answer_verified": true,
+      "explanation": "Pragmatism holds that human experience and practical interaction with the environment are the ultimate tests of truth and meaning."
+    },
+    {
+      "id": 55,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "The aim of Perennialism is to:",
+      "options": [
+        "educate the rational person",
+        "educate the individual according to his/her own interests",
+        "educate the useful and competent person",
+        "reconstruct society"
+      ],
+      "correct_answer": "educate the rational person",
+      "video_answer_verified": true,
+      "explanation": "Perennialism aims to cultivate human rationality and intellect by engaging students with timeless truths and classic works."
+    },
+    {
+      "id": 56,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "The primary responsibility of the social reconstructivist teacher is to:",
+      "options": [
+        "Educate the rational person for today's society",
+        "Transmit the social features of the contemporary culture",
+        "Actively work for social change",
+        "Educate the useful and competent person"
+      ],
+      "correct_answer": "Actively work for social change",
+      "video_answer_verified": true,
+      "explanation": "Social reconstructionist teachers serve as catalysts for social reform, helping students critically analyze inequities and actively work for social change."
+    },
+    {
+      "id": 57,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "What is the ultimate goal of education by realists to develop?",
+      "options": [
+        "Cooperative learning",
+        "Intellectual abilities",
+        "Responsibility",
+        "Character building"
+      ],
+      "correct_answer": "Intellectual abilities",
+      "video_answer_verified": true,
+      "explanation": "Realists believe the primary goal of education is to train students' intellectual abilities and rational observation so they can understand objective reality."
+    },
+    {
+      "id": 58,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Pulling the best from different philosophies to build your own personal philosophy is best reflected in:",
+      "options": [
+        "Realism",
+        "Essentialism",
+        "Idealism",
+        "Eclecticism"
+      ],
+      "correct_answer": "Eclecticism",
+      "video_answer_verified": true,
+      "explanation": "Eclecticism is the philosophical approach of selecting and synthesizing the strongest, most useful ideas from multiple schools of thought."
+    },
+    {
+      "id": 59,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "What is the goal of education according to Idealism?",
+      "options": [
+        "Satisfaction of human wants",
+        "Perfect adaptation to the environment",
+        "Realization of moral values",
+        "Cultivation of dynamic and adaptable minds that will be resourceful and enterprising"
+      ],
+      "correct_answer": "Realization of moral values",
+      "video_answer_verified": true,
+      "explanation": "Idealism views spiritual growth, self-realization, and the attainment of eternal moral values as the supreme goal of education."
+    },
+    {
+      "id": 60,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Which is not the nature of philosophy?",
+      "options": [
+        "It is a science of knowledge",
+        "It is the totality of man's creative ideas",
+        "It is a planned attempt on search for the truth",
+        "It is a collective ensemble of various viewpoints"
+      ],
+      "correct_answer": "It is the totality of man's creative ideas",
+      "video_answer_verified": true,
+      "explanation": "In EDU101, philosophy is defined as a science of knowledge, a systematic search for truth, and an ensemble of viewpoints—not the totality of creative ideas."
+    },
+    {
+      "id": 61,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Which one of the philosopher is called the father of Realism?",
+      "options": [
+        "Edward Thorndike",
+        "Plato",
+        "Aristotle",
+        "Socrates"
+      ],
+      "correct_answer": "Aristotle",
+      "video_answer_verified": true,
+      "explanation": "Aristotle (Plato's student) is regarded as the father of Realism for grounding truth in empirical observation of the physical world."
+    },
+    {
+      "id": 62,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Which of the following thinkers declared the compulsory subjects as obligatory?",
+      "options": [
+        "Nizam ul Mulk",
+        "Shah Waliullah",
+        "Ibn-Khaldun",
+        "Al-Ghazali"
+      ],
+      "correct_answer": "Al-Ghazali",
+      "video_answer_verified": false,
+      "verification_note": "The video PDF highlighted 'Nizam ul Mulk', which is incorrect. In EDU101, Imam Al-Ghazali classified compulsory religious/foundational sciences (fard 'ayn) as obligatory for every Muslim.",
+      "explanation": "Imam Al-Ghazali categorized essential religious and moral sciences (fard 'ayn) as obligatory upon every individual, distinguishing them from socially optional sciences (fard kifayah)."
+    },
+    {
+      "id": 63,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "The idea of teaching the whole child in the \"philosophy of pragmatism in education\" means teaching students to be good:",
+      "options": [
+        "Citizens",
+        "Thinkers",
+        "Learners",
+        "Scientists"
+      ],
+      "correct_answer": "Citizens",
+      "video_answer_verified": true,
+      "explanation": "Pragmatism (especially John Dewey's democratic education) emphasizes educating the whole child socially, emotionally, and intellectually to become active, good citizens."
+    },
+    {
+      "id": 64,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "_________ is the regular and systematic shape of life or culture.",
+      "options": [
+        "Values",
+        "Religion",
+        "Traditions",
+        "Ideology"
+      ],
+      "correct_answer": "Traditions",
+      "video_answer_verified": true,
+      "explanation": "In EDU101's cultural foundations, traditions represent the regular, systematic patterns and customs of life passed down within a culture."
+    },
+    {
+      "id": 65,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "William Bagley is one of the key proponents of which philosophy?",
+      "options": [
+        "Perennialism",
+        "Existentialism",
+        "Progressivism",
+        "Essentialism"
+      ],
+      "correct_answer": "Essentialism",
+      "video_answer_verified": false,
+      "verification_note": "The video PDF omitted 'Essentialism' from the choices and highlighted 'Progressivism', which is incorrect. William Bagley is the founder of Essentialism.",
+      "explanation": "William C. Bagley founded the Essentialist movement in education in 1938, advocating a disciplined, subject-centered core curriculum."
+    },
+    {
+      "id": 66,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "A school is characterized by:",
+      "options": [
+        "its structure",
+        "the number of classrooms and therefore students",
+        "a compulsory period for attendance",
+        "the subjects taught"
+      ],
+      "correct_answer": "its structure",
+      "video_answer_verified": true,
+      "explanation": "In EDU101's sociological analysis of educational institutions, a school is formally characterized by its organizational structure."
+    },
+    {
+      "id": 67,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "From the Existentialist perspective, responsibility for choice rests with the:",
+      "options": [
+        "Student",
+        "Parents",
+        "Teachers",
+        "School authorities"
+      ],
+      "correct_answer": "Student",
+      "video_answer_verified": true,
+      "explanation": "Existentialism centers on individual freedom, personal agency, and self-definition, placing responsibility for choices directly on the student."
+    },
+    {
+      "id": 68,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Which statement about truth is NOT correct according to philosophy of Pragmatism?",
+      "options": [
+        "It is ever changing",
+        "It is eternal",
+        "It is made by man",
+        "It is what emerges to be true in actual practice."
+      ],
+      "correct_answer": "It is eternal",
+      "video_answer_verified": true,
+      "explanation": "Pragmatism rejects the notion of fixed, eternal truths; instead, pragmatists view truth as tentative, human-constructed, evolving, and verified through practical consequences."
+    },
+    {
+      "id": 69,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Which educational theory is reflected in a curriculum with a core of background information intended to maintain cultural literacy?",
+      "options": [
+        "Realism",
+        "Essentialism",
+        "Idealism",
+        "Perennialism"
+      ],
+      "correct_answer": "Essentialism",
+      "video_answer_verified": true,
+      "explanation": "Essentialism emphasizes a common body of core knowledge and shared background information (cultural literacy) that every educated citizen should master."
+    },
+    {
+      "id": 70,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Perennialists maintain effect of cultural relativism is:",
+      "options": [
+        "better student understanding of the fine arts",
+        "a lack of standards for right and wrong",
+        "increased interdisciplinary study",
+        "in the natural sciences"
+      ],
+      "correct_answer": "a lack of standards for right and wrong",
+      "video_answer_verified": false,
+      "verification_note": "The video PDF highlighted 'increased interdisciplinary study', which is incorrect. Perennialists argue that cultural relativism undermines universal truth and leads to a lack of standards for right and wrong.",
+      "explanation": "Perennialists believe in universal, unchanging moral and intellectual truths, so they criticize cultural relativism for eroding objective standards of right and wrong."
+    },
+    {
+      "id": 71,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Ahya-ul-uloom is written by:",
+      "options": [
+        "Al-Ghazali",
+        "Ibn Rushd",
+        "Ibn Khaldun",
+        "Imam Shafi"
+      ],
+      "correct_answer": "Al-Ghazali",
+      "video_answer_verified": true,
+      "explanation": "Ihya' Ulum al-Din (The Revival of the Religious Sciences) is the seminal work of Imam Abu Hamid Al-Ghazali."
+    },
+    {
+      "id": 72,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "An Existentialist educator would encourage students to:",
+      "options": [
+        "engage in problem-solving activities",
+        "participate in co-curricular activities",
+        "read classical literature, history, and philosophy",
+        "philosophize about the meaning of life's experiences"
+      ],
+      "correct_answer": "philosophize about the meaning of life's experiences",
+      "video_answer_verified": true,
+      "explanation": "Existentialist educators guide learners to reflect personally, question existence, and philosophize about individual freedom and the meaning of life's experiences."
+    },
+    {
+      "id": 73,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "The realist's aim of education is:",
+      "options": [
+        "Spiritual and moral development",
+        "total development of personality",
+        "self-realization",
+        "emotional and moral development"
+      ],
+      "correct_answer": "total development of personality",
+      "video_answer_verified": true,
+      "explanation": "While Idealism focuses on spiritual self-realization, Realism aims at preparing students for practical life through the total development of personality (physical, mental, social, and moral)."
+    },
+    {
+      "id": 74,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Operant conditioning theory tells us that a behaviour that is not reinforced will be:",
+      "options": [
+        "Extinguished",
+        "Changed into some other behavior",
+        "Repeated",
+        "Displayed more often"
+      ],
+      "correct_answer": "Extinguished",
+      "video_answer_verified": true,
+      "explanation": "In operant conditioning, when reinforcement is withheld from a previously reinforced behavior, the behavior gradually weakens and disappears (extinction)."
+    },
+    {
+      "id": 75,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Knowing what deals with:",
+      "options": [
+        "Symbols",
+        "Skills",
+        "Content",
+        "Attitudes"
+      ],
+      "correct_answer": "Content",
+      "video_answer_verified": true,
+      "explanation": "In EDU101, 'knowing what' refers to declarative knowledge and factual subject Content (whereas 'knowing how' refers to Skills)."
+    },
+    {
+      "id": 76,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "The founder of Behaviorism is:",
+      "options": [
+        "J.B Watson",
+        "Aristotle",
+        "Maslow",
+        "Plato"
+      ],
+      "correct_answer": "J.B Watson",
+      "video_answer_verified": true,
+      "explanation": "John B. Watson established Behaviorism as a formal school of psychology in 1913, focusing on observable stimulus-response behavior."
+    },
+    {
+      "id": 77,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "According to Thorndike what played no role in strengthening connections:",
+      "options": [
+        "Engaged learning",
+        "Active learning",
+        "Reading",
+        "Rote memorization"
+      ],
+      "correct_answer": "Rote memorization",
+      "video_answer_verified": true,
+      "verification_note": "The video PDF had a typo ('Rote monetization'), corrected here to 'Rote memorization'.",
+      "explanation": "Thorndike demonstrated that blind mechanical repetition or rote memorization without readiness, engagement, or satisfying consequences does not strengthen learning connections."
+    },
+    {
+      "id": 78,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "The capacity of long term memory is:",
+      "options": [
+        "Finite",
+        "Restrained",
+        "Infinite",
+        "Limited"
+      ],
+      "correct_answer": "Infinite",
+      "video_answer_verified": true,
+      "explanation": "In cognitive information-processing models, short-term memory is limited in capacity and duration, whereas long-term memory has virtually unlimited (infinite) storage capacity."
+    },
+    {
+      "id": 79,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "B. F Skinner was one of the most influential Psychologists of which country?",
+      "options": [
+        "Australian",
+        "German",
+        "Russian",
+        "America"
+      ],
+      "correct_answer": "America",
+      "video_answer_verified": true,
+      "explanation": "Burrhus Frederic (B.F.) Skinner was a renowned American psychologist who developed radical behaviorism and operant conditioning."
+    },
+    {
+      "id": 80,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "Gagne's Hierarchy of Learning has how many levels?",
+      "options": [
+        "Eight",
+        "Nine",
+        "Six",
+        "Seven"
+      ],
+      "correct_answer": "Eight",
+      "video_answer_verified": false,
+      "verification_note": "The video PDF highlighted 'Nine' (confusing Gagné's 9 Events of Instruction with his 8-level Hierarchy of Learning). Gagné's Hierarchy of Learning has 8 levels.",
+      "explanation": "Robert Gagné's Hierarchy of Learning consists of eight cumulative levels: signal learning, stimulus-response learning, chaining, verbal association, discrimination, concept learning, rule learning, and problem solving."
+    },
+    {
+      "id": 81,
+      "source_video_ids": [
+        "RKV7oXR-4LM"
+      ],
+      "question": "An example of a behaviour that is learned through operant conditioning is:",
+      "options": [
+        "Cleaning up your room to get your parent's approval",
+        "Pulling one's hand away from a flame",
+        "Sneezing in response to dust",
+        "Blinking in response to a flash of light"
+      ],
+      "correct_answer": "Cleaning up your room to get your parent's approval",
+      "video_answer_verified": true,
+      "explanation": "Pulling away from heat, sneezing, and blinking are innate involuntary reflexes, whereas cleaning a room to gain parental approval is voluntary behavior shaped by positive reinforcement (operant conditioning)."
+    }
+  ]
+}
