@@ -1,8 +1,30 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
+  color-scheme: light dark;
   --background: #f8fafc;
   --foreground: #0f172a;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+  --background: #020617;
+  --foreground: #f1f5f9;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+  --background: #f8fafc;
+  --foreground: #0f172a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(:has(> head > meta[name="color-scheme"][content="light"])) {
+    --background: #020617;
+    --foreground: #f1f5f9;
+  }
 }
 
 @theme inline {
@@ -26,7 +48,7 @@ body {
 /* Subtle horizontal scrollbar styling for the question timeline */
 .timeline-scroll {
   scrollbar-width: thin;
-  scrollbar-color: #cbd5e1 transparent;
+  scrollbar-color: light-dark(#cbd5e1, #334155) transparent;
 }
 
 .timeline-scroll::-webkit-scrollbar {
@@ -40,4 +62,8 @@ body {
 .timeline-scroll::-webkit-scrollbar-thumb {
   background-color: #cbd5e1;
   border-radius: 9999px;
+}
+
+.dark .timeline-scroll::-webkit-scrollbar-thumb {
+  background-color: #334155;
 }
