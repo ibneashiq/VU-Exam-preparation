@@ -6,26 +6,28 @@ const siteUrl = getSiteUrl();
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  applicationName: "VU Exam Prep",
   title: {
-    default:
-      "VU Exam Prep — Virtual University Mid-Term & Final-Term MCQ Practice",
+    default: "VU Exam Prep — Free Virtual University Mid-Term & Final-Term MCQ Practice",
     template: "%s | VU Exam Prep",
   },
   description:
-    "Free Virtual University (VU) Mid-Term & Final-Term MCQ practice platform. Practice verified VULMS quiz banks for EDU101, EDU201, and more with instant explanations and exam timer mode.",
+    "Easy, free Virtual University (VU) Mid-Term & Final-Term MCQ practice test app. Practice verified VULMS quiz banks (EDU101, EDU201) with instant explanations, 1-min/MCQ exam timer, and missed-question drills.",
   keywords: [
     "Virtual University",
     "VU Exam Preparation",
     "VU Mid-Term MCQs",
-    "VU Midterm Exam Practice",
-    "VULMS Quiz Practice",
+    "VU Mid Term Past Papers",
+    "VU Quiz Practice App",
+    "VULMS Quiz Solution",
     "EDU101 Mid-Term MCQs",
     "EDU201 Mid-Term MCQs",
-    "VU Quiz Solution",
-    "VU Past Papers MCQs",
+    "VU Online Test Practice",
+    "Virtual University Pakistan",
   ],
   authors: [{ name: "Muhammad Bilal", url: "https://mba-dusky.vercel.app/" }],
   creator: "Muhammad Bilal",
+  category: "Education",
   alternates: {
     canonical: "/",
   },
@@ -34,16 +36,15 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: siteUrl,
     siteName: "VU Exam Prep",
-    title:
-      "VU Exam Prep — Virtual University Mid-Term & Final-Term MCQ Practice",
+    title: "VU Exam Prep — Free Virtual University Mid-Term MCQ Practice",
     description:
-      "Practice Virtual University (VU) Mid-Term MCQs with instant explanations, 1-min/MCQ exam timer mode, and offline progress saving.",
+      "Practice verified VU Mid-Term MCQs online with instant explanations, shuffle mode, 1-min/MCQ exam timer, and missed-question review.",
   },
   twitter: {
     card: "summary_large_image",
     title: "VU Exam Prep — Virtual University MCQ Practice",
     description:
-      "Practice VU Mid-Term MCQs for EDU101, EDU201 & more with instant feedback and exam timer mode.",
+      "Easy online MCQ test app for Virtual University Mid-Term & Final-Term exams with instant feedback and explanations.",
   },
   robots: {
     index: true,
@@ -51,9 +52,9 @@ export const metadata: Metadata = {
     googleBot: {
       index: true,
       follow: true,
-      "max-snippet": -1,
-      "max-image-preview": "large",
       "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
     },
   },
 };

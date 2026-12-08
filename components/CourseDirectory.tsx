@@ -255,10 +255,72 @@ export function CourseDirectory({ courses }: CourseDirectoryProps) {
         </div>
       </main>
 
-      {/* Subject Request & Creator Credit */}
-      <div className="mx-auto w-full max-w-4xl space-y-6 px-4 pb-8 sm:px-6">
-        <SubjectRequestForm />
-        <CreatorCredit />
+      {/* Visual Divider & Secondary Sections */}
+      <div className="mx-auto w-full max-w-4xl px-4 pb-8 sm:px-6">
+        <div className="border-t border-slate-200 pt-8 dark:border-slate-800 space-y-6">
+          <SubjectRequestForm />
+
+          {/* About & FAQ for Students and Search Indexing */}
+          <section
+            aria-labelledby="faq-heading"
+            className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-6"
+          >
+            <h2
+              id="faq-heading"
+              className="text-base font-bold text-slate-900 dark:text-slate-100 sm:text-lg"
+            >
+              About VU Exam Prep — Quick Test Guide
+            </h2>
+            <dl className="mt-4 space-y-4 text-sm">
+              <div>
+                <dt className="font-semibold text-slate-900 dark:text-slate-100">
+                  How do I practice Virtual University (VU) Mid-Term MCQs here?
+                </dt>
+                <dd className="mt-1 text-slate-600 dark:text-slate-400">
+                  Pick your course (such as EDU101 or EDU201), choose{" "}
+                  <strong className="font-medium text-slate-800 dark:text-slate-200">
+                    Start Full Quiz
+                  </strong>{" "}
+                  or{" "}
+                  <strong className="font-medium text-slate-800 dark:text-slate-200">
+                    Shuffle Questions
+                  </strong>
+                  , and get instant answer verification with explanations. No
+                  login or account is required.
+                </dd>
+              </div>
+              <div>
+                <dt className="font-semibold text-slate-900 dark:text-slate-100">
+                  Does the Exam Timer auto-submit if time runs out?
+                </dt>
+                <dd className="mt-1 text-slate-600 dark:text-slate-400">
+                  No. When{" "}
+                  <strong className="font-medium text-slate-800 dark:text-slate-200">
+                    Exam Timer (1 min / question)
+                  </strong>{" "}
+                  is enabled, it tracks your pace and switches to an overtime
+                  counter if exceeded—allowing you to keep thinking and finish
+                  only when you choose.
+                </dd>
+              </div>
+              <div>
+                <dt className="font-semibold text-slate-900 dark:text-slate-100">
+                  Can I request a new VU subject to be added?
+                </dt>
+                <dd className="mt-1 text-slate-600 dark:text-slate-400">
+                  Yes—use the request form above to send any VU Mid-Term or
+                  Final-Term course code directly to{" "}
+                  <span className="font-medium text-slate-800 dark:text-slate-200">
+                    ibn.e.ashiq@gmail.com
+                  </span>
+                  .
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <CreatorCredit />
+        </div>
       </div>
 
       {/* Footer */}

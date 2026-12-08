@@ -1,0 +1,19 @@
+# VU Exam Prep — Virtual University MCQ Practice App
+
+> Free, fast, mobile-first web application for Virtual University (VU) students to practice verified Mid-Term and Final-Term MCQs online with instant explanations and an optional 1-minute-per-question exam timer. No login or signup required.
+
+## URL
+- Main Directory: https://vu-exam-preparation.vercel.app/
+- EDU101 (Foundations of Education — Mid-Term, 81 MCQs): https://vu-exam-preparation.vercel.app/course/edu101-midterm
+- EDU201 (Learning Theories — Mid-Term, 108 MCQs): https://vu-exam-preparation.vercel.app/course/edu201-midterm
+
+## Key Features for Students
+- **Zero-friction practice:** Open any subject and start immediately with no account required; progress saves automatically in browser localStorage.
+- **Instant feedback & explanations:** Every MCQ locks on selection, highlights the correct answer, and reveals a detailed explanation (plus verification notes where quiz keys differ).
+- **Real-life Exam Timer mode:** Optional 1-minute-per-question timer that tracks total quiz time and per-question pace without auto-ending if you need extra time to think.
+- **Flexible study modes:** Full quiz in order, randomized question shuffle, interactive 1..N question timeline, and "Practice Incorrect Only" missed-question drills.
+- **Dark & Light mode:** Automatic system theme detection with a manual toggle.
+
+## Creator
+- Built by Muhammad Bilal (https://mba-dusky.vercel.app/)
+- Subject requests & student queries: ibn.e.ashiq@gmail.com
