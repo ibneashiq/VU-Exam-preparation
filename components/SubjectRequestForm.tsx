@@ -22,6 +22,12 @@ export function SubjectRequestForm() {
   const messageId = `${formId}-message`;
   const headingId = `${formId}-heading`;
 
+  const mailtoHref = `mailto:ibn.e.ashiq@gmail.com?subject=${encodeURIComponent(
+    `[VU Exam Prep] Subject Request: ${subjectCode.trim() || "New Subject"}`
+  )}&body=${encodeURIComponent(
+    `Course Code & Term: ${subjectCode.trim()}\nReply Email: ${replyEmail.trim() || "Not provided"}\n\nQuery / Notes:\n${message.trim()}`
+  )}`;
+
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (honeypot) return;
@@ -242,16 +248,26 @@ export function SubjectRequestForm() {
           />
         </div>
 
-        <button
-          type="submit"
-          disabled={status === "submitting"}
-          className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-blue-700 disabled:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
-        >
-          <Send className="h-4 w-4" aria-hidden="true" />
-          <span>
-            {status === "submitting" ? "Sending..." : "Send Request"}
-          </span>
-        </button>
+        <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center">
+          <button
+            type="submit"
+            disabled={status === "submitting"}
+            className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-blue-700 disabled:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+          >
+            <Send className="h-4 w-4" aria-hidden="true" />
+            <span>
+              {status === "submitting" ? "Sending..." : "Send Request"}
+            </span>
+          </button>
+
+          <a
+            href={mailtoHref}
+            className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+          >
+            <Mail className="h-4 w-4" aria-hidden="true" />
+            <span>Send via Email App</span>
+          </a>
+        </div>
 
         <div role="status" aria-live="polite">
           {status === "success" && (

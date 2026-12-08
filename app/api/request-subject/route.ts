@@ -93,6 +93,16 @@ export async function POST(request: Request) {
       });
     }
 
+    if (formSubmitRes.status >= 500) {
+      return NextResponse.json(
+        {
+          ok: false,
+          error: `FormSubmit.co is temporarily unavailable (HTTP ${formSubmitRes.status}). Please use the "Send via Email App" button below.`,
+        },
+        { status: 503 }
+      );
+    }
+
     if (
       !formSubmitRes.ok ||
       data?.success === false ||
