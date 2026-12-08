@@ -1,13 +1,14 @@
 "use client";
 
-import { useId, useRef, useState } from "react";
+import { useId, useState } from "react";
 import { AlertCircle, CheckCircle2, Mail, Send } from "lucide-react";
 
 type SubmitState = "idle" | "submitting" | "success" | "error";
 
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
 export function SubjectRequestForm() {
   const formId = useId();
-  const formRef = useRef<HTMLFormElement | null>(null);
   const [subjectCode, setSubjectCode] = useState("");
   const [replyEmail, setReplyEmail] = useState("");
   const [message, setMessage] = useState("");
@@ -26,10 +27,20 @@ export function SubjectRequestForm() {
     if (honeypot) return;
 
     const trimmedSubject = subjectCode.trim();
-    if (!trimmedSubject) {
+    const trimmedEmail = replyEmail.trim();
+    const trimmedMessage = message.trim();
+
+    if (trimmedSubject.length < 2) {
       setStatus("error");
-      setStatusMessage("Please enter a VU course code or topic.");
+      setStatusMessage("Please enter a valid VU course code (e.g. CS101 Mid-Term).");
       document.getElementById(subjectId)?.focus();
+      return;
+    }
+
+    if (trimmedEmail && !EMAIL_REGEX.test(trimmedEmail)) {
+      setStatus("error");
+      setStatusMessage("Please enter a valid email address or leave it blank.");
+      document.getElementById(emailId)?.focus();
       return;
     }
 
@@ -37,55 +48,44 @@ export function SubjectRequestForm() {
     setStatusMessage("");
 
     try {
-      const response = await fetch(
-        "https://formsubmit.co/ajax/ibn.e.ashiq@gmail.com",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-          },
-          body: JSON.stringify({
-            _subject: `VU Exam Prep Request: ${trimmedSubject}`,
-            _template: "table",
-            _captcha: "false",
-            subject_code: trimmedSubject,
-            email: replyEmail.trim() || "Not provided",
-            message: message.trim() || "Requesting MCQs for this subject.",
-          }),
-        }
-      );
+      const response = await fetch("/api/request-subject", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          subject_code: trimmedSubject,
+          email: trimmedEmail,
+          message: trimmedMessage,
+          _honey: honeypot,
+        }),
+      });
 
       const result = (await response.json().catch(() => null)) as
-        | { success?: string | boolean; message?: string }
+        | { ok?: boolean; message?: string; error?: string }
         | null;
 
-      if (!response.ok || result?.success === false || result?.success === "false") {
+      if (!response.ok || !result?.ok) {
         throw new Error(
-          result?.message || "FormSubmit could not process the request."
+          result?.error || "Could not send your query right now. Please try again."
         );
       }
 
       setStatus("success");
       setStatusMessage(
-        "Query sent to ibn.e.ashiq@gmail.com! Thank you — we will review your subject request soon."
+        result.message ||
+          "Query sent to ibn.e.ashiq@gmail.com! Thank you — we will review your request soon."
       );
       setSubjectCode("");
       setReplyEmail("");
       setMessage("");
     } catch (err) {
-      // If browser/CORS/ad-blocker blocked the AJAX fetch (e.g. "Failed to fetch" on localhost),
-      // fall back to a standard HTML form POST to FormSubmit so it still delivers.
-      if (err instanceof TypeError && formRef.current) {
-        formRef.current.submit();
-        return;
-      }
-
       setStatus("error");
       setStatusMessage(
         err instanceof Error
           ? err.message
-          : "Could not send your query right now. Please try again in a moment."
+          : "Could not send your query right now. Please try again."
       );
     }
   };
@@ -121,21 +121,11 @@ export function SubjectRequestForm() {
       </div>
 
       <form
-        ref={formRef}
-        action="https://formsubmit.co/ibn.e.ashiq@gmail.com"
-        method="POST"
         onSubmit={handleSubmit}
+        noValidate
         aria-labelledby={headingId}
         className="mt-5 space-y-4"
       >
-        <input
-          type="hidden"
-          name="_subject"
-          value={`VU Exam Prep Request: ${subjectCode.trim() || "New Subject"}`}
-        />
-        <input type="hidden" name="_template" value="table" />
-        <input type="hidden" name="_captcha" value="false" />
-
         {/* Honeypot for spam bots */}
         <input
           type="text"
@@ -173,13 +163,15 @@ export function SubjectRequestForm() {
               name="subject_code"
               type="text"
               required
+              minLength={2}
+              maxLength={120}
               value={subjectCode}
               onChange={(e) => {
                 setSubjectCode(e.target.value);
                 if (status === "error") setStatus("idle");
               }}
               aria-describedby={subjectHintId}
-              aria-invalid={status === "error" && !subjectCode.trim()}
+              aria-invalid={status === "error" && subjectCode.trim().length < 2}
               autoCorrect="off"
               autoCapitalize="characters"
               spellCheck={false}
@@ -207,7 +199,15 @@ export function SubjectRequestForm() {
               name="email"
               type="email"
               value={replyEmail}
-              onChange={(e) => setReplyEmail(e.target.value)}
+              onChange={(e) => {
+                setReplyEmail(e.target.value);
+                if (status === "error") setStatus("idle");
+              }}
+              aria-invalid={
+                status === "error" &&
+                replyEmail.trim().length > 0 &&
+                !EMAIL_REGEX.test(replyEmail.trim())
+              }
               autoComplete="email"
               autoCorrect="off"
               autoCapitalize="none"
@@ -233,6 +233,7 @@ export function SubjectRequestForm() {
             id={messageId}
             name="message"
             rows={2}
+            maxLength={1500}
             value={message}
             onChange={(e) => setMessage(e.target.value)}
             enterKeyHint="done"
