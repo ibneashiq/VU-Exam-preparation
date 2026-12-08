@@ -20,12 +20,6 @@ export function SubjectRequestForm() {
   const messageId = `${formId}-message`;
   const headingId = `${formId}-heading`;
 
-  const mailtoHref = `mailto:ibn.e.ashiq@gmail.com?subject=${encodeURIComponent(
-    `[VU Exam Prep] Subject Request: ${subjectCode || "New Subject"}`
-  )}&body=${encodeURIComponent(
-    `Subject / Term: ${subjectCode}\nFrom: ${replyEmail || "Student"}\n\nQuery / Details:\n${message}`
-  )}`;
-
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (honeypot) return;
@@ -53,6 +47,7 @@ export function SubjectRequestForm() {
           body: JSON.stringify({
             _subject: `VU Exam Prep Request: ${trimmedSubject}`,
             _template: "table",
+            _captcha: "false",
             subject_code: trimmedSubject,
             email: replyEmail.trim() || "Not provided",
             message: message.trim() || "Requesting MCQs for this subject.",
@@ -60,18 +55,29 @@ export function SubjectRequestForm() {
         }
       );
 
-      if (!response.ok) {
-        throw new Error("Request failed");
+      const result = (await response.json().catch(() => null)) as {
+        success?: boolean | string;
+        message?: string;
+      } | null;
+
+      if (
+        !response.ok ||
+        result?.success === false ||
+        result?.success === "false"
+      ) {
+        throw new Error(result?.message || "Request failed");
       }
 
       setStatus("success");
       setSubjectCode("");
       setReplyEmail("");
       setMessage("");
-    } catch {
+    } catch (err) {
       setStatus("error");
       setErrorText(
-        "Could not send directly right now. You can use the Email App button below."
+        err instanceof Error && err.message !== "Request failed"
+          ? err.message
+          : "Could not send your request right now. Please try again in a moment."
       );
     }
   };
@@ -110,6 +116,8 @@ export function SubjectRequestForm() {
         aria-labelledby={headingId}
         className="mt-5 space-y-4"
       >
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
         {/* Honeypot for spam bots */}
         <input
           type="text"
@@ -223,14 +231,6 @@ export function SubjectRequestForm() {
               {status === "submitting" ? "Sending..." : "Send Request"}
             </span>
           </button>
-
-          <a
-            href={mailtoHref}
-            className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
-          >
-            <Mail className="h-4 w-4" aria-hidden="true" />
-            <span>Open Email App</span>
-          </a>
         </div>
 
         <div role="status" aria-live="polite">
