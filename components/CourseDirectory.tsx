@@ -19,6 +19,7 @@ import {
   subscribeStorage,
 } from "@/lib/storage";
 import { CreatorCredit } from "@/components/CreatorCredit";
+import { SubjectRequestForm } from "@/components/SubjectRequestForm";
 import { ThemeToggle } from "@/components/ThemeToggle";
 
 interface CourseDirectoryProps {
@@ -254,13 +255,11 @@ export function CourseDirectory({ courses }: CourseDirectoryProps) {
         </div>
       </main>
 
-      {/* Creator Credit */}
-      <section
-        aria-label="Creator credit"
-        className="mx-auto w-full max-w-4xl px-4 pb-8 sm:px-6"
-      >
+      {/* Subject Request & Creator Credit */}
+      <div className="mx-auto w-full max-w-4xl space-y-6 px-4 pb-8 sm:px-6">
+        <SubjectRequestForm />
         <CreatorCredit />
-      </section>
+      </div>
 
       {/* Footer */}
       <footer className="border-t border-slate-200 bg-white/70 py-4 text-center text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-900/70 dark:text-slate-400">
