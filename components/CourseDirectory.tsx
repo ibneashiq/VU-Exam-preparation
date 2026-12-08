@@ -18,6 +18,7 @@ import {
   loadQuizSession,
   subscribeStorage,
 } from "@/lib/storage";
+import { CreatorCredit } from "@/components/CreatorCredit";
 
 interface CourseDirectoryProps {
   courses: CourseMeta[];
@@ -248,6 +249,14 @@ export function CourseDirectory({ courses }: CourseDirectoryProps) {
           )}
         </div>
       </main>
+
+      {/* Creator Credit */}
+      <section
+        aria-label="Creator credit"
+        className="mx-auto w-full max-w-4xl px-4 pb-8 sm:px-6"
+      >
+        <CreatorCredit />
+      </section>
 
       {/* Footer */}
       <footer className="border-t border-slate-200 bg-white/70 py-4 text-center text-xs text-slate-500">

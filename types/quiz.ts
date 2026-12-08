@@ -36,6 +36,9 @@ export interface QuizSessionState {
   mode: QuizMode;
   completed: boolean;
   updatedAt: number;
+  timerEnabled?: boolean;
+  totalSecondsAllocated?: number;
+  elapsedSeconds?: number;
 }
 
 export interface CourseScoreSummary {

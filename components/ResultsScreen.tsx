@@ -6,6 +6,7 @@ import {
   Award,
   CheckCircle2,
   CircleDashed,
+  Clock,
   Info,
   RotateCcw,
   Target,
@@ -17,14 +18,27 @@ interface ResultsScreenProps {
   course: CourseMeta;
   questions: MCQ[];
   answers: Record<number, string>;
+  timerEnabled?: boolean;
+  elapsedSeconds?: number;
+  totalSecondsAllocated?: number;
   onPracticeIncorrect: (incorrectIds: number[]) => void;
   onRestartFull: () => void;
+}
+
+function formatDuration(totalSecs: number): string {
+  const abs = Math.max(0, Math.floor(totalSecs));
+  const mins = Math.floor(abs / 60);
+  const secs = abs % 60;
+  return `${mins}m ${String(secs).padStart(2, "0")}s`;
 }
 
 export function ResultsScreen({
   course,
   questions,
   answers,
+  timerEnabled = false,
+  elapsedSeconds = 0,
+  totalSecondsAllocated = 0,
   onPracticeIncorrect,
   onRestartFull,
 }: ResultsScreenProps) {
@@ -138,6 +152,27 @@ export function ResultsScreen({
             </p>
           </div>
         </div>
+
+        {timerEnabled && totalSecondsAllocated > 0 && (
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm">
+            <div className="flex items-center gap-2 font-medium text-slate-800">
+              <Clock className="h-4 w-4 text-blue-600 shrink-0" aria-hidden="true" />
+              <span>
+                Time Taken: {formatDuration(elapsedSeconds)} /{" "}
+                {formatDuration(totalSecondsAllocated)}
+              </span>
+            </div>
+            {elapsedSeconds <= totalSecondsAllocated ? (
+              <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700 border border-emerald-200">
+                Within Time
+              </span>
+            ) : (
+              <span className="rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-800 border border-amber-200">
+                Overtime +{formatDuration(elapsedSeconds - totalSecondsAllocated)}
+              </span>
+            )}
+          </div>
+        )}
 
         {/* Action Buttons */}
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">

@@ -13,12 +13,14 @@ import {
   ArrowRight,
   BookOpen,
   CheckCircle2,
+  Clock,
   Flag,
   Info,
   Play,
   RotateCcw,
   Shuffle,
   Sparkles,
+  Timer,
   XCircle,
 } from "lucide-react";
 import type {
@@ -57,6 +59,13 @@ function shuffleIds(ids: number[]): number[] {
   return copy;
 }
 
+function formatClock(totalSecs: number): string {
+  const abs = Math.max(0, Math.floor(totalSecs));
+  const mins = Math.floor(abs / 60);
+  const secs = abs % 60;
+  return `${mins}:${String(secs).padStart(2, "0")}`;
+}
+
 export function QuizWorkspace({ course, dataset }: QuizWorkspaceProps) {
   const [stage, setStage] = useState<WorkspaceStage>("prep");
   const savedSession = useSyncExternalStore(
@@ -76,6 +85,12 @@ export function QuizWorkspace({ course, dataset }: QuizWorkspaceProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [mode, setMode] = useState<QuizMode>("full");
+  const [timerEnabled, setTimerEnabled] = useState(false);
+  const [totalSecondsAllocated, setTotalSecondsAllocated] = useState(
+    () => dataset.mcqs.length * 60
+  );
+  const [elapsedSeconds, setElapsedSeconds] = useState(0);
+  const [questionSeconds, setQuestionSeconds] = useState(0);
 
   const mcqById = useMemo(() => {
     const map = new Map<number, MCQ>();
@@ -97,7 +112,10 @@ export function QuizWorkspace({ course, dataset }: QuizWorkspaceProps) {
       nextIndex: number,
       nextAnswers: Record<number, string>,
       nextMode: QuizMode,
-      completed: boolean
+      completed: boolean,
+      nextTimerEnabled: boolean = timerEnabled,
+      nextAllocated: number = totalSecondsAllocated,
+      nextElapsed: number = elapsedSeconds
     ) => {
       const session: QuizSessionState = {
         courseId: course.id,
@@ -107,10 +125,13 @@ export function QuizWorkspace({ course, dataset }: QuizWorkspaceProps) {
         mode: nextMode,
         completed,
         updatedAt: Date.now(),
+        timerEnabled: nextTimerEnabled,
+        totalSecondsAllocated: nextAllocated,
+        elapsedSeconds: nextElapsed,
       };
       saveQuizSession(session);
     },
-    [course.id]
+    [course.id, elapsedSeconds, timerEnabled, totalSecondsAllocated]
   );
 
   const startQuiz = useCallback(
@@ -123,18 +144,37 @@ export function QuizWorkspace({ course, dataset }: QuizWorkspaceProps) {
         nextOrder = customIds;
       }
 
+      const nextAllocated = nextOrder.length * 60;
       setMode(selectedMode);
       setQuestionOrder(nextOrder);
       setCurrentIndex(0);
       setAnswers({});
+      setTotalSecondsAllocated(nextAllocated);
+      setElapsedSeconds(0);
+      setQuestionSeconds(0);
       setStage("quiz");
-      persistSession(nextOrder, 0, {}, selectedMode, false);
+      persistSession(
+        nextOrder,
+        0,
+        {},
+        selectedMode,
+        false,
+        timerEnabled,
+        nextAllocated,
+        0
+      );
     },
-    [dataset.mcqs, persistSession]
+    [dataset.mcqs, persistSession, timerEnabled]
   );
 
   const resumeQuiz = useCallback(() => {
     if (!savedSession) return;
+    const restoredAllocated =
+      savedSession.totalSecondsAllocated ??
+      savedSession.questionOrder.length * 60;
+    const restoredTimer = Boolean(savedSession.timerEnabled);
+    const restoredElapsed = savedSession.elapsedSeconds ?? 0;
+
     setQuestionOrder(savedSession.questionOrder);
     setCurrentIndex(
       Math.min(
@@ -144,6 +184,10 @@ export function QuizWorkspace({ course, dataset }: QuizWorkspaceProps) {
     );
     setAnswers(savedSession.answers);
     setMode(savedSession.mode);
+    setTimerEnabled(restoredTimer);
+    setTotalSecondsAllocated(restoredAllocated);
+    setElapsedSeconds(restoredElapsed);
+    setQuestionSeconds(0);
     setStage("quiz");
   }, [savedSession]);
 
@@ -198,10 +242,55 @@ export function QuizWorkspace({ course, dataset }: QuizWorkspaceProps) {
     (nextIndex: number) => {
       if (nextIndex < 0 || nextIndex >= activeQuestions.length) return;
       setCurrentIndex(nextIndex);
+      setQuestionSeconds(0);
       persistSession(questionOrder, nextIndex, answers, mode, false);
     },
     [activeQuestions.length, answers, mode, persistSession, questionOrder]
   );
+
+  const isCurrentAnswered = currentQuestion
+    ? answers[currentQuestion.id] !== undefined
+    : false;
+
+  // Live exam timer: counts total elapsed seconds & current question pace.
+  // Never auto-submits or locks the quiz if time exceeds the 1-min/MCQ allocation.
+  useEffect(() => {
+    if (stage !== "quiz" || !timerEnabled) return;
+
+    const interval = window.setInterval(() => {
+      setElapsedSeconds((prev) => {
+        const next = prev + 1;
+        if (next % 5 === 0) {
+          persistSession(
+            questionOrder,
+            currentIndex,
+            answers,
+            mode,
+            false,
+            true,
+            totalSecondsAllocated,
+            next
+          );
+        }
+        return next;
+      });
+      if (!isCurrentAnswered) {
+        setQuestionSeconds((prev) => prev + 1);
+      }
+    }, 1000);
+
+    return () => window.clearInterval(interval);
+  }, [
+    answers,
+    currentIndex,
+    isCurrentAnswered,
+    mode,
+    persistSession,
+    questionOrder,
+    stage,
+    timerEnabled,
+    totalSecondsAllocated,
+  ]);
 
   // Keyboard shortcuts: 1-4 or A-D to answer, ArrowLeft/ArrowRight to navigate
   useEffect(() => {
@@ -343,6 +432,42 @@ export function QuizWorkspace({ course, dataset }: QuizWorkspaceProps) {
             )}
 
             <div className="mt-7 space-y-3">
+              {/* Optional Exam Timer Toggle */}
+              <div className="flex items-center justify-between gap-4 rounded-xl border border-slate-200 bg-slate-50/80 px-4 py-3.5">
+                <div className="flex items-start gap-3">
+                  <div className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-blue-700">
+                    <Timer className="h-5 w-5" aria-hidden="true" />
+                  </div>
+                  <div>
+                    <div className="text-sm font-bold text-slate-900">
+                      Exam Timer (1 min / question)
+                    </div>
+                    <p className="text-xs text-slate-600">
+                      {timerEnabled
+                        ? `Total time: ${dataset.total_unique_mcqs} min — quiz only ends when you choose; overtime still lets you think.`
+                        : "Off — practice at your own pace without a countdown."}
+                    </p>
+                  </div>
+                </div>
+
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked={timerEnabled}
+                  aria-label="Enable Exam Timer"
+                  onClick={() => setTimerEnabled((prev) => !prev)}
+                  className={`relative inline-flex h-7 w-12 shrink-0 cursor-pointer items-center rounded-full border-2 border-transparent transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 ${
+                    timerEnabled ? "bg-blue-600" : "bg-slate-300"
+                  }`}
+                >
+                  <span
+                    className={`pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow-sm transition-transform ${
+                      timerEnabled ? "translate-x-5" : "translate-x-0.5"
+                    }`}
+                  />
+                </button>
+              </div>
+
               {canResume && savedSession && (
                 <button
                   type="button"
@@ -460,6 +585,9 @@ export function QuizWorkspace({ course, dataset }: QuizWorkspaceProps) {
             course={course}
             questions={activeQuestions}
             answers={answers}
+            timerEnabled={timerEnabled}
+            elapsedSeconds={elapsedSeconds}
+            totalSecondsAllocated={totalSecondsAllocated}
             onPracticeIncorrect={(ids) => startQuiz("incorrect", ids)}
             onRestartFull={() => startQuiz("full")}
           />
@@ -523,14 +651,40 @@ export function QuizWorkspace({ course, dataset }: QuizWorkspaceProps) {
             </div>
           </div>
 
-          <button
-            type="button"
-            onClick={finishQuiz}
-            className="inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 sm:text-sm"
-          >
-            <Flag className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>Finish &amp; Results</span>
-          </button>
+          <div className="flex items-center gap-2 shrink-0">
+            {timerEnabled && (
+              <div
+                aria-label="Total quiz timer"
+                className={`inline-flex min-h-[40px] items-center gap-1.5 rounded-lg border px-2.5 py-1.5 font-mono text-xs font-bold sm:text-sm ${
+                  elapsedSeconds > totalSecondsAllocated
+                    ? "border-rose-200 bg-rose-50 text-rose-700"
+                    : totalSecondsAllocated - elapsedSeconds <= 300
+                      ? "border-amber-200 bg-amber-50 text-amber-800"
+                      : "border-slate-200 bg-slate-50 text-slate-800"
+                }`}
+              >
+                <Clock className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                {elapsedSeconds <= totalSecondsAllocated ? (
+                  <span>
+                    {formatClock(totalSecondsAllocated - elapsedSeconds)}
+                  </span>
+                ) : (
+                  <span>
+                    +{formatClock(elapsedSeconds - totalSecondsAllocated)}
+                  </span>
+                )}
+              </div>
+            )}
+
+            <button
+              type="button"
+              onClick={finishQuiz}
+              className="inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 sm:text-sm"
+            >
+              <Flag className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>Finish &amp; Results</span>
+            </button>
+          </div>
         </div>
       </header>
 
@@ -552,7 +706,27 @@ export function QuizWorkspace({ course, dataset }: QuizWorkspaceProps) {
             <span className="text-xs font-semibold uppercase tracking-wider text-blue-700">
               Question {currentIndex + 1} of {activeQuestions.length}
             </span>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
+              {timerEnabled && (
+                <span
+                  className={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 font-mono text-xs font-semibold ${
+                    isAnswered
+                      ? "border-slate-200 bg-slate-50 text-slate-600"
+                      : questionSeconds > 60
+                        ? "border-rose-200 bg-rose-50 text-rose-700"
+                        : 60 - questionSeconds <= 15
+                          ? "border-amber-200 bg-amber-50 text-amber-800"
+                          : "border-blue-200 bg-blue-50 text-blue-700"
+                  }`}
+                >
+                  <Timer className="h-3 w-3" aria-hidden="true" />
+                  {isAnswered
+                    ? `${formatClock(questionSeconds)}`
+                    : questionSeconds <= 60
+                      ? formatClock(60 - questionSeconds)
+                      : `+${formatClock(questionSeconds - 60)}`}
+                </span>
+              )}
               {isSingleRecall && (
                 <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-medium text-amber-800 border border-amber-200">
                   <Sparkles className="h-3 w-3" aria-hidden="true" />

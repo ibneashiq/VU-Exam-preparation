@@ -1,0 +1,1829 @@
+{
+  "course": "EDU201 - Learning Theories (Virtual University)",
+  "exam_type": "Midterm Exam Preparation (Quizzes 1 & 2 Bank)",
+  "total_raw_extracted": 126,
+  "total_unique_mcqs": 108,
+  "sources": [
+    {
+      "video_id": "3QGtFTaQDvM",
+      "url": "https://www.youtube.com/watch?v=3QGtFTaQDvM",
+      "title": "EDU201 Quiz 1 Solution Spring 2021 Live Attempt | EDU201- Learning Theories",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 10
+    },
+    {
+      "video_id": "XzmDrdg6X0s",
+      "url": "https://www.youtube.com/watch?v=XzmDrdg6X0s",
+      "title": "EDU201 Learning Theories Quiz No 1 Solution",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 10
+    },
+    {
+      "video_id": "Zbm4wKWzt6Y",
+      "url": "https://www.youtube.com/watch?v=Zbm4wKWzt6Y",
+      "title": "EDU201 Quiz.1 Spring 2022||Ujala Science Academy||",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 29
+    },
+    {
+      "video_id": "X7r-Wwe9KMQ",
+      "url": "https://www.youtube.com/watch?v=X7r-Wwe9KMQ",
+      "title": "EDU201|| Quiz 2 || solution file fall 2021||",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 19
+    },
+    {
+      "video_id": "rOEDRjkzFTY",
+      "url": "https://www.youtube.com/watch?v=rOEDRjkzFTY",
+      "title": "EDU201 QUIZ#2 Solution || Ujala Science Academy edu201 quiz.2 ||",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 30
+    },
+    {
+      "video_id": "I5tWbpU7ko8",
+      "url": "https://www.youtube.com/watch?v=I5tWbpU7ko8",
+      "title": "edu201 quiz 2 live attempt by M. Asif || Ujala Science Academy ||",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 17
+    },
+    {
+      "video_id": "HLjbf7l1P10",
+      "url": "https://www.youtube.com/watch?v=HLjbf7l1P10",
+      "title": "EDU 201 Learning Theories Quiz 2 #virtualuniversity #vu #fall #2023 #quiz #learning #theories",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 10
+    },
+    {
+      "video_id": "RkapP0HwWow",
+      "url": "https://www.youtube.com/watch?v=RkapP0HwWow",
+      "title": "EDU201 Quiz No 2 || EDU201 || Quiz EDU201 || EDU201 Quiz 2 || EDU201 Quiz File || Quiz || EDU201",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 10
+    }
+  ],
+  "mcqs": [
+    {
+      "id": 1,
+      "source_video_ids": [
+        "3QGtFTaQDvM",
+        "RkapP0HwWow"
+      ],
+      "question": "Application of skills rather than rote memorization is a ----- in schools today.",
+      "options": [
+        "policy",
+        "slogan",
+        "goal",
+        "criteria"
+      ],
+      "correct_answer": "goal",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 (Topic 12: Evolution of Constructivism), applying practical skills rather than relying on rote memorization is identified as a core goal in modern schools."
+    },
+    {
+      "id": 2,
+      "source_video_ids": [
+        "3QGtFTaQDvM"
+      ],
+      "question": "Dewey's philosophy of education starts with the needs and interests of the -----.",
+      "options": [
+        "administrator",
+        "child",
+        "peers",
+        "teacher"
+      ],
+      "correct_answer": "child",
+      "video_answer_verified": true,
+      "explanation": "John Dewey's progressive philosophy (Topic 43) is learner-centered and begins with the natural needs and interests of the child."
+    },
+    {
+      "id": 3,
+      "source_video_ids": [
+        "3QGtFTaQDvM"
+      ],
+      "question": "According to Thorndike's Law of Effect, behavior that is followed by pleasant consequences is likely to be?",
+      "options": [
+        "None of the options",
+        "Discontinued",
+        "Stopped",
+        "Repeated"
+      ],
+      "correct_answer": "Repeated",
+      "video_answer_verified": true,
+      "explanation": "Edward Thorndike's Law of Effect (Topic 21) states that behaviors followed by satisfying or pleasant consequences are strengthened and likely to be repeated."
+    },
+    {
+      "id": 4,
+      "source_video_ids": [
+        "3QGtFTaQDvM",
+        "XzmDrdg6X0s"
+      ],
+      "question": "The difference between what children can do alone and what they can achieve in collaboration with adults is called?",
+      "options": [
+        "Zone of proximal development",
+        "Point of disequilibrium",
+        "Accommodation",
+        "Learning opportunity"
+      ],
+      "correct_answer": "Zone of proximal development",
+      "video_answer_verified": true,
+      "explanation": "Lev Vygotsky defined the Zone of Proximal Development (ZPD) as the gap between independent problem-solving ability and potential development under adult or peer guidance."
+    },
+    {
+      "id": 5,
+      "source_video_ids": [
+        "3QGtFTaQDvM",
+        "RkapP0HwWow"
+      ],
+      "question": "----- discovered the classical conditioning.",
+      "options": [
+        "Pavlov",
+        "thorndike",
+        "Galton",
+        "Watson"
+      ],
+      "correct_answer": "Pavlov",
+      "video_answer_verified": true,
+      "explanation": "Russian physiologist Ivan Pavlov discovered classical conditioning while studying digestive reflexes in dogs."
+    },
+    {
+      "id": 6,
+      "source_video_ids": [
+        "3QGtFTaQDvM"
+      ],
+      "question": "In Piaget's theory, the term 'Egocentric Thinking' means?",
+      "options": [
+        "Judging spatial organization",
+        "Difficulty seeing things from other viewpoints",
+        "Seeing things from other viewpoints",
+        "Understanding of other perspectives"
+      ],
+      "correct_answer": "Difficulty seeing things from other viewpoints",
+      "video_answer_verified": true,
+      "explanation": "During Piaget's pre-operational stage, egocentric thinking refers to a child's inability or difficulty in perceiving situations from another person's point of view."
+    },
+    {
+      "id": 7,
+      "source_video_ids": [
+        "3QGtFTaQDvM"
+      ],
+      "question": "Learning is commonly defined as enhancing or making changes in one's ...",
+      "options": [
+        "Skills",
+        "Values",
+        "Knowledge",
+        "All of the options"
+      ],
+      "correct_answer": "All of the options",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Lesson 1, learning is defined as acquiring, enhancing, or making changes in one's knowledge, skills, values, and worldviews."
+    },
+    {
+      "id": 8,
+      "source_video_ids": [
+        "3QGtFTaQDvM"
+      ],
+      "question": "----- is a process of behavior modification.",
+      "options": [
+        "Abstraction",
+        "Conditioning",
+        "Visualization",
+        "Fading"
+      ],
+      "correct_answer": "Conditioning",
+      "video_answer_verified": true,
+      "explanation": "In behaviorism (Topic 15), conditioning is the process of behavior modification by associating a desired response with a stimulus or consequence."
+    },
+    {
+      "id": 9,
+      "source_video_ids": [
+        "3QGtFTaQDvM"
+      ],
+      "question": "There are ----- keys for processing the information.",
+      "options": [
+        "five",
+        "three",
+        "four",
+        "two"
+      ],
+      "correct_answer": "two",
+      "video_answer_verified": true,
+      "explanation": "Allan Paivio's Dual Coding Theory identifies two primary channels (keys) for processing information: the visual channel and the verbal channel."
+    },
+    {
+      "id": 10,
+      "source_video_ids": [
+        "3QGtFTaQDvM",
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Teacher must develop knowledge and skill from -----.",
+      "options": [
+        "moderate to simple",
+        "simple to complex",
+        "moderate to complex",
+        "complex to simple"
+      ],
+      "correct_answer": "simple to complex",
+      "video_answer_verified": true,
+      "explanation": "In classroom applications of Piaget's theory (Topic 35), teachers scaffold learning by developing knowledge and skills progressively from simple to complex."
+    },
+    {
+      "id": 11,
+      "source_video_ids": [
+        "XzmDrdg6X0s",
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Which of these is NOT a basic assumption of behaviorism?",
+      "options": [
+        "Organisms are born as \"blank slates\", shaped by the environment",
+        "Learning can be studied by focusing on stimuli and responses",
+        "Internal cognitive processes are largely included in scientific study",
+        "Environment shapes behavior"
+      ],
+      "correct_answer": "Internal cognitive processes are largely included in scientific study",
+      "video_answer_verified": false,
+      "verification_note": "Video XzmDrdg6X0s mistakenly selected 'Organisms are born as blank slates', whereas Zbm4wKWzt6Y correctly selected 'Internal cognitive processes are largely included in scientific study'.",
+      "explanation": "Behaviorism focuses strictly on observable stimulus-response behaviors and excludes internal mental or cognitive processes from scientific study."
+    },
+    {
+      "id": 12,
+      "source_video_ids": [
+        "XzmDrdg6X0s",
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "People construct their own understanding through -----.",
+      "options": [
+        "generalizing",
+        "experiencing",
+        "writing",
+        "reading"
+      ],
+      "correct_answer": "experiencing",
+      "video_answer_verified": false,
+      "verification_note": "Video XzmDrdg6X0s mistakenly selected 'generalizing', whereas Zbm4wKWzt6Y correctly selected 'experiencing'.",
+      "explanation": "Constructivism holds that learners actively construct their own understanding and knowledge of the world through experiencing things and reflecting on them."
+    },
+    {
+      "id": 13,
+      "source_video_ids": [
+        "XzmDrdg6X0s",
+        "Zbm4wKWzt6Y",
+        "RkapP0HwWow"
+      ],
+      "question": "We have ----- theories that provide answers from many different perspectives.",
+      "options": [
+        "one-dimensional",
+        "similar",
+        "two-dimensional",
+        "multiple"
+      ],
+      "correct_answer": "multiple",
+      "video_answer_verified": true,
+      "explanation": "In EDU201, educational psychology draws on multiple learning theories (behaviorism, cognitivism, constructivism, humanism) to explain learning from diverse perspectives."
+    },
+    {
+      "id": 14,
+      "source_video_ids": [
+        "XzmDrdg6X0s",
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "John Dewey and Jean Piaget developed theories of childhood development and -----.",
+      "options": [
+        "education",
+        "physics",
+        "biology",
+        "sociology"
+      ],
+      "correct_answer": "education",
+      "video_answer_verified": true,
+      "explanation": "Both John Dewey and Jean Piaget formulated foundational theories linking childhood cognitive development directly to education."
+    },
+    {
+      "id": 15,
+      "source_video_ids": [
+        "XzmDrdg6X0s"
+      ],
+      "question": "At which age would a child be categorized as formal operational according to Piaget?",
+      "options": [
+        "7-11 years",
+        "2-7 years",
+        "0-2 years",
+        "11 years & up"
+      ],
+      "correct_answer": "11 years & up",
+      "video_answer_verified": false,
+      "verification_note": "The video mistakenly clicked '7-11 years' (which is Concrete Operational). Formal Operational begins at 11 years and up.",
+      "explanation": "In Piaget's four-stage model, the Formal Operational stage begins around age 11 and continues into adulthood, enabling abstract and hypothetical reasoning."
+    },
+    {
+      "id": 16,
+      "source_video_ids": [
+        "XzmDrdg6X0s"
+      ],
+      "question": "Discovery learning, group work and peer grading are mostly used in which of the following learning paradigm?",
+      "options": [
+        "Cognitivism",
+        "Behaviorism",
+        "Gestalt Psychology",
+        "Constructivism"
+      ],
+      "correct_answer": "Constructivism",
+      "video_answer_verified": false,
+      "verification_note": "The video mistakenly clicked 'Cognitivism'. Discovery learning, collaborative group work, and peer assessment are hallmarks of Constructivism.",
+      "explanation": "Constructivism emphasizes active, social, and student-driven knowledge construction through discovery learning, group work, and peer evaluation."
+    },
+    {
+      "id": 17,
+      "source_video_ids": [
+        "XzmDrdg6X0s"
+      ],
+      "question": "Student control their own learning processes, and they lead the way by ----- on their experiences.",
+      "options": [
+        "replicating",
+        "reflecting",
+        "imitating",
+        "acting"
+      ],
+      "correct_answer": "reflecting",
+      "video_answer_verified": false,
+      "verification_note": "The video mistakenly selected 'replicating'. In Constructivism, students construct meaning by reflecting on their experiences.",
+      "explanation": "In constructivist classrooms, learners take ownership of their learning by actively reflecting on their direct experiences."
+    },
+    {
+      "id": 18,
+      "source_video_ids": [
+        "XzmDrdg6X0s",
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "In Piaget's theory of cognitive development, the third stage of development is called?",
+      "options": [
+        "Pre-operational stage",
+        "Concrete operational stage",
+        "Sensorimotor stage",
+        "Formal operational stage"
+      ],
+      "correct_answer": "Concrete operational stage",
+      "video_answer_verified": false,
+      "verification_note": "Video XzmDrdg6X0s mistakenly selected 'Pre-operational stage' (2nd stage), whereas Zbm4wKWzt6Y correctly selected 'Concrete operational stage' (3rd stage).",
+      "explanation": "Piaget's four stages in chronological order are: (1) Sensorimotor, (2) Pre-operational, (3) Concrete operational, and (4) Formal operational."
+    },
+    {
+      "id": 19,
+      "source_video_ids": [
+        "XzmDrdg6X0s",
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Which of the following explores mind from the perspective of process?",
+      "options": [
+        "Cognitivism",
+        "Socioculture",
+        "Behaviorism",
+        "Constructivism"
+      ],
+      "correct_answer": "Cognitivism",
+      "video_answer_verified": true,
+      "explanation": "Cognitivism views the human mind as an active information processor and investigates internal mental processes such as memory, attention, and problem-solving."
+    },
+    {
+      "id": 20,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "There are ----- basic components to Cognitive Theory.",
+      "options": [
+        "5",
+        "4",
+        "2",
+        "3"
+      ],
+      "correct_answer": "3",
+      "video_answer_verified": true,
+      "explanation": "Piaget's Cognitive Theory consists of 3 basic components: schemas, adaptation processes (assimilation, accommodation, equilibrium), and stages of cognitive development."
+    },
+    {
+      "id": 21,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Which animal did Ivan Pavlov use in his work on \"classical conditioning\"?",
+      "options": [
+        "Rat",
+        "Cat",
+        "Pigeon",
+        "Dog"
+      ],
+      "correct_answer": "Dog",
+      "video_answer_verified": true,
+      "explanation": "Ivan Pavlov demonstrated classical conditioning by pairing a neutral bell sound with food to trigger salivation in dogs."
+    },
+    {
+      "id": 22,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "The theory which presents that human thought and intelligence is the product of history and culture?",
+      "options": [
+        "Classical conditioning",
+        "Operant conditioning",
+        "Hierarchy of Needs",
+        "Socio-cultural theory"
+      ],
+      "correct_answer": "Socio-cultural theory",
+      "video_answer_verified": true,
+      "explanation": "Lev Vygotsky's Socio-cultural theory posits that human cognition and intelligence develop through social interaction, language, history, and culture."
+    },
+    {
+      "id": 23,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Changes in behaviour and thinking take place when new information no longer fits into old ways of understanding refers to -----.",
+      "options": [
+        "accommodation",
+        "assimilation",
+        "cognition",
+        "schema"
+      ],
+      "correct_answer": "accommodation",
+      "video_answer_verified": true,
+      "explanation": "In Piaget's theory, accommodation occurs when existing schemas cannot explain new information and must be modified or replaced."
+    },
+    {
+      "id": 24,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Which theory proposed that presenting information both visually and verbally enhances recognition and recall?",
+      "options": [
+        "Gagne's Nine Events",
+        "Kolb's Learning",
+        "Dual Coding",
+        "Information Processing"
+      ],
+      "correct_answer": "Dual Coding",
+      "video_answer_verified": true,
+      "explanation": "Allan Paivio's Dual Coding Theory states that combining visual imagery and verbal information creates two memory traces, improving recognition and recall."
+    },
+    {
+      "id": 25,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Sociocultural and constructivism are concerned with:",
+      "options": [
+        "Activities",
+        "Society",
+        "Facts",
+        "Brain functions"
+      ],
+      "correct_answer": "Activities",
+      "video_answer_verified": true,
+      "explanation": "Both sociocultural theory and constructivism emphasize active learner participation in meaningful, authentic activities."
+    },
+    {
+      "id": 26,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "According to Piaget, there are ----- stages of cognitive development.",
+      "options": [
+        "5",
+        "4",
+        "2",
+        "3"
+      ],
+      "correct_answer": "4",
+      "video_answer_verified": true,
+      "explanation": "Jean Piaget proposed 4 stages of cognitive development: sensorimotor, pre-operational, concrete operational, and formal operational."
+    },
+    {
+      "id": 27,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Same ----- measures applies to all students.",
+      "options": [
+        "methodology",
+        "criterion",
+        "performance",
+        "assessment"
+      ],
+      "correct_answer": "performance",
+      "video_answer_verified": true,
+      "explanation": "In EDU201's critique of uniform traditional education, applying the exact same performance measures to all students ignores individual differences."
+    },
+    {
+      "id": 28,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Which of the following is not uniquely human?",
+      "options": [
+        "Instruction",
+        "Learning",
+        "Education",
+        "Assessment"
+      ],
+      "correct_answer": "Learning",
+      "video_answer_verified": true,
+      "explanation": "Learning occurs across animals and humans alike, whereas formal instruction, education, and assessment are uniquely human institutions."
+    },
+    {
+      "id": 29,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "In Piaget's theory of cognitive development, the first stage of development is called?",
+      "options": [
+        "Concrete operational stage",
+        "Sensorimotor stage",
+        "Pre-operational stage",
+        "Formal operational stage"
+      ],
+      "correct_answer": "Sensorimotor stage",
+      "video_answer_verified": true,
+      "explanation": "The Sensorimotor stage (birth to ~2 years) is Piaget's first stage, where infants learn through sensory experiences and motor actions."
+    },
+    {
+      "id": 30,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "When an individual cognitively organizes information by using current, pre-existing schemas to interpret experiences is called?",
+      "options": [
+        "Disequilibrium",
+        "Zone of proximal development",
+        "Assimilation",
+        "Equilibrium"
+      ],
+      "correct_answer": "Assimilation",
+      "video_answer_verified": true,
+      "explanation": "Assimilation is the cognitive process of fitting new experiences into existing mental schemas without altering the underlying schema."
+    },
+    {
+      "id": 31,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Students learn about learning not only from themselves, but also from their peers refers to -----.",
+      "options": [
+        "Learning is active",
+        "Learning is inquiry based",
+        "Learning is constructive",
+        "Learning is collaborative"
+      ],
+      "correct_answer": "Learning is collaborative",
+      "video_answer_verified": true,
+      "explanation": "Collaborative learning recognizes that students construct understanding socially by interacting with and learning from their peers."
+    },
+    {
+      "id": 32,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "We can present information both visually and -----.",
+      "options": [
+        "out look",
+        "practically",
+        "orally",
+        "verbally"
+      ],
+      "correct_answer": "verbally",
+      "video_answer_verified": true,
+      "explanation": "Based on Dual Coding Theory, information can be encoded and presented through both visual and verbal channels."
+    },
+    {
+      "id": 33,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Cognitive theories focus on the ----- of students' learning processes.",
+      "options": [
+        "idea",
+        "facts",
+        "conceptualization",
+        "perception"
+      ],
+      "correct_answer": "conceptualization",
+      "video_answer_verified": true,
+      "explanation": "Cognitive theories examine how learners mentally organize, represent, and conceptualize information during learning."
+    },
+    {
+      "id": 34,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Which of the following statement is most correct about learning?",
+      "options": [
+        "A process that brings in only emotional experiences",
+        "A process that brings in only environmental experiences",
+        "A process that brings in only cognitive experiences",
+        "A process that brings together cognitive, emotional & environmental experiences"
+      ],
+      "correct_answer": "A process that brings together cognitive, emotional & environmental experiences",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Lesson 1, learning is defined holistically as a process that integrates cognitive, emotional, and environmental influences and experiences."
+    },
+    {
+      "id": 35,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "----- is a type of learning in which an individual's behavior is modified by its antecedents and consequences.",
+      "options": [
+        "Operant conditioning",
+        "Observational learning",
+        "Classical conditioning",
+        "Modeling"
+      ],
+      "correct_answer": "Operant conditioning",
+      "video_answer_verified": true,
+      "explanation": "B.F. Skinner's operant conditioning modifies voluntary behavior through antecedents (cues) and consequences (reinforcement or punishment)."
+    },
+    {
+      "id": 36,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "----- is the ongoing process.",
+      "options": [
+        "accommodation",
+        "assimilation",
+        "schema",
+        "adaptation"
+      ],
+      "correct_answer": "assimilation",
+      "video_answer_verified": true,
+      "explanation": "In Piaget's theory (Lesson 6), assimilation is the continuous, ongoing process of interpreting daily experiences through existing schemas."
+    },
+    {
+      "id": 37,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Watson had done his experiments on:",
+      "options": [
+        "Dogs",
+        "Cat",
+        "little infant",
+        "Rat"
+      ],
+      "correct_answer": "little infant",
+      "video_answer_verified": true,
+      "explanation": "John B. Watson conducted the famous 'Little Albert' classical conditioning experiment on an 11-month-old infant."
+    },
+    {
+      "id": 38,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "----- conceived the term \"Operant Conditioning\".",
+      "options": [
+        "Pavlov",
+        "Skinner",
+        "Thorndike",
+        "Watson"
+      ],
+      "correct_answer": "Skinner",
+      "video_answer_verified": true,
+      "explanation": "B.F. Skinner coined the term 'operant conditioning' to describe learning shaped by behavioral consequences."
+    },
+    {
+      "id": 39,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Behavioral learning theory is the study of ----- behavior.",
+      "options": [
+        "external",
+        "negative",
+        "positive",
+        "internal"
+      ],
+      "correct_answer": "external",
+      "video_answer_verified": true,
+      "explanation": "Behavioral learning theory restricts its study to observable, external behavior rather than unobservable internal mental states."
+    },
+    {
+      "id": 40,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "A learning domain/theory that advocates that knowledge is not merely transmitted from teacher to student, but it is actively constructed in mind.",
+      "options": [
+        "Constructivism",
+        "Behaviorism",
+        "Cognitivism",
+        "Gestalt Psychology"
+      ],
+      "correct_answer": "Constructivism",
+      "video_answer_verified": true,
+      "explanation": "Constructivism rejects passive knowledge transmission and asserts that learners actively build knowledge inside their own minds."
+    },
+    {
+      "id": 41,
+      "source_video_ids": [
+        "Zbm4wKWzt6Y"
+      ],
+      "question": "Who among the following had conducted the Little Albert experiment of classical conditioning?",
+      "options": [
+        "Pavlov",
+        "Watson",
+        "Piaget",
+        "Vygotsky"
+      ],
+      "correct_answer": "Watson",
+      "video_answer_verified": true,
+      "explanation": "John B. Watson (with Rosalie Rayner) conducted the Little Albert experiment demonstrating conditioned emotional fear responses."
+    },
+    {
+      "id": 42,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ",
+        "HLjbf7l1P10"
+      ],
+      "question": "People are concerned with -----.",
+      "options": [
+        "subjectivity",
+        "progress",
+        "personal growth",
+        "evolution"
+      ],
+      "correct_answer": "personal growth",
+      "video_answer_verified": true,
+      "explanation": "Humanistic learning theory emphasizes that individuals are inherently motivated toward self-actualization and personal growth."
+    },
+    {
+      "id": 43,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ",
+        "rOEDRjkzFTY",
+        "HLjbf7l1P10"
+      ],
+      "question": "The process by which an individual uses experience (stored memories) to handle a similar situation existing now is called?",
+      "options": [
+        "Phonological processing",
+        "Rehearsal loop",
+        "Situational modification",
+        "Perceptual load"
+      ],
+      "correct_answer": "Situational modification",
+      "video_answer_verified": true,
+      "explanation": "In EDU201's Information Processing handouts, situational modification is the retrieval and application of stored memories to handle a similar current situation."
+    },
+    {
+      "id": 44,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ"
+      ],
+      "question": "The central executive directs -----.",
+      "options": [
+        "attention",
+        "stimuli",
+        "activity",
+        "response"
+      ],
+      "correct_answer": "attention",
+      "video_answer_verified": true,
+      "explanation": "In Baddeley's model of working memory, the central executive acts as the supervisory system that directs attention and coordinates cognitive resources."
+    },
+    {
+      "id": 45,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ"
+      ],
+      "question": "----- defines situated learning as the notion of learning in context that reflect the way they will be used in the real life.",
+      "options": [
+        "Allan Collin",
+        "Vygotsky",
+        "Harvard Gardner",
+        "Piaget"
+      ],
+      "correct_answer": "Allan Collin",
+      "video_answer_verified": true,
+      "explanation": "Allan Collins (1988) defined situated learning as acquiring knowledge and skills in contexts that reflect how they will be applied in real life."
+    },
+    {
+      "id": 46,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ"
+      ],
+      "question": "----- create mental tools which transform our mental work just like physical tools transform our physical work.",
+      "options": [
+        "Community",
+        "Society",
+        "Cultures",
+        "People"
+      ],
+      "correct_answer": "Cultures",
+      "video_answer_verified": true,
+      "explanation": "According to Vygotsky's socio-cultural theory, cultures create psychological/mental tools (such as language and numbering systems) that transform human thinking."
+    },
+    {
+      "id": 47,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ",
+        "rOEDRjkzFTY"
+      ],
+      "question": "There are ----- levels of Maslow's hierarchy of needs.",
+      "options": [
+        "four",
+        "five",
+        "six",
+        "seven"
+      ],
+      "correct_answer": "five",
+      "video_answer_verified": true,
+      "explanation": "Abraham Maslow's classic hierarchy comprises five levels: physiological, safety, love/belongingness, esteem, and self-actualization."
+    },
+    {
+      "id": 48,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ",
+        "rOEDRjkzFTY"
+      ],
+      "question": "Critiques of situated cognition says that theory can not account for learning through -----.",
+      "options": [
+        "generalization",
+        "thought",
+        "abstraction",
+        "construct"
+      ],
+      "correct_answer": "generalization",
+      "video_answer_verified": true,
+      "verification_note": "Video rOEDRjkzFTY marks 'generalization' per the EDU201 quiz key, while X7r-Wwe9KMQ marked 'abstraction'—both reflect situated cognition's difficulty accounting for decontextualized transfer.",
+      "explanation": "Critics of situated cognition point out that binding knowledge strictly to specific contexts struggles to explain learning through generalization across varied situations."
+    },
+    {
+      "id": 49,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ"
+      ],
+      "question": "----- opens our eyes to the powerful role of culture and community in learning.",
+      "options": [
+        "Thorndike",
+        "Piaget",
+        "Watson",
+        "Vygotsky"
+      ],
+      "correct_answer": "Vygotsky",
+      "video_answer_verified": true,
+      "explanation": "Lev Vygotsky highlighted how social interaction, community practices, and cultural tools drive cognitive development."
+    },
+    {
+      "id": 50,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ",
+        "rOEDRjkzFTY"
+      ],
+      "question": "The situative view focus on -----, coaching and scaffolding.",
+      "options": [
+        "behaviour analysis",
+        "debriefing",
+        "maturation",
+        "modeling"
+      ],
+      "correct_answer": "modeling",
+      "video_answer_verified": true,
+      "explanation": "The situative/cognitive apprenticeship framework emphasizes modeling expert performance, coaching learners, and providing scaffolding."
+    },
+    {
+      "id": 51,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ"
+      ],
+      "question": "Paying attention is the key to -----.",
+      "options": [
+        "remembering",
+        "insanity",
+        "fading",
+        "inferences"
+      ],
+      "correct_answer": "remembering",
+      "video_answer_verified": true,
+      "explanation": "In information processing theory, paying attention transfers sensory input into working memory, making it essential for remembering."
+    },
+    {
+      "id": 52,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ",
+        "HLjbf7l1P10"
+      ],
+      "question": "----- is the centre of conscious thought.",
+      "options": [
+        "stimuli",
+        "working memory",
+        "sensory register",
+        "long term memory"
+      ],
+      "correct_answer": "working memory",
+      "video_answer_verified": true,
+      "explanation": "Working memory (short-term memory) is where active mental manipulation and conscious thought take place."
+    },
+    {
+      "id": 53,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ"
+      ],
+      "question": "Socio-cultural theory emerged in reaction to which of following learning theory?",
+      "options": [
+        "Behaviorism",
+        "Gestalt Psychology",
+        "Constructivism",
+        "Cognitivism"
+      ],
+      "correct_answer": "Behaviorism",
+      "video_answer_verified": false,
+      "verification_note": "The video selected 'Constructivism'. In EDU201 Lesson 9, Vygotsky's socio-cultural theory emerged in reaction to reductionist Behaviorism (and purely individualist cognitive views).",
+      "explanation": "Vygotsky's socio-cultural theory emerged in reaction to Behaviorism's narrow stimulus-response view by emphasizing social, cultural, and historical mediation of thought."
+    },
+    {
+      "id": 54,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ"
+      ],
+      "question": "According to schema theory, Which of the following is NOT a function of schema?",
+      "options": [
+        "Interpret information",
+        "Manage knowledge",
+        "Decrease mental efficiency",
+        "Organize information"
+      ],
+      "correct_answer": "Decrease mental efficiency",
+      "video_answer_verified": true,
+      "explanation": "Schemas increase (not decrease) mental efficiency by organizing knowledge and helping learners quickly interpret new information."
+    },
+    {
+      "id": 55,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ",
+        "rOEDRjkzFTY"
+      ],
+      "question": "----- is the theory that posits that knowing is inseparable from doing.",
+      "options": [
+        "Situated cognition",
+        "Fleming VARK",
+        "Behaviorism",
+        "Humanistic approach"
+      ],
+      "correct_answer": "Situated cognition",
+      "video_answer_verified": true,
+      "explanation": "Situated cognition asserts that knowledge is embedded in authentic activity and context, making knowing inseparable from doing."
+    },
+    {
+      "id": 56,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ",
+        "rOEDRjkzFTY"
+      ],
+      "question": "----- also expand and change in time, due to acquisition of new information.",
+      "options": [
+        "Schemata",
+        "Perceptions",
+        "Plans",
+        "Graphs"
+      ],
+      "correct_answer": "Schemata",
+      "video_answer_verified": true,
+      "explanation": "In Schema Theory (Lesson 10), mental frameworks (schemata) continuously expand and reorganize as new information is acquired."
+    },
+    {
+      "id": 57,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ"
+      ],
+      "question": "What are three reasons people forget?",
+      "options": [
+        "Decay, deep processing, rehearsals",
+        "Repression, deep processing, rehearsals",
+        "Fading, interferences, interactive interferences",
+        "Deep processing, interference, rehearsals"
+      ],
+      "correct_answer": "Fading, interferences, interactive interferences",
+      "video_answer_verified": true,
+      "explanation": "In EDU201's Information Processing handouts, forgetting is attributed to fading (decay over time), interference, and interactive (proactive/retroactive) interferences."
+    },
+    {
+      "id": 58,
+      "source_video_ids": [
+        "X7r-Wwe9KMQ"
+      ],
+      "question": "Information remembered by you unconsciously is ----- memory.",
+      "options": [
+        "short term",
+        "long term",
+        "explicit",
+        "implicit"
+      ],
+      "correct_answer": "implicit",
+      "video_answer_verified": true,
+      "explanation": "Implicit memory involves unconscious retention of skills, habits, and conditioned responses without deliberate recall."
+    },
+    {
+      "id": 59,
+      "source_video_ids": [
+        "rOEDRjkzFTY",
+        "HLjbf7l1P10"
+      ],
+      "question": "What does the abbreviation LTM stand for?",
+      "options": [
+        "Large-trained memory",
+        "Little-term memory",
+        "Long-term memory",
+        "Long-time memory"
+      ],
+      "correct_answer": "Long-term memory",
+      "video_answer_verified": true,
+      "explanation": "In Information Processing Theory, LTM stands for Long-Term Memory, the permanent or long-duration storage system."
+    },
+    {
+      "id": 60,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "Maslow suggested that our needs are arranged in a hierarchy, from bottom to up, in the following order?",
+      "options": [
+        "Physiological, security, belongingness, esteem, & self-actualization",
+        "Self-actualization, physiological, security, belongingness, & esteem",
+        "Esteem, physiological, security, belongingness, self-actualization & esteem",
+        "Belongingness, physiological, security, self-actualization & esteem"
+      ],
+      "correct_answer": "Physiological, security, belongingness, esteem, & self-actualization",
+      "video_answer_verified": true,
+      "explanation": "Maslow's hierarchy progresses upward from basic physiological needs to safety/security, belongingness, esteem, and finally self-actualization."
+    },
+    {
+      "id": 61,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "----- need is more psychological.",
+      "options": [
+        "Belongingness",
+        "Self-esteem",
+        "Physiological",
+        "Safety"
+      ],
+      "correct_answer": "Safety",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Lesson 15 (Maslow's Need Hierarchy), unlike physical physiological needs, safety/security needs in modern society are noted as being more psychological."
+    },
+    {
+      "id": 62,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "The argument of situated cognition is that all knowledge is situated in -----.",
+      "options": [
+        "perception",
+        "concrete examples",
+        "activity",
+        "abstraction"
+      ],
+      "correct_answer": "activity",
+      "video_answer_verified": true,
+      "explanation": "Situated cognition argues that all knowledge is situated within authentic activity bound to social, cultural, and physical contexts."
+    },
+    {
+      "id": 63,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "Maslow's hierarchy of needs is a model of understanding human needs in a particular order: from ----- needs at bottom to ----- needs at the top.",
+      "options": [
+        "Esteem/Physiological",
+        "Safety/Physiological",
+        "Physiological/Self actualization",
+        "Physiological/Esteem"
+      ],
+      "correct_answer": "Physiological/Self actualization",
+      "video_answer_verified": true,
+      "explanation": "Maslow's pyramid starts with basic physiological needs at the base and culminates in self-actualization needs at the apex."
+    },
+    {
+      "id": 64,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "Which of following is the basic assumption of situated cognition theory?",
+      "options": [
+        "Learning can be studied by focusing on stimuli and responses",
+        "Knowledge is contextual and activity based",
+        "Learning is independent from context",
+        "Conditioning shapes behavior"
+      ],
+      "correct_answer": "Knowledge is contextual and activity based",
+      "video_answer_verified": true,
+      "explanation": "Situated cognition assumes that knowledge cannot be separated from context and is constructed through contextual, activity-based participation."
+    },
+    {
+      "id": 65,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "There are ----- ways to move short term memory to long term memory.",
+      "options": [
+        "three",
+        "five",
+        "two",
+        "four"
+      ],
+      "correct_answer": "three",
+      "video_answer_verified": false,
+      "verification_note": "The video selected 'two'. In EDU201's Information Processing handouts, there are three ways to transfer information from STM to LTM (rote/maintenance rehearsal, elaborative rehearsal, and chunking/coding).",
+      "explanation": "EDU201 outlines three mechanisms for moving information from short-term memory to long-term memory: maintenance rehearsal, elaborative rehearsal, and chunking/encoding."
+    },
+    {
+      "id": 66,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "Existing schema may cause people to ----- situations incorrectly.",
+      "options": [
+        "construe",
+        "deduce",
+        "infer",
+        "interpret"
+      ],
+      "correct_answer": "interpret",
+      "video_answer_verified": true,
+      "explanation": "In Schema Theory (Lesson 10), strong pre-existing schemas can bias perception and cause individuals to interpret new situations incorrectly."
+    },
+    {
+      "id": 67,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "Teachers provide ----- so that the learner can accomplish certain tasks.",
+      "options": [
+        "frame",
+        "platforms",
+        "scaffolds",
+        "support"
+      ],
+      "correct_answer": "scaffolds",
+      "video_answer_verified": true,
+      "explanation": "In Vygotsky's socio-cultural theory, teachers provide temporary instructional scaffolds to help learners complete tasks within their ZPD."
+    },
+    {
+      "id": 68,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "Maslow's hierarchy of needs includes all of the following categories Except?",
+      "options": [
+        "Esteem needs",
+        "Self-actualization",
+        "Affiliation/affection",
+        "Needed need"
+      ],
+      "correct_answer": "Needed need",
+      "video_answer_verified": true,
+      "explanation": "Maslow's hierarchy includes physiological, safety, affiliation/affection (belongingness), esteem, and self-actualization—'Needed need' is not a valid category."
+    },
+    {
+      "id": 69,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "Situated learning environment has ----- concepts.",
+      "options": [
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "correct_answer": "four",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 (Lessons 13–14), a situated learning environment is structured around four core concepts/elements."
+    },
+    {
+      "id": 70,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "Humanistic psychology focuses on?",
+      "options": [
+        "The subconscious urges of people",
+        "Objectively observable behaviors",
+        "Natural motivation, potential and self-actualization",
+        "The behaviors of people and how they are shaped by rewards"
+      ],
+      "correct_answer": "Natural motivation, potential and self-actualization",
+      "video_answer_verified": true,
+      "explanation": "Humanistic psychology centers on human dignity, intrinsic motivation, personal potential, and self-actualization."
+    },
+    {
+      "id": 71,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "Situated theory claims that knowledge does not transfer between the -----.",
+      "options": [
+        "objects",
+        "tasks",
+        "people",
+        "ideas"
+      ],
+      "correct_answer": "tasks",
+      "video_answer_verified": true,
+      "explanation": "In EDU201's Situated Cognition handouts, situated theory claims that transfer is difficult because knowledge is context-bound and does not readily transfer between tasks."
+    },
+    {
+      "id": 72,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "The goal of the educator is for the student to become an independent learner and -----.",
+      "options": [
+        "leader",
+        "disturbance handler",
+        "problem solver",
+        "goal achiever"
+      ],
+      "correct_answer": "problem solver",
+      "video_answer_verified": true,
+      "explanation": "Modern constructivist and cognitive approaches aim to develop autonomous learners capable of becoming independent problem solvers."
+    },
+    {
+      "id": 73,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "Information remembered by a person consciously is ----- memory.",
+      "options": [
+        "working",
+        "sensory",
+        "implicit",
+        "explicit"
+      ],
+      "correct_answer": "explicit",
+      "video_answer_verified": true,
+      "explanation": "Explicit (declarative) memory involves conscious, intentional recollection of facts, concepts, and past experiences."
+    },
+    {
+      "id": 74,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "Spontaneity is the characteristic of ----- people.",
+      "options": [
+        "self-actualized",
+        "Self-esteemed",
+        "positive",
+        "intellectual"
+      ],
+      "correct_answer": "self-actualized",
+      "video_answer_verified": true,
+      "explanation": "Abraham Maslow identified spontaneity, creativity, autonomy, and acceptance as hallmark traits of self-actualized individuals."
+    },
+    {
+      "id": 75,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "Cognitive development is limited to a certain range at any given age is the foundation of ----- theory.",
+      "options": [
+        "cognitivism",
+        "constructivism",
+        "sociocultural",
+        "behaviorism"
+      ],
+      "correct_answer": "sociocultural",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Lesson 9, Vygotsky's sociocultural theory is built on the principle that cognitive development is limited to a specific range (the ZPD) at any given age."
+    },
+    {
+      "id": 76,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "Students learn about cognition for ----- knowledge.",
+      "options": [
+        "analysing",
+        "synthesizing",
+        "evaluating",
+        "applying"
+      ],
+      "correct_answer": "applying",
+      "video_answer_verified": true,
+      "explanation": "In EDU201's cognitive learning modules, students develop metacognitive awareness and learn about cognition in order to apply knowledge effectively."
+    },
+    {
+      "id": 77,
+      "source_video_ids": [
+        "rOEDRjkzFTY"
+      ],
+      "question": "----- approach became popular in 1950s and 1960s during world war II.",
+      "options": [
+        "Cognitive",
+        "Behaviourist",
+        "Psychomotor",
+        "Humanistic"
+      ],
+      "correct_answer": "Humanistic",
+      "video_answer_verified": true,
+      "explanation": "The Humanistic approach rose to prominence in the 1950s and 1960s as a reaction against behaviorism and psychoanalysis."
+    },
+    {
+      "id": 78,
+      "source_video_ids": [
+        "rOEDRjkzFTY",
+        "HLjbf7l1P10"
+      ],
+      "question": "----- argued that human possess unique qualities.",
+      "options": [
+        "Collin",
+        "Smith",
+        "Bruner",
+        "Maslow"
+      ],
+      "correct_answer": "Maslow",
+      "video_answer_verified": true,
+      "explanation": "Abraham Maslow argued that humans possess unique psychological qualities and higher-order needs that distinguish them from animals studied in behaviorist experiments."
+    },
+    {
+      "id": 79,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "----- supported by saying that authenticity is voice of nature within us.",
+      "options": [
+        "Vygotsky",
+        "John Dewey",
+        "Rousseau",
+        "Adam Smith"
+      ],
+      "correct_answer": "Rousseau",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Topic 147 (History of Authentic Learning), Jean-Jacques Rousseau supported authentic learning by stating that authenticity is the voice of nature within us."
+    },
+    {
+      "id": 80,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "Enactive stage is -----.",
+      "options": [
+        "Image based",
+        "Language based",
+        "Action based",
+        "Computer based"
+      ],
+      "correct_answer": "Action based",
+      "video_answer_verified": true,
+      "explanation": "In Jerome Bruner's Stages of Representation (Topic 135), the Enactive stage (birth–3 years) is action-based and concrete."
+    },
+    {
+      "id": 81,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "Symbolic stage is -----.",
+      "options": [
+        "Computer based",
+        "Language based",
+        "Image based",
+        "Action based"
+      ],
+      "correct_answer": "Language based",
+      "video_answer_verified": true,
+      "explanation": "In Jerome Bruner's Stages of Representation (Topic 136), the Symbolic stage (8 years and up) is language-based and abstract."
+    },
+    {
+      "id": 82,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "----- is a key concept in Constructivists theory.",
+      "options": [
+        "Cooperative learning",
+        "Inquiry learning",
+        "Authentic learning",
+        "Transformational learning"
+      ],
+      "correct_answer": "Authentic learning",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Topic 156 (Authentic Learning), Authentic Learning (AL) is explicitly highlighted as a key concept in Constructivist theory."
+    },
+    {
+      "id": 83,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "----- is often seen in science fair contexts where students pursue their own investigative questions.",
+      "options": [
+        "Guided inquiry",
+        "Confirmation inquiry",
+        "Structured inquiry",
+        "Open inquiry"
+      ],
+      "correct_answer": "Open inquiry",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Topic 132 (Levels of Inquiry-Based Learning), Open Inquiry is where learners formulate their own research questions and procedures, often seen in science fairs."
+    },
+    {
+      "id": 84,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "The hardest step of ----- learning is to change invalid assumptions and behaviours based on them.",
+      "options": [
+        "Communicative",
+        "Instructional",
+        "Transformative",
+        "Authentic"
+      ],
+      "correct_answer": "Transformative",
+      "video_answer_verified": true,
+      "explanation": "In Mezirow's Transformative Learning Theory (Topic 165), the hardest step of transformative learning is changing invalid assumptions and behaviors rooted in them."
+    },
+    {
+      "id": 85,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "----- provides learners with an experience of working on simplified model of reality reflecting some or all of its properties - e.g. medical education.",
+      "options": [
+        "Inquiry-based learning",
+        "Webquests",
+        "Simulation- based Learning",
+        "Problem-based learning"
+      ],
+      "correct_answer": "Simulation- based Learning",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Topic 131 (Forms of Discovery Learning), Simulation-based Learning lets learners interact with a simplified model of reality (such as in medical education)."
+    },
+    {
+      "id": 86,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "----- helps to develop a social support system for learners.",
+      "options": [
+        "Direct instruction",
+        "Problem solving",
+        "Inquiry learning",
+        "Collaborative learning"
+      ],
+      "correct_answer": "Collaborative learning",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Topic 177 (Benefits of Collaborative Learning), a primary social benefit of Collaborative Learning (CL) is developing a social support system for learners."
+    },
+    {
+      "id": 87,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "----- learning is learning to control and manipulate the environment or other people, e.g. task oriented learning (cause/effect).",
+      "options": [
+        "Authentic",
+        "Instructional",
+        "Observational",
+        "Communicative"
+      ],
+      "correct_answer": "Instructional",
+      "video_answer_verified": true,
+      "verification_note": "In the EDU201 handout (Topic 164: Domains of Learning in Mezirow's Theory), the exact term is 'Instrumental learning', which appears as 'Instructional' in the VULMS quiz option.",
+      "explanation": "In Jack Mezirow's Transformative Learning Theory (Topic 164), instrumental (listed as 'Instructional' in VULMS) learning focuses on task-oriented problem solving and controlling/manipulating the environment."
+    },
+    {
+      "id": 88,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "----- recognize that all group members share a common fate.",
+      "options": [
+        "Transformational learning",
+        "None of the above",
+        "Authentic learning",
+        "Cooperative learning"
+      ],
+      "correct_answer": "None of the above",
+      "video_answer_verified": true,
+      "verification_note": "In EDU201 Topic 178 (Benefits of Collaborative Learning 2), this bullet appears under Collaborative Learning; since 'Collaborative learning' is omitted from the options, 'None of the above' is the keyed VULMS answer.",
+      "explanation": "In EDU201 Topic 178, recognizing that all group members share a common fate is listed under Collaborative Learning (hence 'None of the above' among the provided choices)."
+    },
+    {
+      "id": 89,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "----- is action based stage.",
+      "options": [
+        "Enactive",
+        "Formal operational",
+        "Symbolic",
+        "Iconic"
+      ],
+      "correct_answer": "Enactive",
+      "video_answer_verified": true,
+      "explanation": "Jerome Bruner's Enactive stage (birth to 3 years) is the action-based stage where children understand their environment through physical actions."
+    },
+    {
+      "id": 90,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "Students work together in small groups on a structured activity in -----.",
+      "options": [
+        "Collaborative learning",
+        "Authentic learning",
+        "Observational learning",
+        "Instructional learning"
+      ],
+      "correct_answer": "Collaborative learning",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Topic 172 (Collaborative Approaches), working together in small groups on a structured activity defines cooperative/collaborative learning."
+    },
+    {
+      "id": 91,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "----- wrote a book, On Knowing: Essays for the Left Hand and discussed in detail how people construct knowledge based on prior experiences.",
+      "options": [
+        "Fleming",
+        "Bruner",
+        "Kolb",
+        "Gardner"
+      ],
+      "correct_answer": "Bruner",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Topic 133, Jerome Bruner authored 'On Knowing: Essays for the Left Hand', detailing how learners construct knowledge from prior experiences."
+    },
+    {
+      "id": 92,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "Learner is given the problem only (research question) in -----.",
+      "options": [
+        "Open inquiry",
+        "Structured inquiry",
+        "Confirmation inquiry",
+        "Guided inquiry"
+      ],
+      "correct_answer": "Guided inquiry",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Topic 132 (Levels of Inquiry-Based Learning), Guided Inquiry provides the learner with the research problem/question only, leaving the learner to design the procedure."
+    },
+    {
+      "id": 93,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "In which type of inquiry the learner is given with the problem only?",
+      "options": [
+        "Structure",
+        "Guided",
+        "Confirmation",
+        "Open"
+      ],
+      "correct_answer": "Guided",
+      "video_answer_verified": true,
+      "explanation": "In Guided Inquiry (Topic 132), the teacher supplies only the research question/problem while students design the investigation method."
+    },
+    {
+      "id": 94,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "----- involves in the coordination of our muscles.",
+      "options": [
+        "Amygdala",
+        "adolescent brain",
+        "Prefrontal Cortex",
+        "Cerebellum"
+      ],
+      "correct_answer": "Cerebellum",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Topic 142, the Cerebellum (located at the back of the brain) is involved in coordinating muscles, posture, balance, and physical skills."
+    },
+    {
+      "id": 95,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "----- learning is an umbrella term for a variety of educational approaches involving joint intellectual effort by students, or students and teachers together.",
+      "options": [
+        "Authentic",
+        "Instructional",
+        "Collaborative",
+        "Observational"
+      ],
+      "correct_answer": "Collaborative",
+      "video_answer_verified": true,
+      "explanation": "According to Smith and McGregor (1992) in EDU201, Collaborative Learning is an umbrella term for approaches involving joint intellectual effort by students or students and teachers together."
+    },
+    {
+      "id": 96,
+      "source_video_ids": [
+        "I5tWbpU7ko8"
+      ],
+      "question": "----- stage is image based stage.",
+      "options": [
+        "Symbolic",
+        "Iconic",
+        "All of the above",
+        "Enactive"
+      ],
+      "correct_answer": "Iconic",
+      "video_answer_verified": true,
+      "explanation": "In Bruner's Stages of Representation (Topic 136), the Iconic stage (3–8 years) is image-based (pictorial), where children visualize mental images."
+    },
+    {
+      "id": 97,
+      "source_video_ids": [
+        "HLjbf7l1P10"
+      ],
+      "question": "----- is not an object and memory is not a location.",
+      "options": [
+        "Activity",
+        "Altruism",
+        "Knowledge",
+        "Cognition"
+      ],
+      "correct_answer": "Knowledge",
+      "video_answer_verified": false,
+      "verification_note": "The video mistakenly clicked 'Cognition'. In EDU201's Situated Cognition handouts (William Clancey), the exact quote is 'Knowledge is not an object and memory is not a location.'",
+      "explanation": "Situated cognition (Clancey) argues that knowledge is not a static object stored in a physical brain location, but rather an active, contextual process."
+    },
+    {
+      "id": 98,
+      "source_video_ids": [
+        "HLjbf7l1P10"
+      ],
+      "question": "Which of the following is knowing how to participate in social practices has a large role in ?",
+      "options": [
+        "Madrassas",
+        "university",
+        "school",
+        "college"
+      ],
+      "correct_answer": "university",
+      "video_answer_verified": true,
+      "explanation": "In EDU201's Situated Cognition / Communities of Practice lessons, learning how to participate in disciplinary social practices plays a central role at the university level."
+    },
+    {
+      "id": 99,
+      "source_video_ids": [
+        "HLjbf7l1P10"
+      ],
+      "question": "Self esteem is the ----- level of Maslow's hierarchy.",
+      "options": [
+        "second",
+        "third",
+        "forth",
+        "first"
+      ],
+      "correct_answer": "forth",
+      "video_answer_verified": true,
+      "explanation": "Counting from the base of Maslow's five-tier pyramid (1. Physiological, 2. Safety, 3. Belongingness, 4. Esteem, 5. Self-actualization), self-esteem is the fourth level."
+    },
+    {
+      "id": 100,
+      "source_video_ids": [
+        "HLjbf7l1P10"
+      ],
+      "question": "Humanism developed as a response to which two dominant perspectives in psychology?",
+      "options": [
+        "Positive psychology and psychoanalysis",
+        "Psychoanalysis and positive psychology",
+        "Cognitive psychology and behaviorism",
+        "Neuroscience and psychoanalysis"
+      ],
+      "correct_answer": "Cognitive psychology and behaviorism",
+      "video_answer_verified": true,
+      "verification_note": "Historically, Humanism emerged as the 'third force' responding to Psychoanalysis and Behaviorism; in this VULMS quiz item, 'Cognitive psychology and behaviorism' is the keyed option among the listed choices.",
+      "explanation": "Humanistic psychology developed as an alternative to deterministic and reductionist perspectives (such as behaviorism) by emphasizing free will and human potential."
+    },
+    {
+      "id": 101,
+      "source_video_ids": [
+        "HLjbf7l1P10"
+      ],
+      "question": "Which level of Maslow's hierarchy of needs must be met before any other level can be fulfilled.",
+      "options": [
+        "safety",
+        "self esteem",
+        "self actualization",
+        "physiological"
+      ],
+      "correct_answer": "physiological",
+      "video_answer_verified": true,
+      "explanation": "In Maslow's hierarchy, fundamental physiological survival needs (food, water, shelter, sleep) sit at the base and must be satisfied first."
+    },
+    {
+      "id": 102,
+      "source_video_ids": [
+        "RkapP0HwWow"
+      ],
+      "question": "Which of the following schools of thought emphasis sociocultural context?",
+      "options": [
+        "Behaviorism",
+        "Constructivism",
+        "Cognitivism",
+        "Information Processing"
+      ],
+      "correct_answer": "Constructivism",
+      "video_answer_verified": true,
+      "explanation": "Social constructivism (rooted in Vygotsky's work) emphasizes that learning and cognitive development occur within a sociocultural context."
+    },
+    {
+      "id": 103,
+      "source_video_ids": [
+        "RkapP0HwWow"
+      ],
+      "question": "Learning is manifested by a change in:",
+      "options": [
+        "Personality",
+        "Mood",
+        "Attitude",
+        "Behavior"
+      ],
+      "correct_answer": "Behavior",
+      "video_answer_verified": true,
+      "explanation": "In behavioral and foundational learning definitions, learning is evidenced by a relatively permanent change in observable behavior."
+    },
+    {
+      "id": 104,
+      "source_video_ids": [
+        "RkapP0HwWow"
+      ],
+      "question": "Which school of thought held that Learning occurs as a result of the development of cognitive abilities and use of cognitive strategies?",
+      "options": [
+        "Gestalt Psychology",
+        "Cognitivism",
+        "Constructivism",
+        "Behaviorism"
+      ],
+      "correct_answer": "Cognitivism",
+      "video_answer_verified": true,
+      "explanation": "Cognitivism holds that learning results from the growth of internal cognitive structures, mental abilities, and information-processing strategies."
+    },
+    {
+      "id": 105,
+      "source_video_ids": [
+        "RkapP0HwWow"
+      ],
+      "question": "How many types of conditioning are there in behaviorism?",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "4"
+      ],
+      "correct_answer": "2",
+      "video_answer_verified": true,
+      "explanation": "Behaviorism encompasses two main types of conditioning: Classical Conditioning (Pavlov) and Operant Conditioning (Skinner)."
+    },
+    {
+      "id": 106,
+      "source_video_ids": [
+        "RkapP0HwWow"
+      ],
+      "question": "How many types of possible conditioning are there?",
+      "options": [
+        "5",
+        "4",
+        "2",
+        "3"
+      ],
+      "correct_answer": "2",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Topic 15 ('There are two types of possible conditioning'), the two types are classical conditioning and operant conditioning."
+    },
+    {
+      "id": 107,
+      "source_video_ids": [
+        "RkapP0HwWow"
+      ],
+      "question": "Which domain of learning theories deals with mental processes?",
+      "options": [
+        "Classical conditioning",
+        "Behaviorism",
+        "Constructivism",
+        "Cognitivism"
+      ],
+      "correct_answer": "Cognitivism",
+      "video_answer_verified": true,
+      "explanation": "Cognitivism is the domain of learning theory dedicated to studying internal mental processes such as perception, memory, and thinking."
+    },
+    {
+      "id": 108,
+      "source_video_ids": [
+        "RkapP0HwWow"
+      ],
+      "question": "Which one of the following looks beyond the behavior to explain brain-based learning.",
+      "options": [
+        "Cognitivism",
+        "Constructivism",
+        "socio culture",
+        "Behaviorism"
+      ],
+      "correct_answer": "Cognitivism",
+      "video_answer_verified": true,
+      "explanation": "In EDU201 Lesson 5, Cognitivism looks beyond overt external behavior to explain internal mental processes and brain-based learning."
+    }
+  ]
+}

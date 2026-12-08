@@ -17,6 +17,15 @@ export const COURSES: CourseMeta[] = [
     dataPath: "/data/midterm/edu101.json",
     examScope: "Lectures 1–18 • Quizzes 1 & 2",
   },
+  {
+    id: "edu201-midterm",
+    code: "EDU201",
+    title: "Learning Theories",
+    category: "Mid-Term",
+    totalQuestions: 108,
+    dataPath: "/data/midterm/edu201.json",
+    examScope: "Quizzes 1 & 2 Bank",
+  },
 ];
 
 export function getCourseById(id: string): CourseMeta | undefined {
