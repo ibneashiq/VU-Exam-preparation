@@ -1,0 +1,2402 @@
+{
+  "course": "EDU301 - General Methods of Teaching (Virtual University)",
+  "exam_type": "Midterm Exam Preparation (Quizzes 1 & 2 + Top 100 Repeated Bank)",
+  "total_raw_extracted": 160,
+  "total_unique_mcqs": 136,
+  "sources": [
+    {
+      "video_id": "CWiL07JZ1zA",
+      "url": "https://www.youtube.com/watch?v=CWiL07JZ1zA",
+      "title": "EDU301 Quiz 1 2026 | EDU301 Quiz 1 Fall 2026 | Virtual University",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 10
+    },
+    {
+      "video_id": "Qi8xEf2BXJM",
+      "url": "https://www.youtube.com/watch?v=Qi8xEf2BXJM",
+      "title": "EDU301 Mid Term 2026 | 100 Most Important MCQs | Current + Repeated | Virtual University",
+      "status": "extracted_from_transcript",
+      "raw_mcqs_count": 100
+    },
+    {
+      "video_id": "qw0ytcJnAoE",
+      "url": "https://www.youtube.com/watch?v=qw0ytcJnAoE",
+      "title": "EDU301 Quiz 2 Spring 2021 Solution Live Attempt (2 Quizzes) | EDU301 – Quiz 2 Spring 2021",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 20
+    },
+    {
+      "video_id": "yEeKJc8dKYM",
+      "url": "https://www.youtube.com/watch?v=yEeKJc8dKYM",
+      "title": "EDU301 - General Methods of Teaching (Quiz 2)",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 10
+    },
+    {
+      "video_id": "lkx_fidO4j8",
+      "url": "https://www.youtube.com/watch?v=lkx_fidO4j8",
+      "title": "edu301 quiz 2 vu midterm preparation",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 10
+    },
+    {
+      "video_id": "m99_O_Fh8B0",
+      "url": "https://www.youtube.com/watch?v=m99_O_Fh8B0",
+      "title": "EDU301 General Methods Of Teaching Quiz No 2 Solution",
+      "status": "extracted_from_video_frames",
+      "raw_mcqs_count": 10
+    }
+  ],
+  "mcqs": [
+    {
+      "id": 1,
+      "source_video_ids": [
+        "CWiL07JZ1zA",
+        "lkx_fidO4j8",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 3,
+      "question": "What type of learning will take place if children learn in groups?",
+      "options": [
+        "Political",
+        "Supportive",
+        "Social",
+        "Formal"
+      ],
+      "correct_answer": "Social",
+      "video_answer_verified": true,
+      "explanation": "Group learning relies on peer interaction, communication, and shared problem-solving, which constitutes social learning."
+    },
+    {
+      "id": 2,
+      "source_video_ids": [
+        "CWiL07JZ1zA",
+        "lkx_fidO4j8",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 3,
+      "question": "Through which of the following procedure we gain declarative knowledge?",
+      "options": [
+        "Lecturing",
+        "Direct instruction",
+        "Problem solving",
+        "Group Discussion"
+      ],
+      "correct_answer": "Lecturing",
+      "video_answer_verified": false,
+      "verification_note": "Video lkx_fidO4j8 selected 'Direct instruction' based on an AI chat prompt, which is incorrect for EDU301. In EDU301 Lesson 7, declarative knowledge is gained through lecturing/reading, while direct instruction is used for procedural knowledge.",
+      "explanation": "In EDU301 Lesson 7, declarative knowledge consists of verbal/factual information gained primarily through reading and lecturing."
+    },
+    {
+      "id": 3,
+      "source_video_ids": [
+        "CWiL07JZ1zA",
+        "yEeKJc8dKYM",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 3,
+      "question": "Which of the following objective is the second name of performance objectives?",
+      "options": [
+        "Behavioral",
+        "Measured",
+        "Specific",
+        "General"
+      ],
+      "correct_answer": "Behavioral",
+      "video_answer_verified": true,
+      "explanation": "Performance objectives specify observable student actions after instruction, so they are also called behavioral objectives."
+    },
+    {
+      "id": 4,
+      "source_video_ids": [
+        "CWiL07JZ1zA",
+        "lkx_fidO4j8",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 3,
+      "question": "Which of the following knowledge is a step ahead of declarative knowledge?",
+      "options": [
+        "Factual",
+        "Conceptual",
+        "Declarative",
+        "Procedural"
+      ],
+      "correct_answer": "Procedural",
+      "video_answer_verified": false,
+      "verification_note": "Video lkx_fidO4j8 selected 'Conceptual', whereas EDU301 Lesson 7 explicitly states that 'Procedural knowledge is a step ahead of declarative knowledge.'",
+      "explanation": "Declarative knowledge is knowing 'what' (facts), whereas procedural knowledge is a step ahead—knowing 'how' to apply that knowledge."
+    },
+    {
+      "id": 5,
+      "source_video_ids": [
+        "CWiL07JZ1zA",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 2,
+      "question": "The last three levels of Bloom's taxonomy in the cognitive domain are known as:",
+      "options": [
+        "Lower level of learning",
+        "Moderate level of learning",
+        "Higher level of learning",
+        "Initial level of learning"
+      ],
+      "correct_answer": "Higher level of learning",
+      "video_answer_verified": false,
+      "verification_note": "Video CWiL07JZ1zA pointed to 'Lower level of learning', which is incorrect. The last three levels of Bloom's cognitive domain (Analysis, Synthesis, Evaluation) are the Higher level of learning.",
+      "explanation": "Bloom's cognitive domain has six levels: the first three (Knowledge, Comprehension, Application) are lower-level thinking, while the last three (Analysis, Synthesis, Evaluation) require critical thinking and form the higher level of learning."
+    },
+    {
+      "id": 6,
+      "source_video_ids": [
+        "CWiL07JZ1zA",
+        "lkx_fidO4j8"
+      ],
+      "occurrence_count": 2,
+      "question": "Which of the following knowledge is acquired, if a child knows how to apply the learned knowledge?",
+      "options": [
+        "Conceptual",
+        "Procedural",
+        "Metacognitive",
+        "Declarative"
+      ],
+      "correct_answer": "Procedural",
+      "video_answer_verified": true,
+      "explanation": "Procedural knowledge is 'knowing how'—the ability to apply learned facts and concepts to perform tasks or solve problems."
+    },
+    {
+      "id": 7,
+      "source_video_ids": [
+        "CWiL07JZ1zA",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 2,
+      "question": "Which of the following method is used to gain procedural knowledge?",
+      "options": [
+        "Creativity",
+        "Problem solving",
+        "Lecturing",
+        "Direct instruction"
+      ],
+      "correct_answer": "Direct instruction",
+      "video_answer_verified": true,
+      "explanation": "Procedural knowledge ('knowing how') is developed through direct instruction involving modeling, guided practice, and skill application."
+    },
+    {
+      "id": 8,
+      "source_video_ids": [
+        "CWiL07JZ1zA",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 2,
+      "question": "What is the highest level of Affective Domain?",
+      "options": [
+        "Origination",
+        "Adaptation",
+        "Valuing",
+        "Characterization"
+      ],
+      "correct_answer": "Characterization",
+      "video_answer_verified": true,
+      "explanation": "Bloom and Krathwohl's affective domain progresses through Receiving, Responding, Valuing, Organization, and culminates in Characterization."
+    },
+    {
+      "id": 9,
+      "source_video_ids": [
+        "CWiL07JZ1zA",
+        "lkx_fidO4j8"
+      ],
+      "occurrence_count": 2,
+      "question": "Giving equal opportunities to all creates a harmony that leads towards:",
+      "options": [
+        "Equity",
+        "Equality",
+        "Diversity",
+        "Sympathy"
+      ],
+      "correct_answer": "Equity",
+      "video_answer_verified": false,
+      "verification_note": "Video lkx_fidO4j8 selected 'Equality', whereas EDU301 Lesson 8 handouts state: 'Giving equal opportunities to all creates a harmony that leads towards Equity.'",
+      "explanation": "In EDU301 Lesson 8 (Educational Equity), providing fair and equal opportunities to all learners creates social harmony that leads toward equity."
+    },
+    {
+      "id": 10,
+      "source_video_ids": [
+        "CWiL07JZ1zA",
+        "lkx_fidO4j8"
+      ],
+      "occurrence_count": 2,
+      "question": "Which of the following is a method of gaining metacognition?",
+      "options": [
+        "Lecturing",
+        "Direct instruction",
+        "Problem solving",
+        "Creativity"
+      ],
+      "correct_answer": "Problem solving",
+      "video_answer_verified": true,
+      "explanation": "Problem solving requires students to plan, monitor, and evaluate their own thinking processes, directly developing metacognition."
+    },
+    {
+      "id": 11,
+      "source_video_ids": [
+        "qw0ytcJnAoE",
+        "m99_O_Fh8B0"
+      ],
+      "occurrence_count": 2,
+      "question": "Which one of the following factor that cannot be separated from the context in which it occurs?",
+      "options": [
+        "Moral",
+        "Social",
+        "Emotional",
+        "Environmental"
+      ],
+      "correct_answer": "Social",
+      "video_answer_verified": false,
+      "verification_note": "Video m99_O_Fh8B0 clicked the first option ('Emotional'). Per Vygotsky's theory in EDU301, development cannot be separated from the 'Social' context.",
+      "explanation": "Following Vygotsky's socio-cultural theory, learning and development cannot be separated from the social context in which they occur."
+    },
+    {
+      "id": 12,
+      "source_video_ids": [
+        "qw0ytcJnAoE",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 2,
+      "question": "Whom of the following said that \"critical thinking has two important dimensions\"?",
+      "options": [
+        "Beyer",
+        "Vygotsky",
+        "Piaget",
+        "James"
+      ],
+      "correct_answer": "Beyer",
+      "video_answer_verified": true,
+      "explanation": "Barry Beyer stated that critical thinking comprises two essential dimensions (dispositions and cognitive abilities/operations)."
+    },
+    {
+      "id": 13,
+      "source_video_ids": [
+        "qw0ytcJnAoE",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 2,
+      "question": "Teacher has to decide which content have to be taught and which must be omitted, this comes in the:",
+      "options": [
+        "rationale",
+        "content",
+        "instructional objectives",
+        "processes"
+      ],
+      "correct_answer": "rationale",
+      "video_answer_verified": true,
+      "explanation": "In unit planning, the Rationale explains why specific content is included and why other content is omitted."
+    },
+    {
+      "id": 14,
+      "source_video_ids": [
+        "yEeKJc8dKYM",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 2,
+      "question": "In which of the following planning the societal needs are identified?",
+      "options": [
+        "Vertical",
+        "Horizontal",
+        "Curriculum",
+        "Instructional"
+      ],
+      "correct_answer": "Curriculum",
+      "video_answer_verified": true,
+      "explanation": "Curriculum planning begins at the macro level by identifying societal needs, values, and educational goals."
+    },
+    {
+      "id": 15,
+      "source_video_ids": [
+        "yEeKJc8dKYM",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 2,
+      "question": "Which of the following is the process of setting goals and developing strategies?",
+      "options": [
+        "Content development",
+        "Lecture administration",
+        "Planning",
+        "Administration"
+      ],
+      "correct_answer": "Planning",
+      "video_answer_verified": true,
+      "explanation": "Planning is defined as the systematic process of setting educational goals and developing strategies to achieve them."
+    },
+    {
+      "id": 16,
+      "source_video_ids": [
+        "yEeKJc8dKYM",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 2,
+      "question": "Which of the following consist of a number of lesson plans?",
+      "options": [
+        "Term plan",
+        "Yearly plan",
+        "Long term plan",
+        "Unit plan"
+      ],
+      "correct_answer": "Unit plan",
+      "video_answer_verified": true,
+      "explanation": "A unit plan is a broader instructional plan composed of a sequence of interconnected daily lesson plans."
+    },
+    {
+      "id": 17,
+      "source_video_ids": [
+        "yEeKJc8dKYM",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 2,
+      "question": "Which of the following is a planning of one year of a school?",
+      "options": [
+        "Lesson planning",
+        "Unit Planning",
+        "Short term planning",
+        "Long term planning"
+      ],
+      "correct_answer": "Long term planning",
+      "video_answer_verified": true,
+      "explanation": "Long-term planning spans an entire academic year or school session, whereas lesson planning is short-term."
+    },
+    {
+      "id": 18,
+      "source_video_ids": [
+        "yEeKJc8dKYM",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 2,
+      "question": "Which of the following refers to the intent of teaching?",
+      "options": [
+        "Observations",
+        "Tests",
+        "Objectives",
+        "Measurement"
+      ],
+      "correct_answer": "Objectives",
+      "video_answer_verified": true,
+      "explanation": "Instructional objectives define the specific purpose and intent of teaching—what students should achieve."
+    },
+    {
+      "id": 19,
+      "source_video_ids": [
+        "lkx_fidO4j8",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 2,
+      "question": "Which of the following knowledge is acquired, if a child gets cognition about cognition?",
+      "options": [
+        "Procedural",
+        "Conceptual",
+        "Declarative",
+        "Metacognitive"
+      ],
+      "correct_answer": "Metacognitive",
+      "video_answer_verified": true,
+      "explanation": "Metacognitive knowledge is 'cognition about cognition'—awareness and regulation of one's own thought and learning processes."
+    },
+    {
+      "id": 20,
+      "source_video_ids": [
+        "m99_O_Fh8B0",
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 2,
+      "question": "How many major ideas are included in Vygotsky's theory?",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct_answer": "4",
+      "video_answer_verified": false,
+      "verification_note": "Video m99_O_Fh8B0 skipped selecting an answer on this question. EDU301 handouts list 4 major ideas in Vygotsky's socio-cultural theory.",
+      "explanation": "EDU301 outlines four major ideas in Vygotsky's theory: children construct knowledge, language plays a central role, learning can lead development, and development cannot be separated from social context."
+    },
+    {
+      "id": 21,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "Concepts are basically -----------.",
+      "options": [
+        "procedures",
+        "theories",
+        "ideas",
+        "processes"
+      ],
+      "correct_answer": "ideas",
+      "video_answer_verified": true,
+      "explanation": "In EDU301 (Presentation & Concept Analysis), concepts are defined as basic ideas that may be represented by one word, two words, or generalizations."
+    },
+    {
+      "id": 22,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "Which one is a structured and systematic form of learning?",
+      "options": [
+        "Informal",
+        "Non-formal",
+        "Formal",
+        "Distance"
+      ],
+      "correct_answer": "Formal",
+      "video_answer_verified": true,
+      "explanation": "Formal education is structured, curriculum-bound, and systematic, typically delivered in schools and ending with certification."
+    },
+    {
+      "id": 23,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following element is the statement of an observable behavior on the part of learner?",
+      "options": [
+        "performance",
+        "condition",
+        "criterion measure",
+        "origination"
+      ],
+      "correct_answer": "performance",
+      "video_answer_verified": true,
+      "explanation": "In Mager's three elements of performance objectives (Performance, Condition, Criterion Measure), Performance states the observable learner behavior using an action verb."
+    },
+    {
+      "id": 24,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "Research shows that learning do not take place if presented in isolated:",
+      "options": [
+        "Instruction",
+        "Items",
+        "Criteria",
+        "All of the above"
+      ],
+      "correct_answer": "Items",
+      "video_answer_verified": true,
+      "explanation": "According to Hohn (1995) cited in EDU301, meaningful learning does not occur when facts or skills are presented in isolated items without connections."
+    },
+    {
+      "id": 25,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "If a teacher plans to take the students for field trips, then he needs to consider:",
+      "options": [
+        "time considerations",
+        "schools' resources",
+        "school considerations",
+        "teachers' considerations"
+      ],
+      "correct_answer": "schools' resources",
+      "video_answer_verified": true,
+      "explanation": "When planning field trips or instructional activities, teachers must account for available school resources such as transport, budget, and permissions."
+    },
+    {
+      "id": 26,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "In deductive mode, students learn reasoning and -----------.",
+      "options": [
+        "concepts",
+        "processes",
+        "generalizations",
+        "facts"
+      ],
+      "correct_answer": "concepts",
+      "video_answer_verified": true,
+      "explanation": "In EDU301 Lesson 21 (Modes of Presentation), in deductive mode children learn reasoning and concepts from general rules to specific examples."
+    },
+    {
+      "id": 27,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "Planning serves a guide to ------------------.",
+      "options": [
+        "action",
+        "evaluation",
+        "teaching",
+        "learning"
+      ],
+      "correct_answer": "action",
+      "video_answer_verified": true,
+      "explanation": "In EDU301 Lesson 15 (Research on Lesson Planning), planning serves as a flexible guide to classroom action."
+    },
+    {
+      "id": 28,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following integration is created among group of students?",
+      "options": [
+        "Sequenced",
+        "Fragmentation",
+        "Networked",
+        "Threaded"
+      ],
+      "correct_answer": "Networked",
+      "video_answer_verified": true,
+      "explanation": "In Fogarty and Stoehr's forms of curriculum integration, Networked integration is created among a group of learners who direct their own integration across networks."
+    },
+    {
+      "id": 29,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "How many levels of Affective domain are identified?",
+      "options": [
+        "Three",
+        "Six",
+        "Four",
+        "Five"
+      ],
+      "correct_answer": "Five",
+      "video_answer_verified": true,
+      "explanation": "Bloom and Krathwohl identified five hierarchical levels in the affective domain: Receiving, Responding, Valuing, Organization, and Characterization."
+    },
+    {
+      "id": 30,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following inquiry may involve along with procedure and solution?",
+      "options": [
+        "tools",
+        "resources",
+        "problem",
+        "skills"
+      ],
+      "correct_answer": "problem",
+      "video_answer_verified": true,
+      "explanation": "In EDU301's inquiry-based learning lessons, inquiry involves three core components: problem, procedure, and solution."
+    },
+    {
+      "id": 31,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "The individualized part of IEP means that the plan has to be tailored specifically to your child's special ----------.",
+      "options": [
+        "feedback",
+        "needs",
+        "intelligence",
+        "response"
+      ],
+      "correct_answer": "needs",
+      "video_answer_verified": true,
+      "explanation": "An Individualized Education Plan (IEP) is customized specifically to address an individual child's special learning needs."
+    },
+    {
+      "id": 32,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "The average age for school-aged children is:",
+      "options": [
+        "6 to 10 years",
+        "6 to 12 years",
+        "5 to 12 years",
+        "5 to 10 years"
+      ],
+      "correct_answer": "6 to 12 years",
+      "video_answer_verified": true,
+      "explanation": "In EDU301's developmental milestones modules, the average age range for school-aged children is 6 to 12 years."
+    },
+    {
+      "id": 33,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following thinking is more creative?",
+      "options": [
+        "Divergent thinking",
+        "Convergent thinking",
+        "Deductive thinking",
+        "Inductive thinking"
+      ],
+      "correct_answer": "Divergent thinking",
+      "video_answer_verified": true,
+      "explanation": "Divergent thinking ('outside-the-box' thinking) explores multiple possibilities and novel ideas, making it more creative than convergent thinking."
+    },
+    {
+      "id": 34,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "Teachers want to cover the syllabus but also want to teach in:",
+      "options": [
+        "limit",
+        "Detail",
+        "Depth",
+        "organize manner"
+      ],
+      "correct_answer": "Depth",
+      "video_answer_verified": true,
+      "explanation": "In EDU301, effective teachers balance covering the required syllabus with teaching core concepts in depth for lasting understanding."
+    },
+    {
+      "id": 35,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "Teachers must divide their overall content into some:",
+      "options": [
+        "Instructional units",
+        "Specified objectives",
+        "Different levels",
+        "Different topics"
+      ],
+      "correct_answer": "Instructional units",
+      "video_answer_verified": true,
+      "explanation": "During unit planning, teachers organize the overall course content into manageable instructional units."
+    },
+    {
+      "id": 36,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "\"Abstract thinking leads to reasoning with symbols\" this refers to which age level of Piaget's cognitive development?",
+      "options": [
+        "Sensorimotor",
+        "Concrete operational",
+        "Formal operational",
+        "Preoperational"
+      ],
+      "correct_answer": "Formal operational",
+      "video_answer_verified": true,
+      "explanation": "In Piaget's Formal Operational stage (11+ years), learners develop abstract thinking and can reason logically using symbols."
+    },
+    {
+      "id": 37,
+      "source_video_ids": [
+        "qw0ytcJnAoE"
+      ],
+      "occurrence_count": 1,
+      "question": "What kind of thinking essential questions require?",
+      "options": [
+        "Convergent",
+        "Creative",
+        "Critical",
+        "Divergent"
+      ],
+      "correct_answer": "Divergent",
+      "video_answer_verified": false,
+      "verification_note": "In video qw0ytcJnAoE, the speaker briefly clicked 'Convergent' before finding the exact handout text on page 179: 'Essential questions definitely ask for divergent thinking.'",
+      "explanation": "Essential questions have no single obvious answer and are designed to provoke inquiry and divergent thinking."
+    },
+    {
+      "id": 38,
+      "source_video_ids": [
+        "yEeKJc8dKYM"
+      ],
+      "occurrence_count": 1,
+      "question": "Who said that, \"unit planning is the most important as well as most time-consuming level of planning for each teacher\"?",
+      "options": [
+        "Walsh",
+        "Bandura",
+        "Simpson",
+        "Pollok"
+      ],
+      "correct_answer": "Walsh",
+      "video_answer_verified": true,
+      "explanation": "Walsh (1992) noted that unit planning is the most important and most time-consuming level of instructional planning for teachers."
+    },
+    {
+      "id": 39,
+      "source_video_ids": [
+        "yEeKJc8dKYM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following planning is very challenging and time-consuming?",
+      "options": [
+        "Term",
+        "Lesson",
+        "Yearly",
+        "Unit"
+      ],
+      "correct_answer": "Unit",
+      "video_answer_verified": true,
+      "explanation": "Unit planning is the most challenging and time-consuming planning level because it integrates objectives, content, activities, and assessments across multiple lessons."
+    },
+    {
+      "id": 40,
+      "source_video_ids": [
+        "yEeKJc8dKYM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following lessons are provided by good books?",
+      "options": [
+        "Structured",
+        "Measureable",
+        "Qualitative",
+        "Unstructured"
+      ],
+      "correct_answer": "Structured",
+      "video_answer_verified": true,
+      "explanation": "According to EDU301 Lesson 14, good textbooks provide a structured sequence of lessons aligned with curriculum outcomes."
+    },
+    {
+      "id": 41,
+      "source_video_ids": [
+        "yEeKJc8dKYM"
+      ],
+      "occurrence_count": 1,
+      "question": "How many steps are in Tyler's model of curriculum?",
+      "options": [
+        "Six",
+        "Seven",
+        "Five",
+        "Four"
+      ],
+      "correct_answer": "Four",
+      "video_answer_verified": true,
+      "explanation": "Ralph Tyler's curriculum model consists of four steps: defining objectives, selecting learning experiences, organizing experiences, and evaluating outcomes."
+    },
+    {
+      "id": 42,
+      "source_video_ids": [
+        "lkx_fidO4j8"
+      ],
+      "occurrence_count": 1,
+      "question": "Objectives that represent the purposes of instruction are called:",
+      "options": [
+        "Goal",
+        "Instructional Objective",
+        "Aim",
+        "Objective"
+      ],
+      "correct_answer": "Instructional Objective",
+      "video_answer_verified": false,
+      "verification_note": "Video lkx_fidO4j8 selected 'Aim', whereas the EDU301 handout explicitly defines 'Instructional Objective' as objectives representing the purposes of instruction.",
+      "explanation": "Instructional objectives represent the specific, measurable purposes of classroom instruction."
+    },
+    {
+      "id": 43,
+      "source_video_ids": [
+        "lkx_fidO4j8"
+      ],
+      "occurrence_count": 1,
+      "question": "Verbal information or factual information are the other names for which type of knowledge?",
+      "options": [
+        "Declarative",
+        "Metacognition",
+        "Stratified",
+        "Procedural"
+      ],
+      "correct_answer": "Declarative",
+      "video_answer_verified": true,
+      "explanation": "Declarative knowledge ('knowing what') is also referred to as verbal information or factual knowledge."
+    },
+    {
+      "id": 44,
+      "source_video_ids": [
+        "lkx_fidO4j8"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following knowledge is acquired, if a child only learns facts and memorizes content?",
+      "options": [
+        "Conceptual",
+        "Declarative",
+        "Metacognitive",
+        "Procedural"
+      ],
+      "correct_answer": "Declarative",
+      "video_answer_verified": true,
+      "explanation": "Memorizing facts, dates, and definitions represents declarative knowledge ('knowing what')."
+    },
+    {
+      "id": 45,
+      "source_video_ids": [
+        "m99_O_Fh8B0"
+      ],
+      "occurrence_count": 1,
+      "question": "By which process a teacher can teach higher order thinking skills?",
+      "options": [
+        "Nested",
+        "Webbed",
+        "Integrated",
+        "Immersed"
+      ],
+      "correct_answer": "Nested",
+      "video_answer_verified": true,
+      "explanation": "In Fogarty and Stoehr's curriculum integration models, the Nested approach targets multiple dimensions—such as social, thinking, and content-specific skills—within a single lesson to teach higher-order thinking skills."
+    },
+    {
+      "id": 46,
+      "source_video_ids": [
+        "m99_O_Fh8B0"
+      ],
+      "occurrence_count": 1,
+      "question": "By which skills we need to integrate the knowledge?",
+      "options": [
+        "practical",
+        "Theoretical",
+        "enabling",
+        "hands on"
+      ],
+      "correct_answer": "practical",
+      "video_answer_verified": true,
+      "explanation": "In EDU301's integrated curriculum lessons, practical skills are used to connect and integrate knowledge across real-world contexts."
+    },
+    {
+      "id": 47,
+      "source_video_ids": [
+        "m99_O_Fh8B0"
+      ],
+      "occurrence_count": 1,
+      "question": "In which year forms of integration were presented by Fogarty and Stoehr?",
+      "options": [
+        "1900",
+        "1995",
+        "1993",
+        "1991"
+      ],
+      "correct_answer": "1995",
+      "video_answer_verified": false,
+      "verification_note": "Video m99_O_Fh8B0 clicked the first option ('1900') as an unverified sample attempt. Fogarty and Stoehr presented the 10 forms of integration in 1995.",
+      "explanation": "Robin Fogarty and Judy Stoehr presented their ten views/forms for integrating the curriculum in 1995."
+    },
+    {
+      "id": 48,
+      "source_video_ids": [
+        "m99_O_Fh8B0"
+      ],
+      "occurrence_count": 1,
+      "question": "John Dewey says that there is no such profession where ------- is separable from doing or practice.",
+      "options": [
+        "understanding",
+        "information",
+        "knowledge",
+        "awareness"
+      ],
+      "correct_answer": "knowledge",
+      "video_answer_verified": false,
+      "verification_note": "Video m99_O_Fh8B0 clicked the first option ('understanding'). John Dewey's exact quote in EDU301 is that there is no profession where 'knowledge' is separable from doing or practice.",
+      "explanation": "John Dewey emphasized experiential learning, stating that in no profession is knowledge separable from doing or practice."
+    },
+    {
+      "id": 49,
+      "source_video_ids": [
+        "m99_O_Fh8B0"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following skills development is very important in preschool or early childhood education?",
+      "options": [
+        "Fine motor",
+        "Thinking",
+        "Gross motor",
+        "Creative"
+      ],
+      "correct_answer": "Gross motor",
+      "video_answer_verified": false,
+      "verification_note": "Video m99_O_Fh8B0 clicked the first option ('Fine motor'). EDU301 handouts explicitly state that 'Development of gross motor skills is very important in preschool or early childhood education.'",
+      "explanation": "Gross motor skill development (using large muscles for running, jumping, and balance) is foundational in preschool and early childhood education."
+    },
+    {
+      "id": 50,
+      "source_video_ids": [
+        "m99_O_Fh8B0"
+      ],
+      "occurrence_count": 1,
+      "question": "Core concepts are of which kind of knowledge?",
+      "options": [
+        "Metacognition",
+        "Declarative",
+        "Procedural",
+        "Content"
+      ],
+      "correct_answer": "Declarative",
+      "video_answer_verified": false,
+      "verification_note": "Video m99_O_Fh8B0 clicked the first option ('Metacognition'). EDU301 handouts state: 'Core concepts are declarative knowledge.'",
+      "explanation": "Core concepts represent foundational ideas and factual relationships, placing them under declarative knowledge."
+    },
+    {
+      "id": 51,
+      "source_video_ids": [
+        "m99_O_Fh8B0"
+      ],
+      "occurrence_count": 1,
+      "question": "Developmental milestones of pre-school education are different from those of -----------.",
+      "options": [
+        "Primary education",
+        "Informal education",
+        "Distance education",
+        "Formal education"
+      ],
+      "correct_answer": "Formal education",
+      "video_answer_verified": false,
+      "verification_note": "Video m99_O_Fh8B0 skipped selecting an answer on this question. EDU301 handouts state: 'Developmental milestones of pre-school education are different from those of formal education.'",
+      "explanation": "Early childhood/pre-school education focuses on holistic developmental milestones rather than the subject-oriented milestones of formal education."
+    },
+    {
+      "id": 52,
+      "source_video_ids": [
+        "m99_O_Fh8B0"
+      ],
+      "occurrence_count": 1,
+      "question": "In which books there is a lot of information than Japanese and German book?",
+      "options": [
+        "American",
+        "Pakistani",
+        "Indian",
+        "Malaysian"
+      ],
+      "correct_answer": "American",
+      "video_answer_verified": true,
+      "explanation": "In EDU301's comparison of international curricula, American textbooks include a vast breadth of topics and information compared to more focused Japanese and German textbooks."
+    },
+    {
+      "id": 53,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "The first three levels of cognitive domain are called as:",
+      "options": [
+        "Lower level of learning",
+        "Higher level of learning",
+        "Moderate level of learning",
+        "All of the above"
+      ],
+      "correct_answer": "Lower level of learning",
+      "video_answer_verified": true,
+      "explanation": "Knowledge, Comprehension, and Application form the base of Bloom's cognitive domain and are termed the lower level of learning."
+    },
+    {
+      "id": 54,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Hierarchy of affective domain was developed by Bloom and Krathwohl in:",
+      "options": [
+        "1980",
+        "1950",
+        "1964",
+        "1958"
+      ],
+      "correct_answer": "1964",
+      "video_answer_verified": true,
+      "explanation": "Bloom and Krathwohl organized the five-level hierarchy of the affective domain (from Receiving to Characterization) in 1964."
+    },
+    {
+      "id": 55,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which planning includes link between standards, benchmarks, learning outcomes and instructional objectives?",
+      "options": [
+        "Horizontal level",
+        "Primary level",
+        "Vertical level",
+        "Secondary level"
+      ],
+      "correct_answer": "Vertical level",
+      "video_answer_verified": true,
+      "explanation": "Vertical alignment links broad standards down to benchmarks, learning outcomes, and daily instructional objectives."
+    },
+    {
+      "id": 56,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "The ------- domain encompasses objectives that deal with the recall or recognition of knowledge.",
+      "options": [
+        "Psychomotor",
+        "Cognitive",
+        "Affective",
+        "Educational"
+      ],
+      "correct_answer": "Cognitive",
+      "video_answer_verified": true,
+      "explanation": "The cognitive domain covers mental skills and knowledge, starting with recalling or recognizing facts, terms, and concepts."
+    },
+    {
+      "id": 57,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "There are ------- foundations of curriculum.",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correct_answer": "Three",
+      "video_answer_verified": true,
+      "explanation": "According to EDU301 handouts, curriculum rests on three foundational pillars (philosophical, psychological, and sociological) providing a holistic vision."
+    },
+    {
+      "id": 58,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "------- comes from curriculum planning.",
+      "options": [
+        "Holistic vision",
+        "Detailed implementation",
+        "Term plan",
+        "Unit plan"
+      ],
+      "correct_answer": "Holistic vision",
+      "video_answer_verified": true,
+      "explanation": "Curriculum planning provides the broad holistic vision, while term, unit, and lesson plans translate it into detailed implementation."
+    },
+    {
+      "id": 59,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "------- is the title of the whole unit.",
+      "options": [
+        "Unit or subject",
+        "Rationale",
+        "Content",
+        "Process"
+      ],
+      "correct_answer": "Unit or subject",
+      "video_answer_verified": true,
+      "explanation": "In a unit plan, the Unit or Subject serves as the overarching title of the unit, followed by rationale, content, and process."
+    },
+    {
+      "id": 60,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Elements of physical diversity are:",
+      "options": [
+        "Six",
+        "Eight",
+        "Three",
+        "Nine"
+      ],
+      "correct_answer": "Three",
+      "video_answer_verified": true,
+      "explanation": "EDU301 handouts identify three elements of physical diversity among learners (age, gender, and physical impairment/abilities)."
+    },
+    {
+      "id": 61,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Learning that changes an existing conception is called:",
+      "options": [
+        "Conceptual change",
+        "Modeling process",
+        "Scaffolding effect",
+        "Natural growth"
+      ],
+      "correct_answer": "Conceptual change",
+      "video_answer_verified": true,
+      "explanation": "Conceptual change occurs when a learner restructures or replaces an existing misconception with a valid scientific or conceptual understanding."
+    },
+    {
+      "id": 62,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which is the highest level of teaching development?",
+      "options": [
+        "Unintentionally inviting",
+        "Unintentionally disinviting",
+        "Intentionally inviting",
+        "Intentionally disinviting"
+      ],
+      "correct_answer": "Intentionally inviting",
+      "video_answer_verified": true,
+      "explanation": "Intentionally inviting is the highest of the four levels of teacher functioning, where teachers deliberately collaborate, share ideas, and seek feedback."
+    },
+    {
+      "id": 63,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Who believe that knowledge is actively constructed by learners?",
+      "options": [
+        "Nolan and Francis",
+        "Piaget and Vygotsky",
+        "Ainsworth",
+        "Bruner"
+      ],
+      "correct_answer": "Nolan and Francis",
+      "video_answer_verified": true,
+      "explanation": "In EDU301 Lesson 5, Nolan and Francis (1992) state that knowledge is actively constructed by learners rather than passively received."
+    },
+    {
+      "id": 64,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "What means problems with reading, writing, spelling symbols and numbers because the brain misinterprets what it sees and hears?",
+      "options": [
+        "Dyslexia",
+        "Giftedness",
+        "Autism",
+        "Visual impairment"
+      ],
+      "correct_answer": "Dyslexia",
+      "video_answer_verified": true,
+      "explanation": "Dyslexia is a specific learning difficulty involving neurological misinterpretation of visual and auditory symbols affecting reading, writing, and spelling."
+    },
+    {
+      "id": 65,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "At which stage of Zone of Proximal Development does a child get assistance from a More Knowledgeable Other (MKO)?",
+      "options": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "correct_answer": "First",
+      "video_answer_verified": false,
+      "verification_note": "Video Qi8xEf2BXJM stated 'Second', whereas in Vygotsky's 4-stage ZPD model in EDU301 handouts: Stage 1 is assistance from MKO, Stage 2 is assistance from self, Stage 3 is automatization, and Stage 4 is de-automatization.",
+      "explanation": "In Vygotsky's ZPD stages, Stage 1 involves assistance provided by a More Knowledgeable Other (teacher, parent, or peer), followed by Stage 2 (self-assistance)."
+    },
+    {
+      "id": 66,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "What is a way of studying your own experiences to improve the way you work?",
+      "options": [
+        "Reflection",
+        "Reflective practice",
+        "Career growth",
+        "Feedback"
+      ],
+      "correct_answer": "Reflective practice",
+      "video_answer_verified": true,
+      "explanation": "Reflective practice is the systematic examination of one's teaching experiences to continuously improve professional practice."
+    },
+    {
+      "id": 67,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Recognition from ------- is actually motivating for teachers.",
+      "options": [
+        "Parents",
+        "Students",
+        "Administrators",
+        "School managers"
+      ],
+      "correct_answer": "Students",
+      "video_answer_verified": true,
+      "explanation": "EDU301 Lesson 4 notes that warmth, respect, and appreciation in students' eyes provide the most motivating recognition for teachers."
+    },
+    {
+      "id": 68,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "------- is a learning style in which learning takes place by the student carrying out a physical activity.",
+      "options": [
+        "Auditory learning",
+        "Kinesthetic learning",
+        "Visual learning",
+        "All of the above"
+      ],
+      "correct_answer": "Kinesthetic learning",
+      "video_answer_verified": true,
+      "explanation": "Kinesthetic learners learn most effectively through hands-on movement, touch, and physical activity."
+    },
+    {
+      "id": 69,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "What is the name of degree that a person must get to join teaching profession?",
+      "options": [
+        "B.Com or M.Com",
+        "BA or MA",
+        "B.Sc or M.Sc",
+        "B.Ed or M.Ed"
+      ],
+      "correct_answer": "B.Ed or M.Ed",
+      "video_answer_verified": true,
+      "explanation": "Professional teacher preparation requires a specialized education degree such as B.Ed or M.Ed."
+    },
+    {
+      "id": 70,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Gender diversity means ------- in gender.",
+      "options": [
+        "No difference",
+        "Equality",
+        "Difference",
+        "Equity"
+      ],
+      "correct_answer": "Difference",
+      "video_answer_verified": true,
+      "explanation": "Diversity refers to differences among learners; gender diversity specifically denotes differences in gender."
+    },
+    {
+      "id": 71,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Dyslexia does not affect the ------- of a person.",
+      "options": [
+        "Intelligence",
+        "Physical condition",
+        "Emotional health",
+        "Social contact"
+      ],
+      "correct_answer": "Intelligence",
+      "video_answer_verified": true,
+      "explanation": "Dyslexia affects reading and symbol processing, not a person's underlying intellectual ability."
+    },
+    {
+      "id": 72,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Society for Pakistani English Language Teachers (SPELT) organizes different workshops for:",
+      "options": [
+        "Students",
+        "Teachers",
+        "School administrators",
+        "Parents"
+      ],
+      "correct_answer": "Teachers",
+      "video_answer_verified": true,
+      "explanation": "SPELT is a professional organization that conducts workshops and training to build the pedagogical capacity of teachers."
+    },
+    {
+      "id": 73,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "How many levels of teachers' functioning are there?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correct_answer": "Four",
+      "video_answer_verified": true,
+      "explanation": "Teachers operate at four levels: unintentionally disinviting, intentionally disinviting, unintentionally inviting, and intentionally inviting."
+    },
+    {
+      "id": 74,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following levels of Simpson's psychomotor domain means attending to a stimulus?",
+      "options": [
+        "Set",
+        "Perception",
+        "Guided response",
+        "Mechanism"
+      ],
+      "correct_answer": "Perception",
+      "video_answer_verified": true,
+      "explanation": "Perception is the initial level of Simpson's psychomotor taxonomy, involving sensory awareness and attending to a stimulus."
+    },
+    {
+      "id": 75,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Nothing is learned unless it is in:",
+      "options": [
+        "Short-term memory",
+        "Long-term memory",
+        "Working memory",
+        "Conceptual memory"
+      ],
+      "correct_answer": "Long-term memory",
+      "video_answer_verified": true,
+      "explanation": "In Information Processing Theory, permanent learning requires encoding information from working memory into long-term memory."
+    },
+    {
+      "id": 76,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Teachers must use concrete examples in:",
+      "options": [
+        "Multi-methodology",
+        "Information processing theory",
+        "Sequencing",
+        "Core concepts"
+      ],
+      "correct_answer": "Sequencing",
+      "video_answer_verified": true,
+      "explanation": "Effective instructional sequencing progresses from simple to complex and from concrete examples to abstract ideas."
+    },
+    {
+      "id": 77,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Task analysis is very important when you are going to give the students:",
+      "options": [
+        "Procedural knowledge",
+        "Declarative knowledge",
+        "Content knowledge",
+        "Stratified knowledge"
+      ],
+      "correct_answer": "Procedural knowledge",
+      "video_answer_verified": true,
+      "explanation": "Task analysis breaks a complex skill down into sequential steps and prerequisites, which is essential when teaching procedural knowledge."
+    },
+    {
+      "id": 78,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "We must plan unit before its:",
+      "options": [
+        "Activity",
+        "Lesson",
+        "Phase",
+        "Evaluation"
+      ],
+      "correct_answer": "Lesson",
+      "video_answer_verified": true,
+      "explanation": "Planning moves from broad to specific: the unit plan is developed first, and individual lesson plans are derived from it."
+    },
+    {
+      "id": 79,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Learning activities are those where ------- are actively involved.",
+      "options": [
+        "Students",
+        "Teachers",
+        "Administrators",
+        "School managers"
+      ],
+      "correct_answer": "Students",
+      "video_answer_verified": true,
+      "explanation": "Learning activities are learner-centered tasks designed for active student participation rather than passive listening."
+    },
+    {
+      "id": 80,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "An important thing in inductive mode of presentation is:",
+      "options": [
+        "Content",
+        "Process",
+        "Activities",
+        "Resources"
+      ],
+      "correct_answer": "Process",
+      "video_answer_verified": true,
+      "explanation": "Inductive presentation moves from specific observations to generalizations, prioritizing the learner's reasoning process."
+    },
+    {
+      "id": 81,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "For deep understanding of children, which theory is very important for a teacher?",
+      "options": [
+        "Information processing theory",
+        "Multi-methodology",
+        "Generative topics",
+        "Core concepts"
+      ],
+      "correct_answer": "Information processing theory",
+      "video_answer_verified": true,
+      "explanation": "Information processing theory explains how learners attend to, encode, store, and retrieve knowledge, helping teachers foster deep understanding."
+    },
+    {
+      "id": 82,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Learning is a ------- process.",
+      "options": [
+        "Individual",
+        "Social",
+        "Passive",
+        "Mechanical"
+      ],
+      "correct_answer": "Social",
+      "video_answer_verified": true,
+      "explanation": "Following Vygotsky, learning is fundamentally a social process mediated through interaction with peers, teachers, and culture."
+    },
+    {
+      "id": 83,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following factor promotes motivation among teachers?",
+      "options": [
+        "Punishment",
+        "Pressure",
+        "Recognition",
+        "Workload"
+      ],
+      "correct_answer": "Recognition",
+      "video_answer_verified": true,
+      "explanation": "Recognition—especially genuine appreciation from students and peers—strengthens teacher motivation and professional commitment."
+    },
+    {
+      "id": 84,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following greatly influences learning?",
+      "options": [
+        "Weather",
+        "Prior knowledge",
+        "School building",
+        "Uniform"
+      ],
+      "correct_answer": "Prior knowledge",
+      "video_answer_verified": true,
+      "explanation": "New knowledge is constructed upon existing mental schemas, making prior knowledge a decisive factor in learning."
+    },
+    {
+      "id": 85,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "According to Vygotsky, how do students acquire knowledge?",
+      "options": [
+        "They memorize it",
+        "They construct their own knowledge",
+        "They receive it passively",
+        "They copy teachers"
+      ],
+      "correct_answer": "They construct their own knowledge",
+      "video_answer_verified": true,
+      "explanation": "Vygotsky's social constructivism holds that learners actively construct their own understanding through social interaction and scaffolding."
+    },
+    {
+      "id": 86,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "What does the abbreviation ZPD stand for?",
+      "options": [
+        "Zone of Proximal Development",
+        "Zone of Practical Development",
+        "Zone of Personal Development",
+        "Zone of Primary Development"
+      ],
+      "correct_answer": "Zone of Proximal Development",
+      "video_answer_verified": true,
+      "explanation": "ZPD stands for Zone of Proximal Development, Vygotsky's term for the gap between independent ability and guided potential."
+    },
+    {
+      "id": 87,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Who believed that much human behavior is learned by observing the behavior of others?",
+      "options": [
+        "Piaget",
+        "Bandura",
+        "Skinner",
+        "Pavlov"
+      ],
+      "correct_answer": "Bandura",
+      "video_answer_verified": true,
+      "explanation": "Albert Bandura's Social Learning Theory demonstrates that people acquire behaviors by observing and modeling others."
+    },
+    {
+      "id": 88,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "How many stages are there in Piaget's theory?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correct_answer": "Four",
+      "video_answer_verified": true,
+      "explanation": "Piaget proposed four stages of cognitive development: Sensorimotor, Pre-operational, Concrete operational, and Formal operational."
+    },
+    {
+      "id": 89,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "'Describe the Two-Nation Theory' comes in which level of cognitive domain?",
+      "options": [
+        "Knowledge",
+        "Comprehension",
+        "Application",
+        "Analysis"
+      ],
+      "correct_answer": "Comprehension",
+      "video_answer_verified": true,
+      "explanation": "Describing or explaining a concept in one's own words demonstrates understanding at the Comprehension level of Bloom's taxonomy."
+    },
+    {
+      "id": 90,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which learning domain best describes things that are skill-oriented and engage our motor muscles?",
+      "options": [
+        "Cognitive",
+        "Affective",
+        "Psychomotor",
+        "Social"
+      ],
+      "correct_answer": "Psychomotor",
+      "video_answer_verified": true,
+      "explanation": "The psychomotor domain involves physical movement, coordination, and manual/motor skills."
+    },
+    {
+      "id": 91,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "How many domains of learning are there?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correct_answer": "Three",
+      "video_answer_verified": true,
+      "explanation": "Bloom's framework divides learning into three domains: Cognitive (head/thinking), Affective (heart/attitudes), and Psychomotor (hands/skills)."
+    },
+    {
+      "id": 92,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which type of education has no regular curriculum?",
+      "options": [
+        "Formal",
+        "Informal",
+        "Primary",
+        "Secondary"
+      ],
+      "correct_answer": "Informal",
+      "video_answer_verified": true,
+      "explanation": "Informal education occurs naturally through family, community, and daily life without a formal curriculum or certification."
+    },
+    {
+      "id": 93,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which knowledge is gained through acting and reflecting on actions?",
+      "options": [
+        "Declarative",
+        "Procedural",
+        "Subjective",
+        "Stratified"
+      ],
+      "correct_answer": "Subjective",
+      "video_answer_verified": true,
+      "explanation": "In EDU301 Lesson 7, subjective knowledge is personal understanding constructed by acting on experiences and reflecting on those actions."
+    },
+    {
+      "id": 94,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Knowledge about different facts is called:",
+      "options": [
+        "Subjective knowledge",
+        "Stratified knowledge",
+        "Procedural knowledge",
+        "Metacognitive knowledge"
+      ],
+      "correct_answer": "Stratified knowledge",
+      "video_answer_verified": true,
+      "explanation": "Stratified knowledge refers to layered factual knowledge ('knowing what') such as names, dates, and definitions."
+    },
+    {
+      "id": 95,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which knowledge is declared in books, research papers or newspapers?",
+      "options": [
+        "Procedural",
+        "Subjective",
+        "Declarative",
+        "Metacognitive"
+      ],
+      "correct_answer": "Declarative",
+      "video_answer_verified": true,
+      "explanation": "Declarative knowledge consists of documented facts and verbal information recorded in books, papers, and lectures."
+    },
+    {
+      "id": 96,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Instead of conceptual change, a teacher nowadays is more interested in:",
+      "options": [
+        "Covering the syllabus",
+        "Student growth",
+        "Reflection",
+        "Feedback"
+      ],
+      "correct_answer": "Covering the syllabus",
+      "video_answer_verified": true,
+      "explanation": "EDU301 critiques traditional teaching where teachers prioritize rushing to cover the syllabus over achieving deep conceptual change."
+    },
+    {
+      "id": 97,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "How many types of reflection are there?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correct_answer": "Two",
+      "video_answer_verified": true,
+      "explanation": "Donald Schön identified two types of reflection: reflection-in-action (during the event) and reflection-on-action (after the event)."
+    },
+    {
+      "id": 98,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Reflection on every action at the same moment when the action is being taken is:",
+      "options": [
+        "Reflection on action",
+        "Reflection in action",
+        "Reflective practice",
+        "Reflection for action"
+      ],
+      "correct_answer": "Reflection in action",
+      "video_answer_verified": true,
+      "explanation": "Reflection-in-action happens on the spot while teaching or performing an activity, whereas reflection-on-action occurs afterward."
+    },
+    {
+      "id": 99,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Who developed the idea of 'Teaching is an Art'?",
+      "options": [
+        "Jean Piaget",
+        "William James",
+        "Paulo Freire",
+        "Jerome Bruner"
+      ],
+      "correct_answer": "William James",
+      "video_answer_verified": true,
+      "explanation": "Psychologist William James introduced the view of teaching as an art (alongside science) in 1891."
+    },
+    {
+      "id": 100,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "According to whom, knowledge is created when we act and reflect?",
+      "options": [
+        "Vygotsky",
+        "Bruner",
+        "Paulo Freire",
+        "Bush"
+      ],
+      "correct_answer": "Paulo Freire",
+      "video_answer_verified": true,
+      "explanation": "Brazilian educator Paulo Freire argued that authentic knowledge is created through praxis—acting upon the world and reflecting on that action."
+    },
+    {
+      "id": 101,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which context of school has power and authority vested equally among colleagues?",
+      "options": [
+        "Collegial",
+        "Bureaucratic",
+        "Political",
+        "Subjective"
+      ],
+      "correct_answer": "Collegial",
+      "video_answer_verified": true,
+      "explanation": "In Tony Bush's organizational models, the collegial school context shares power and decision-making equally among colleagues."
+    },
+    {
+      "id": 102,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Tyler's model is the famous model of:",
+      "options": [
+        "Curriculum",
+        "Lesson planning",
+        "Assessment",
+        "Reflection"
+      ],
+      "correct_answer": "Curriculum",
+      "video_answer_verified": true,
+      "explanation": "Ralph Tyler's four-step framework is one of the most foundational models of curriculum development."
+    },
+    {
+      "id": 103,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "How many elements are in Gagné's plan of introducing and organizing experience?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correct_answer": "9",
+      "video_answer_verified": true,
+      "explanation": "Robert Gagné's instructional design framework comprises Nine Events of Instruction, from gaining attention to enhancing retention and transfer."
+    },
+    {
+      "id": 104,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following is based on Gagné's model?",
+      "options": [
+        "Tyler's model",
+        "Hunter's model",
+        "Bandura's model",
+        "Doll's model"
+      ],
+      "correct_answer": "Hunter's model",
+      "video_answer_verified": true,
+      "explanation": "Madeline Hunter's lesson-planning model is built directly upon Robert Gagné's model of organizing instructional events."
+    },
+    {
+      "id": 105,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "How many hierarchical levels of Simpson's psychomotor domain are identified?",
+      "options": [
+        "Five",
+        "Six",
+        "Seven",
+        "Eight"
+      ],
+      "correct_answer": "Seven",
+      "video_answer_verified": true,
+      "explanation": "Elizabeth Simpson's psychomotor taxonomy identifies seven levels: Perception, Set, Guided Response, Mechanism, Complex Overt Response, Adaptation, and Origination."
+    },
+    {
+      "id": 106,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Pedagogy is the study of:",
+      "options": [
+        "Learning styles",
+        "Curriculum",
+        "Teaching methods",
+        "Assessment"
+      ],
+      "correct_answer": "Teaching methods",
+      "video_answer_verified": true,
+      "explanation": "Pedagogy is the science and art of teaching, focusing on instructional methods and strategies for teaching learners."
+    },
+    {
+      "id": 107,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Teacher must give ------- for every student.",
+      "options": [
+        "Punishment",
+        "Feedback",
+        "Gifts",
+        "Extra homework"
+      ],
+      "correct_answer": "Feedback",
+      "video_answer_verified": true,
+      "explanation": "Timely, constructive teacher feedback reinforces learning and helps students identify and correct misunderstandings."
+    },
+    {
+      "id": 108,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Paulo Freire was born in:",
+      "options": [
+        "Russia",
+        "Brazil",
+        "Switzerland",
+        "America"
+      ],
+      "correct_answer": "Brazil",
+      "video_answer_verified": true,
+      "explanation": "Paulo Freire was a renowned Brazilian educator and philosopher (whereas Lev Vygotsky was born in Russia)."
+    },
+    {
+      "id": 109,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Complete formula for teacher growth: Knowledge + ------- + Reflection = Growth.",
+      "options": [
+        "Salary",
+        "Motivation",
+        "Experience",
+        "Training"
+      ],
+      "correct_answer": "Experience",
+      "video_answer_verified": true,
+      "explanation": "In EDU301, professional teacher growth requires combining theoretical knowledge with classroom experience and critical reflection."
+    },
+    {
+      "id": 110,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which type of knowledge is known as 'how to teach the students'?",
+      "options": [
+        "Declarative",
+        "Procedural",
+        "Pedagogical",
+        "Subjective"
+      ],
+      "correct_answer": "Pedagogical",
+      "video_answer_verified": true,
+      "explanation": "Pedagogical knowledge is a teacher's specialized understanding of instructional methods, strategies, and classroom management."
+    },
+    {
+      "id": 111,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "In which state of functioning are teachers sharing ideas in the staff room unintentionally?",
+      "options": [
+        "Unintentionally inviting",
+        "Intentionally inviting",
+        "Unintentionally disinviting",
+        "Intentionally disinviting"
+      ],
+      "correct_answer": "Unintentionally inviting",
+      "video_answer_verified": true,
+      "explanation": "Unintentionally inviting teachers share ideas informally without deliberate planning, inadvertently inviting colleague collaboration."
+    },
+    {
+      "id": 112,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which level of functioning refers to teachers who intentionally do not share their ideas and do not ask for advice?",
+      "options": [
+        "Unintentionally inviting",
+        "Intentionally disinviting",
+        "Intentionally inviting",
+        "Unintentionally disinviting"
+      ],
+      "correct_answer": "Intentionally disinviting",
+      "video_answer_verified": true,
+      "explanation": "Intentionally disinviting teachers deliberately withhold ideas and refuse advice, isolating themselves professionally."
+    },
+    {
+      "id": 113,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Who gave the theory of Zone of Proximal Development?",
+      "options": [
+        "Bandura",
+        "Vygotsky",
+        "Piaget",
+        "Skinner"
+      ],
+      "correct_answer": "Vygotsky",
+      "video_answer_verified": true,
+      "explanation": "Russian psychologist Lev Vygotsky formulated the Zone of Proximal Development (ZPD)."
+    },
+    {
+      "id": 114,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following is the theory of Lev Vygotsky?",
+      "options": [
+        "Social constructivism",
+        "Social learning theory",
+        "Behaviorism",
+        "Multiple intelligences"
+      ],
+      "correct_answer": "Social constructivism",
+      "video_answer_verified": true,
+      "explanation": "Lev Vygotsky is the founder of social constructivism, emphasizing how social interaction and culture drive cognitive growth."
+    },
+    {
+      "id": 115,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which is the first process of modeling according to Bandura?",
+      "options": [
+        "Retention",
+        "Reproduction",
+        "Attention",
+        "Motivation"
+      ],
+      "correct_answer": "Attention",
+      "video_answer_verified": true,
+      "explanation": "Bandura's four modeling processes occur in sequence: Attention, Retention, Reproduction, and Motivation."
+    },
+    {
+      "id": 116,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Holistic development means:",
+      "options": [
+        "Partial development",
+        "Complete development",
+        "Social development only",
+        "Academic development"
+      ],
+      "correct_answer": "Complete development",
+      "video_answer_verified": true,
+      "explanation": "Holistic development nurtures the whole child across cognitive, physical, emotional, moral, and social dimensions."
+    },
+    {
+      "id": 117,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which area is an organized body of knowledge?",
+      "options": [
+        "Art",
+        "Science",
+        "Opinion",
+        "Tradition"
+      ],
+      "correct_answer": "Science",
+      "video_answer_verified": true,
+      "explanation": "In EDU301 Lesson 1, science is defined as a systematic and organized body of knowledge supported by research."
+    },
+    {
+      "id": 118,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which requires extensive training and specialized knowledge?",
+      "options": [
+        "Occupation",
+        "Profession",
+        "Hobby",
+        "Trade"
+      ],
+      "correct_answer": "Profession",
+      "video_answer_verified": true,
+      "explanation": "Unlike an ordinary occupation, a profession requires prolonged specialized training, theoretical knowledge, and a code of ethics."
+    },
+    {
+      "id": 119,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following professions is considered a noble one?",
+      "options": [
+        "Business",
+        "Teaching",
+        "Banking",
+        "Merchandising"
+      ],
+      "correct_answer": "Teaching",
+      "video_answer_verified": true,
+      "explanation": "Teaching is regarded as a noble profession because it shapes human character and builds society."
+    },
+    {
+      "id": 120,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Who is considered as a social animal?",
+      "options": [
+        "Teacher",
+        "Plant",
+        "Human being",
+        "Robot"
+      ],
+      "correct_answer": "Human being",
+      "video_answer_verified": true,
+      "explanation": "Human beings live, communicate, and learn within social relationships and communities."
+    },
+    {
+      "id": 121,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "What does reconstructionism mean in curriculum?",
+      "options": [
+        "Memorization",
+        "Change and reform",
+        "Tradition",
+        "Testing"
+      ],
+      "correct_answer": "Change and reform",
+      "video_answer_verified": true,
+      "explanation": "Reconstructionism views education and curriculum as instruments for social change and societal reform."
+    },
+    {
+      "id": 122,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following is a detailed form of the unit plan?",
+      "options": [
+        "Lesson plan",
+        "Term plan",
+        "Curriculum",
+        "Rationale"
+      ],
+      "correct_answer": "Lesson plan",
+      "video_answer_verified": true,
+      "explanation": "A lesson plan breaks a unit plan down into detailed, actionable steps for a single class period."
+    },
+    {
+      "id": 123,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Teachers' complaints about shortage of time can be resolved through:",
+      "options": [
+        "Unit planning",
+        "More homework",
+        "Longer exams",
+        "Fewer lessons"
+      ],
+      "correct_answer": "Unit planning",
+      "video_answer_verified": true,
+      "explanation": "Unit planning budgets instructional time across topics in advance so teachers cover material smoothly without running out of time."
+    },
+    {
+      "id": 124,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Curriculum guides consist of:",
+      "options": [
+        "Learning outcomes",
+        "Student marks",
+        "Salaries",
+        "School fees"
+      ],
+      "correct_answer": "Learning outcomes",
+      "video_answer_verified": true,
+      "explanation": "Curriculum guides specify the learning outcomes and competencies to be taught at each grade level."
+    },
+    {
+      "id": 125,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Lesson plan is a ------- planning.",
+      "options": [
+        "Long-term",
+        "Short-term",
+        "Yearly",
+        "Annual"
+      ],
+      "correct_answer": "Short-term",
+      "video_answer_verified": true,
+      "explanation": "A lesson plan covers a single lesson or class period, making it short-term instructional planning."
+    },
+    {
+      "id": 126,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following is a characteristic of formal education?",
+      "options": [
+        "No curriculum",
+        "Certification at the end",
+        "Learning at home only",
+        "No timetable"
+      ],
+      "correct_answer": "Certification at the end",
+      "video_answer_verified": true,
+      "explanation": "Formal education follows an organized curriculum and timetable and culminates in formal assessment and certification."
+    },
+    {
+      "id": 127,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Which of the following must be given to students to maximize their learning?",
+      "options": [
+        "Constructive feedback",
+        "Heavy punishment",
+        "Extra homework",
+        "Silence"
+      ],
+      "correct_answer": "Constructive feedback",
+      "video_answer_verified": true,
+      "explanation": "Constructive feedback guides learners on strengths and areas for improvement, maximizing learning outcomes."
+    },
+    {
+      "id": 128,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Where there is silence, there is no:",
+      "options": [
+        "Teaching",
+        "Learning",
+        "Discipline",
+        "Respect"
+      ],
+      "correct_answer": "Learning",
+      "video_answer_verified": true,
+      "explanation": "In EDU301, active questioning, dialogue, and student engagement are essential—where there is complete silence, there is no learning."
+    },
+    {
+      "id": 129,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Teaching has a ------- function.",
+      "options": [
+        "Social",
+        "Political",
+        "Economic",
+        "Mechanical"
+      ],
+      "correct_answer": "Social",
+      "video_answer_verified": true,
+      "explanation": "Teaching fulfills a vital social function by socializing learners, transmitting culture, and advancing society."
+    },
+    {
+      "id": 130,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "An educator must work to stimulate the spirit of ------- among the students.",
+      "options": [
+        "Answering",
+        "Inquiry",
+        "Memorizing",
+        "Copying"
+      ],
+      "correct_answer": "Inquiry",
+      "video_answer_verified": true,
+      "explanation": "Educators should cultivate curiosity and a spirit of inquiry so students actively question and investigate."
+    },
+    {
+      "id": 131,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Teaching is an activity to ------- knowledge.",
+      "options": [
+        "Hide",
+        "Leave",
+        "Impart",
+        "Avoid"
+      ],
+      "correct_answer": "Impart",
+      "video_answer_verified": true,
+      "explanation": "Teaching involves imparting, sharing, and facilitating knowledge and understanding among learners."
+    },
+    {
+      "id": 132,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Andragogy means how ------- learn.",
+      "options": [
+        "Children",
+        "Adults",
+        "Animals",
+        "Infants"
+      ],
+      "correct_answer": "Adults",
+      "video_answer_verified": true,
+      "explanation": "Andragogy refers to the methods and principles of adult learning, whereas pedagogy focuses on teaching children."
+    },
+    {
+      "id": 133,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "The last level of Maslow's hierarchy of needs is:",
+      "options": [
+        "Safety",
+        "Belongingness",
+        "Esteem",
+        "Self-actualization"
+      ],
+      "correct_answer": "Self-actualization",
+      "video_answer_verified": true,
+      "explanation": "Maslow's five-tier hierarchy culminates at the top with self-actualization—realizing one's fullest potential."
+    },
+    {
+      "id": 134,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Socratic method is an example of ------- method.",
+      "options": [
+        "Lecture",
+        "Discussion",
+        "Demonstration",
+        "Experiment"
+      ],
+      "correct_answer": "Discussion",
+      "video_answer_verified": true,
+      "explanation": "The Socratic method uses structured questioning and dialogue to stimulate critical thinking, making it a discussion-based method."
+    },
+    {
+      "id": 135,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Teacher's role is minimized in ------- inquiry.",
+      "options": [
+        "Guided",
+        "Unguided",
+        "Modeled",
+        "Directed"
+      ],
+      "correct_answer": "Unguided",
+      "video_answer_verified": true,
+      "explanation": "In unguided (open) inquiry, students formulate their own questions and procedures while the teacher's direct role is minimized."
+    },
+    {
+      "id": 136,
+      "source_video_ids": [
+        "Qi8xEf2BXJM"
+      ],
+      "occurrence_count": 1,
+      "question": "Case method is a very good approach to develop:",
+      "options": [
+        "Memorization",
+        "Problem solving",
+        "Drawing",
+        "Reading speed"
+      ],
+      "correct_answer": "Problem solving",
+      "video_answer_verified": true,
+      "explanation": "The case method engages learners in analyzing real-world scenarios, strengthening critical analysis and problem-solving skills."
+    }
+  ]
+}

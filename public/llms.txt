@@ -6,6 +6,7 @@
 - Main Directory: https://vu-exam-preparation.vercel.app/
 - EDU101 (Foundations of Education — Mid-Term, 81 MCQs): https://vu-exam-preparation.vercel.app/course/edu101-midterm
 - EDU201 (Learning Theories — Mid-Term, 108 MCQs): https://vu-exam-preparation.vercel.app/course/edu201-midterm
+- EDU301 (General Methods of Teaching — Mid-Term, 136 MCQs): https://vu-exam-preparation.vercel.app/course/edu301-midterm
 
 ## Key Features for Students
 - **Zero-friction practice:** Open any subject and start immediately with no account required; progress saves automatically in browser localStorage.

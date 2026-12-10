@@ -22,6 +22,7 @@ export const metadata: Metadata = {
     "VULMS Quiz Solution",
     "EDU101 Mid-Term MCQs",
     "EDU201 Mid-Term MCQs",
+    "EDU301 Mid-Term MCQs",
     "VU Online Test Practice",
     "Virtual University Pakistan",
   ],
