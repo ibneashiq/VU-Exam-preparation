@@ -35,6 +35,15 @@ export const COURSES: CourseMeta[] = [
     dataPath: "/data/midterm/edu301.json",
     examScope: "Quizzes 1 & 2 • Top 100 Repeated Bank",
   },
+  {
+    id: "edu402-midterm",
+    code: "EDU402",
+    title: "Curriculum Development",
+    category: "Mid-Term",
+    totalQuestions: 149,
+    dataPath: "/data/midterm/edu402.json",
+    examScope: "Lessons 1–23 • Topics 1–131",
+  },
 ];
 
 export function getCourseById(id: string): CourseMeta | undefined {

@@ -1,0 +1,3050 @@
+{
+  "course": "EDU402 - Curriculum Development (Virtual University)",
+  "exam_type": "Midterm Exam Preparation (Lessons 1-23 / Topics 1-131, Organized Basic to Hard)",
+  "total_unique_mcqs": 149,
+  "organization": "Sequential by EDU402 Midterm Syllabus Topics (Module 1 to Module 7) and Difficulty (Basic -> Intermediate -> Hard)",
+  "sources": [
+    {
+      "source_id": "Y-Z7vqAabIM",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=Y-Z7vqAabIM",
+      "title": "EDU402 Quiz 1 2026 | EDU402 Quiz 1 Fall 2026 | Virtual University",
+      "raw_mcqs_count": 10
+    },
+    {
+      "source_id": "sylkR97JdfA",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=sylkR97JdfA",
+      "title": "EDU402 – Curriculum Development | Quiz 1 Fall 2026 | 30 Solved MCQs",
+      "raw_mcqs_count": 30
+    },
+    {
+      "source_id": "1riEGIidG2Q",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=1riEGIidG2Q",
+      "title": "EDU402 Mid Term 2026 | 100 Most Important MCQs | Current exam Mcqs",
+      "raw_mcqs_count": 100
+    },
+    {
+      "source_id": "kEqiM_EqA0U",
+      "type": "youtube",
+      "url": "https://www.youtube.com/watch?v=kEqiM_EqA0U",
+      "title": "EDU402 Midterm Preparation 2026 | EDU 402 Mid Term Paper 2026",
+      "raw_mcqs_count": 273
+    },
+    {
+      "source_id": "EDU402_PDFs_and_Handouts",
+      "type": "pdf",
+      "title": "EDU402 Midterm 4-Option Quiz Bank PDFs & Official Handouts (Lessons 1-23)",
+      "note": "Cross-verified against EDU402 Midterm Handouts (Topics 1-131) and 4-option MCQs from attached PDFs."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": 1,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "From which language is the word 'Curriculum' derived?",
+      "options": [
+        "Greek",
+        "Latin",
+        "Arabic",
+        "French"
+      ],
+      "correct_answer": "Latin",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 2, the word 'curriculum' is derived from the Latin word 'currere', meaning a racecourse or a prescribed course of study."
+    },
+    {
+      "id": 2,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "EDU402_PDFs_and_Handouts"
+      ],
+      "question": "What is the 'Latin' meaning of curriculum?",
+      "options": [
+        "A prescribed course to be followed by teacher while teaching",
+        "A random collection of school activities",
+        "An informal discussion among students",
+        "A list of examination rules"
+      ],
+      "correct_answer": "A prescribed course to be followed by teacher while teaching",
+      "video_answer_verified": true,
+      "explanation": "From its Latin origin, curriculum refers to a racecourse or a prescribed course of study to be followed to complete a program."
+    },
+    {
+      "id": 3,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "kEqiM_EqA0U",
+        "EDU402_PDFs_and_Handouts"
+      ],
+      "question": "The Concise Oxford Dictionary defines curriculum as a:",
+      "options": [
+        "Course of learning",
+        "Chariot race course",
+        "Course of study",
+        "Study plan"
+      ],
+      "correct_answer": "Chariot race course",
+      "video_answer_verified": true,
+      "explanation": "The Concise Oxford Dictionary defines curriculum literally from its Latin root as a 'chariot race course', later extended to a course of study."
+    },
+    {
+      "id": 4,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "kEqiM_EqA0U",
+        "EDU402_PDFs_and_Handouts"
+      ],
+      "question": "What does curriculum mean in its broadest educational sense?",
+      "options": [
+        "Overall activities of an institution",
+        "Only classroom teaching",
+        "Only examination system",
+        "School building and facilities"
+      ],
+      "correct_answer": "Overall activities of an institution",
+      "video_answer_verified": true,
+      "explanation": "In a broad sense, curriculum encompasses the overall organized and unorganized activities and experiences of an educational institution."
+    },
+    {
+      "id": 5,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "EDU402_PDFs_and_Handouts"
+      ],
+      "question": "Syllabus is a part of:",
+      "options": [
+        "Society",
+        "Classroom",
+        "Curriculum",
+        "Activities"
+      ],
+      "correct_answer": "Curriculum",
+      "video_answer_verified": true,
+      "explanation": "A syllabus is a detailed outline of topics for a single subject, making it one component within the broader curriculum."
+    },
+    {
+      "id": 6,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "When did the modern definition of curriculum become shared?",
+      "options": [
+        "1900",
+        "1910",
+        "1920",
+        "1930"
+      ],
+      "correct_answer": "1920",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 2, the most modern definition of curriculum—'Curriculum is a process, not a product'—was shared in 1920."
+    },
+    {
+      "id": 7,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "Y-Z7vqAabIM",
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "'Curriculum is a process, not a product.' This definition belongs to which of the following curriculum?",
+      "options": [
+        "Modern",
+        "Traditional",
+        "Old",
+        "Simple"
+      ],
+      "correct_answer": "Modern",
+      "video_answer_verified": true,
+      "explanation": "Viewing curriculum as an ongoing dynamic process rather than a static product is the hallmark of the modern definition of curriculum (1920)."
+    },
+    {
+      "id": 8,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "In the course of curriculum development, how many areas do we focus on?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correct_answer": "Three",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 1, the course focuses on three overarching areas: (1) Field perspectives about curriculum, (2) Paradigm, and (3) Practice."
+    },
+    {
+      "id": 9,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following is NOT a basic question of the curriculum?",
+      "options": [
+        "What type of knowledge is worthwhile?",
+        "Why is it worthwhile?",
+        "How is it acquired?",
+        "When does it need to be revised?"
+      ],
+      "correct_answer": "When does it need to be revised?",
+      "video_answer_verified": true,
+      "explanation": "EDU402 Topic 1 lists three basic backbone questions of curriculum: What knowledge is worthwhile, why is it worthwhile, and how is it acquired."
+    },
+    {
+      "id": 10,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "What is the major concern of curriculum?",
+      "options": [
+        "Improvement in school buildings",
+        "Change in individual behavior",
+        "Increase in teachers' salaries",
+        "Collection of school fees"
+      ],
+      "correct_answer": "Change in individual behavior",
+      "video_answer_verified": true,
+      "explanation": "The primary concern of curriculum is bringing about desirable, meaningful change in individual student behavior, thinking, and attitudes."
+    },
+    {
+      "id": 11,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U",
+        "EDU402_PDFs_and_Handouts"
+      ],
+      "question": "Curriculum is supposed to:",
+      "options": [
+        "Increase school facilities",
+        "Achieve the objectives",
+        "Increase examination frequency",
+        "Reduce teaching activities"
+      ],
+      "correct_answer": "Achieve the objectives",
+      "video_answer_verified": true,
+      "explanation": "Every curriculum is designed as a structured plan of experiences intended to achieve pre-specified educational objectives."
+    },
+    {
+      "id": 12,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "kEqiM_EqA0U",
+        "EDU402_PDFs_and_Handouts"
+      ],
+      "question": "Which of the following is the nature of curriculum?",
+      "options": [
+        "Conservative",
+        "Critical",
+        "Creative",
+        "All of these"
+      ],
+      "correct_answer": "All of these",
+      "video_answer_verified": true,
+      "explanation": "Curriculum is conservative (preserving heritage), critical (evaluating social issues), and creative (fostering innovation and growth)."
+    },
+    {
+      "id": 13,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "According to Bobbit (1924), curriculum is:",
+      "options": [
+        "Only classroom activities",
+        "All the organized and unorganized educational experiences students encounter",
+        "Only textbooks and examinations",
+        "Only teaching methods"
+      ],
+      "correct_answer": "All the organized and unorganized educational experiences students encounter",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 3, Franklin Bobbit (1924) defined curriculum broadly as all the organized and unorganized educational experiences students encounter."
+    },
+    {
+      "id": 14,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Whose saying is this: 'Curriculum is the reconstruction of knowledge and experience under the guidance of school'?",
+      "options": [
+        "Ralph Tyler",
+        "Franklin Bobbit",
+        "Tanner",
+        "John Dewey"
+      ],
+      "correct_answer": "Tanner",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 3, Tanner & Tanner (1995) defined curriculum as the reconstruction of knowledge and experience under the guidance of school."
+    },
+    {
+      "id": 15,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "Y-Z7vqAabIM",
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Who said that, 'Curriculum is a flexible plan for teaching to meet needs of students and also provides opportunities for teachable moments'?",
+      "options": [
+        "Reinhartz and Beach",
+        "Schubert and Ellis",
+        "Franklin Bobbit",
+        "Ralph Tyler"
+      ],
+      "correct_answer": "Reinhartz and Beach",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 4, Reinhartz and Beach (1997) defined curriculum as a flexible plan for teaching that meets student needs and allows teachable moments."
+    },
+    {
+      "id": 16,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following subjects deals with the 'Quadrivium'?",
+      "options": [
+        "Grammar",
+        "Arithmetic",
+        "Logic",
+        "Rhetoric"
+      ],
+      "correct_answer": "Arithmetic",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 5, the seven liberal arts are divided into the Trivium (grammar, rhetoric, dialectic/logic) and the Quadrivium (arithmetic, geometry, astronomy, music)."
+    },
+    {
+      "id": 17,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which one of the following approaches CANNOT be used for the scope of curriculum?",
+      "options": [
+        "Integration",
+        "Correlation",
+        "Segregation",
+        "Combination"
+      ],
+      "correct_answer": "Segregation",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 9, the approaches used for the scope of curriculum include separate subjects, broad fields, projects, core, and integration—not segregation."
+    },
+    {
+      "id": 18,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "EDU402_PDFs_and_Handouts"
+      ],
+      "question": "The scope of curriculum includes:",
+      "options": [
+        "Programme of studies",
+        "Programme of activities",
+        "Programme of guidance",
+        "All of these"
+      ],
+      "correct_answer": "All of these",
+      "video_answer_verified": true,
+      "explanation": "A comprehensive school curriculum encompasses the academic programme of studies, co-curricular programme of activities, and student programme of guidance."
+    },
+    {
+      "id": 19,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "'What should be the order to teach content?' This question refers to which aspect of the curriculum?",
+      "options": [
+        "Sequence",
+        "Scope",
+        "Evaluation",
+        "Organization"
+      ],
+      "correct_answer": "Sequence",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 10, Sequence addresses the order in which content should be taught, working hand in hand with Scope (what and how much to teach)."
+    },
+    {
+      "id": 20,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following is placed first while sequencing the content in curriculum?",
+      "options": [
+        "Logical Sequence",
+        "Textual Presentation",
+        "Practical Activities",
+        "Student Interests"
+      ],
+      "correct_answer": "Textual Presentation",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 10, the five listed criteria for sequencing content begin with (1) Textual Presentation, followed by Educator Preference, Structure of Disciplines, Learners' Interests, and Learning Hierarchies."
+    },
+    {
+      "id": 21,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "What is a key criterion for sequencing content in the curriculum?",
+      "options": [
+        "Student Preference",
+        "Educator Preference",
+        "Social Preference",
+        "Parent Preference"
+      ],
+      "correct_answer": "Educator Preference",
+      "video_answer_verified": true,
+      "explanation": "EDU402 Topic 10 identifies Educator Preference (alongside textual presentation, discipline structure, learner interests, and learning hierarchies) as a sequencing criterion."
+    },
+    {
+      "id": 22,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "How many elements are traditionally included in a curriculum?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correct_answer": "Two",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 11 (Harden and Stamper, 1999), curriculum traditionally included two core elements: content and examination."
+    },
+    {
+      "id": 23,
+      "topic_order": 1,
+      "topic": "Lesson 1-2: Introduction, Meaning & Images of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "EDU402_PDFs_and_Handouts"
+      ],
+      "question": "Curriculum organization used for correlating different concepts at the same class/grade level is:",
+      "options": [
+        "Vertical",
+        "Horizontal",
+        "Logical",
+        "Spiral"
+      ],
+      "correct_answer": "Horizontal",
+      "video_answer_verified": true,
+      "explanation": "Horizontal organization links concepts and subjects concurrently within the same grade level, whereas vertical organization spans across multiple grade years."
+    },
+    {
+      "id": 24,
+      "topic_order": 2,
+      "topic": "Lesson 3: Curriculum Domains (Theory, History, Design, Implementation, Evaluation)",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following is an act of clarifying meaning and use of language or an act of theorizing and reflecting?",
+      "options": [
+        "Curriculum Development",
+        "Curriculum Theory",
+        "Curriculum Evaluation",
+        "Curriculum Design"
+      ],
+      "correct_answer": "Curriculum Theory",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 13, Curriculum Theory is defined as an act of clarifying meaning and use of language or an act of theorizing and reflecting."
+    },
+    {
+      "id": 25,
+      "topic_order": 2,
+      "topic": "Lesson 3: Curriculum Domains (Theory, History, Design, Implementation, Evaluation)",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following is a process of analyzing, describing, and interpreting thoughts and practices of curriculum in the past?",
+      "options": [
+        "Curriculum Development",
+        "Curriculum History",
+        "Curriculum Planning",
+        "Curriculum Evaluation"
+      ],
+      "correct_answer": "Curriculum History",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 14, Curriculum History examines past curricular thoughts and practices to better understand the present and plan for the future."
+    },
+    {
+      "id": 26,
+      "topic_order": 2,
+      "topic": "Lesson 3: Curriculum Domains (Theory, History, Design, Implementation, Evaluation)",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "A process of deciding what to teach and learn along with all the considerations needed to make such decisions is called:",
+      "options": [
+        "Curriculum Evaluation",
+        "Development of Curriculum",
+        "Curriculum Implementation",
+        "Curriculum Organization"
+      ],
+      "correct_answer": "Development of Curriculum",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 15, Curriculum Development is the comprehensive process of deciding what to teach and learn along with all philosophical, social, and pedagogical considerations."
+    },
+    {
+      "id": 27,
+      "topic_order": 2,
+      "topic": "Lesson 3: Curriculum Domains (Theory, History, Design, Implementation, Evaluation)",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "kEqiM_EqA0U",
+        "EDU402_PDFs_and_Handouts"
+      ],
+      "question": "How many basic components of curriculum design are there?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correct_answer": "Four",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 16, curriculum design has four major components: (1) Objectives, (2) Content, (3) Organization, and (4) Evaluation."
+    },
+    {
+      "id": 28,
+      "topic_order": 2,
+      "topic": "Lesson 3: Curriculum Domains (Theory, History, Design, Implementation, Evaluation)",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "kEqiM_EqA0U",
+        "EDU402_PDFs_and_Handouts"
+      ],
+      "question": "Which one of the following is NOT one of the four major components of curriculum?",
+      "options": [
+        "Objectives",
+        "Content",
+        "Organization",
+        "Design"
+      ],
+      "correct_answer": "Design",
+      "video_answer_verified": true,
+      "explanation": "The four components of curriculum design are Objectives, Content, Organization, and Evaluation; 'Design' is the overarching framework itself."
+    },
+    {
+      "id": 29,
+      "topic_order": 2,
+      "topic": "Lesson 3: Curriculum Domains (Theory, History, Design, Implementation, Evaluation)",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "A framework of action for preparing a curriculum is called:",
+      "options": [
+        "Curriculum Evaluation",
+        "Curriculum Design",
+        "Curriculum Implementation",
+        "Curriculum Assessment"
+      ],
+      "correct_answer": "Curriculum Design",
+      "video_answer_verified": true,
+      "explanation": "Curriculum Design provides the structured framework of action for arranging objectives, content, learning experiences, and evaluation."
+    },
+    {
+      "id": 30,
+      "topic_order": 2,
+      "topic": "Lesson 3: Curriculum Domains (Theory, History, Design, Implementation, Evaluation)",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Two important functions performed in curriculum design are:",
+      "options": [
+        "Planning and teaching",
+        "Analysis and curriculum creation",
+        "Testing and grading",
+        "Reading and writing"
+      ],
+      "correct_answer": "Analysis and curriculum creation",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 17, the two core functions performed in curriculum design are Analysis (ensuring consistency/congruence) and Curriculum Creation."
+    },
+    {
+      "id": 31,
+      "topic_order": 2,
+      "topic": "Lesson 3: Curriculum Domains (Theory, History, Design, Implementation, Evaluation)",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following is done by proceeding from assumptions, to purposes and objectives, to selection of content that facilitates the attainment of objectives?",
+      "options": [
+        "Curriculum Evaluation",
+        "Curriculum Implementation",
+        "Curriculum Creation",
+        "Curriculum Assessment"
+      ],
+      "correct_answer": "Curriculum Creation",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 17, Curriculum Creation traditionally proceeds from assumptions to purposes/objectives, then to content selection, organization, and evaluation."
+    },
+    {
+      "id": 32,
+      "topic_order": 2,
+      "topic": "Lesson 3: Curriculum Domains (Theory, History, Design, Implementation, Evaluation)",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following is a delivery process?",
+      "options": [
+        "Curriculum Planning",
+        "Curriculum Development",
+        "Curriculum Implementation",
+        "Curriculum Evaluation"
+      ],
+      "correct_answer": "Curriculum Implementation",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 18, Curriculum Implementation is defined as a delivery process—an instructional/teaching system that brings design specifications into the classroom."
+    },
+    {
+      "id": 33,
+      "topic_order": 2,
+      "topic": "Lesson 3: Curriculum Domains (Theory, History, Design, Implementation, Evaluation)",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q"
+      ],
+      "question": "What is conducted to assess the worth of students and educational practices, materials, or programs?",
+      "options": [
+        "Instruction",
+        "Supervision",
+        "Evaluation",
+        "Admission"
+      ],
+      "correct_answer": "Evaluation",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 19, Evaluation is an attempt to assess the worth of students and educational practices, materials, or programs."
+    },
+    {
+      "id": 34,
+      "topic_order": 2,
+      "topic": "Lesson 3: Curriculum Domains (Theory, History, Design, Implementation, Evaluation)",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "Y-Z7vqAabIM",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "With respect to curriculum, what is conducted to assess whether pre-specified goals are achieved by applying pre-specified means?",
+      "options": [
+        "Planning",
+        "Implementation",
+        "Evaluation",
+        "Creation"
+      ],
+      "correct_answer": "Evaluation",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 19, curriculum evaluation is traditionally conducted to determine whether pre-specified goals have been achieved using pre-specified means."
+    },
+    {
+      "id": 35,
+      "topic_order": 2,
+      "topic": "Lesson 3: Curriculum Domains (Theory, History, Design, Implementation, Evaluation)",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "All of the following words relate to 'Change' EXCEPT:",
+      "options": [
+        "Growth",
+        "Development",
+        "Transformation",
+        "Static"
+      ],
+      "correct_answer": "Static",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 20, curriculum change involves revision, innovation, renewal, growth, and transformation—whereas 'static' means fixed and unchanging."
+    },
+    {
+      "id": 36,
+      "topic_order": 2,
+      "topic": "Lesson 3: Curriculum Domains (Theory, History, Design, Implementation, Evaluation)",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "All of the following aspects are included in the term 'Inquiry' EXCEPT:",
+      "options": [
+        "Logical positivist",
+        "Deep analysis",
+        "Objectivist orientation",
+        "Superficial research"
+      ],
+      "correct_answer": "Superficial research",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 21, Curriculum Inquiry carries a deeper, broader meaning than routine research and includes logical positivist and objectivist orientations—not superficial research."
+    },
+    {
+      "id": 37,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "How many major foundations of the curriculum are there?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correct_answer": "Four",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 22, the four major foundations of curriculum are Philosophical, Historical, Psychological, and Social (socio-economic)."
+    },
+    {
+      "id": 38,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following is NOT a major foundation of the curriculum?",
+      "options": [
+        "Philosophical",
+        "Sociological",
+        "Psychological",
+        "Behavioral"
+      ],
+      "correct_answer": "Behavioral",
+      "video_answer_verified": true,
+      "explanation": "Behavioral is a psychological learning theory, whereas the four major foundations of curriculum are Philosophical, Historical, Psychological, and Sociological."
+    },
+    {
+      "id": 39,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "What is the starting point of any kind of decision-making in curriculum?",
+      "options": [
+        "Culture",
+        "Philosophy",
+        "Curriculum",
+        "Experience"
+      ],
+      "correct_answer": "Philosophy",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 22, Philosophy is the starting point in any kind of decision-making and serves as the basis for all subsequent curriculum decisions."
+    },
+    {
+      "id": 40,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which foundation helps to determine the aims, selection, and organization of content implementation?",
+      "options": [
+        "Sociological Foundation",
+        "Psychological Foundation",
+        "Philosophical Foundation",
+        "Historical Foundation"
+      ],
+      "correct_answer": "Philosophical Foundation",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 22, the Philosophical Foundation helps determine educational aims as well as the selection and organization of content."
+    },
+    {
+      "id": 41,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "Y-Z7vqAabIM",
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which subject reflected by a particular school and its officials influences the goals, content, and organization of its curriculum?",
+      "options": [
+        "Psychology",
+        "Sociology",
+        "Philosophy",
+        "History"
+      ],
+      "correct_answer": "Philosophy",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 23, the philosophy reflected by a particular school and its officials directly shapes the goals, content, and organization of its curriculum."
+    },
+    {
+      "id": 42,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which philosophy is based on the belief that some ideas have lasted over centuries and are as relevant today as when they were first conceived?",
+      "options": [
+        "Progressivism",
+        "Perennialism",
+        "Essentialism",
+        "Reconstructivism"
+      ],
+      "correct_answer": "Perennialism",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 24, Perennialism holds that enduring ideas from history's finest thinkers remain timelessly relevant across centuries."
+    },
+    {
+      "id": 43,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "Y-Z7vqAabIM",
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "What is a key characteristic of the Perennialism school of thought?",
+      "options": [
+        "Learning by doing",
+        "Teaching of religious values and ethics",
+        "Student-centered learning",
+        "Focus on social change"
+      ],
+      "correct_answer": "Teaching of religious values and ethics",
+      "video_answer_verified": false,
+      "verification_note": "Video Y-Z7vqAabIM clicked 'Teaching ideas of history', whereas videos sylkR97JdfA, 1riEGIidG2Q, kEqiM_EqA0U and EDU402 Topic 25 confirm 'Teaching of religious values and ethics'.",
+      "explanation": "In EDU402 Topic 25, characteristics of a Perennialist curriculum include the study of philosophy, teaching religious values or ethics, and distinguishing right from wrong."
+    },
+    {
+      "id": 44,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Who should transmit traditional moral values and intellectual knowledge that students need to become model citizens?",
+      "options": [
+        "Progressivism",
+        "Essentialism",
+        "Reconstructivism",
+        "Humanism"
+      ],
+      "correct_answer": "Essentialism",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 26, Essentialism advocates transmitting traditional moral values and core intellectual knowledge so students become model citizens."
+    },
+    {
+      "id": 45,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "Y-Z7vqAabIM",
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which philosophy placed importance on science and the process of understanding the world through scientific experimentation?",
+      "options": [
+        "Perennialism",
+        "Essentialism",
+        "Idealism",
+        "Reconstructivism"
+      ],
+      "correct_answer": "Essentialism",
+      "video_answer_verified": false,
+      "verification_note": "Video Y-Z7vqAabIM mistakenly clicked 'Progressivism', whereas videos sylkR97JdfA, kEqiM_EqA0U and EDU402 Topic 26 explicitly state: 'Essentialism placed importance on science and understanding the world through scientific experimentation.'",
+      "explanation": "In EDU402 Topic 26, Essentialism emphasizes natural science and understanding the physical world through scientific experimentation."
+    },
+    {
+      "id": 46,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "All of the following are the basics of the Essentialist curriculum EXCEPT:",
+      "options": [
+        "Reading",
+        "Writing",
+        "Mathematics",
+        "Business"
+      ],
+      "correct_answer": "Business",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 27, the 'basics' of the essentialist curriculum are mathematics, natural science, history, foreign language, and literature (plus reading and writing)—excluding vocational or business courses."
+    },
+    {
+      "id": 47,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "'Learning by doing' is emphasized in which philosophy?",
+      "options": [
+        "Perennialism",
+        "Essentialism",
+        "Progressivism",
+        "Idealism"
+      ],
+      "correct_answer": "Progressivism",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 28, Progressivism emphasizes active 'learning by doing' in real-life social activities rather than passive memorization."
+    },
+    {
+      "id": 48,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which philosophy argues that education must be based on the fact that humans are by nature social and learn best in real-life activities with other people?",
+      "options": [
+        "Essentialism",
+        "Perennialism",
+        "Progressivism",
+        "Idealism"
+      ],
+      "correct_answer": "Progressivism",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 28, Progressivism asserts that humans are social by nature and learn most effectively through shared real-life experiences."
+    },
+    {
+      "id": 49,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which one is a characteristic of a progressive curriculum?",
+      "options": [
+        "Emphasizes the study of natural and social sciences",
+        "Focuses only on religious education",
+        "Emphasizes memorization only",
+        "Focuses on traditional teaching methods"
+      ],
+      "correct_answer": "Emphasizes the study of natural and social sciences",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 29, a progressive curriculum emphasizes the study of natural and social sciences connected to learners' interests and community life."
+    },
+    {
+      "id": 50,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following engages students in critical analysis of local, national, and international community issues?",
+      "options": [
+        "Essentialism",
+        "Perennialism",
+        "Reconstructivism",
+        "Behaviorism"
+      ],
+      "correct_answer": "Reconstructivism",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 31, Reconstructionism engages students in critically analyzing social problems (such as poverty, pollution, and war) and working toward social reform."
+    },
+    {
+      "id": 51,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Whose saying is this: 'The curriculum is a science that emphasizes students' needs, i.e., curriculum prepares for adult life'?",
+      "options": [
+        "Ralph Tyler",
+        "John Dewey",
+        "Franklin Bobbitt",
+        "Hilda Taba"
+      ],
+      "correct_answer": "Franklin Bobbitt",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 31 (Historical Foundations), Franklin Bobbitt viewed curriculum as a science centered on preparing students for adult life."
+    },
+    {
+      "id": 52,
+      "topic_order": 3,
+      "topic": "Lesson 4: Philosophical & Historical Foundations of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "Y-Z7vqAabIM",
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Who believed that curriculum is a science and an extension of the school's philosophy?",
+      "options": [
+        "John Dewey",
+        "Ralph Tyler",
+        "Franklin Bobbitt",
+        "William Doll"
+      ],
+      "correct_answer": "Ralph Tyler",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 31 (Historical Foundations), Ralph Tyler (1902–1994) stated that curriculum is a science and an extension of the school's philosophy."
+    },
+    {
+      "id": 53,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which theories enable us to learn about the emergence of human thoughts and behaviors?",
+      "options": [
+        "Sociology",
+        "Psychology",
+        "Philosophy",
+        "History"
+      ],
+      "correct_answer": "Psychology",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 32, theories of Psychology enable educators to understand how human thoughts and behaviors emerge and develop."
+    },
+    {
+      "id": 54,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Student needs and interests are important in which foundation of curriculum?",
+      "options": [
+        "Philosophical foundation",
+        "Sociological foundation",
+        "Psychological foundation",
+        "Historical foundation"
+      ],
+      "correct_answer": "Psychological foundation",
+      "video_answer_verified": true,
+      "explanation": "The Psychological foundation focuses on how learners grow, develop, and learn, placing students' needs, interests, and capabilities at the center."
+    },
+    {
+      "id": 55,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Humanism and behaviorism are examples of:",
+      "options": [
+        "Educational Foundations",
+        "Learning Theories",
+        "Curriculum Designs",
+        "Social Paradigms"
+      ],
+      "correct_answer": "Learning Theories",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 33, Humanism, Behaviorism, Cognitivism, and Constructivism are the four major psychological learning theories."
+    },
+    {
+      "id": 56,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q"
+      ],
+      "question": "Which school of thought believes that learning is a personal act to fulfill one's potential?",
+      "options": [
+        "Behaviorism",
+        "Cognitivism",
+        "Constructivism",
+        "Humanism"
+      ],
+      "correct_answer": "Humanism",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 33, Humanism views learning as a personal act to fulfill one's potential, emphasizing human dignity, freedom, and self-actualization."
+    },
+    {
+      "id": 57,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "According to the humanistic curriculum, which of the following approaches is followed?",
+      "options": [
+        "Teacher-centered",
+        "Subject-centered",
+        "Learner-centered",
+        "Content-centered"
+      ],
+      "correct_answer": "Learner-centered",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 33, a humanistic curriculum is learner-centered and positions the teacher as a supportive facilitator."
+    },
+    {
+      "id": 58,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following theories is based upon the idea that behaviors can be measured, trained, and changed?",
+      "options": [
+        "Constructivism",
+        "Cognitivism",
+        "Behaviorism",
+        "Humanism"
+      ],
+      "correct_answer": "Behaviorism",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 34, Behaviorism holds that all behaviors are acquired through conditioning and can be objectively measured, trained, and changed."
+    },
+    {
+      "id": 59,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Behavioristic theory focuses on:",
+      "options": [
+        "Mental processes and memory",
+        "Reinforcement and punishment of behavior",
+        "Social interaction",
+        "Human dignity and freedom"
+      ],
+      "correct_answer": "Reinforcement and punishment of behavior",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 34, a behaviorist curriculum shapes observable student behavior through systematic reinforcement and punishment."
+    },
+    {
+      "id": 60,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following theories emphasizes that learning is an internal mental process?",
+      "options": [
+        "Behaviorism",
+        "Humanism",
+        "Cognitivism",
+        "Constructivism"
+      ],
+      "correct_answer": "Cognitivism",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 35, Cognitivism focuses on learning as an internal mental process involving memory, information management, and cognitive development."
+    },
+    {
+      "id": 61,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Who believes that a memory system is an active and organized processor of information?",
+      "options": [
+        "Behaviorist",
+        "Cognitivist",
+        "Humanist",
+        "Constructivist"
+      ],
+      "correct_answer": "Cognitivist",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 35, Cognitivists maintain that the human memory system is an active, organized processor of information rather than a passive receptacle."
+    },
+    {
+      "id": 62,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following theories promotes hands-on problem solving?",
+      "options": [
+        "Behaviorism",
+        "Cognitivism",
+        "Constructivism",
+        "Perennialism"
+      ],
+      "correct_answer": "Constructivism",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 36, Constructivism promotes curricula tailored to students' prior knowledge and active hands-on problem solving."
+    },
+    {
+      "id": 63,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "The sociological foundation of curriculum is concerned with which of the following?",
+      "options": [
+        "Individual behavior",
+        "Society",
+        "Human memory",
+        "Scientific experiments"
+      ],
+      "correct_answer": "Society",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 37–38, the sociological foundation examines the relationship between education, culture, and society."
+    },
+    {
+      "id": 64,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which aspect requires consideration about the social setting, especially the relationship between education and society?",
+      "options": [
+        "Curriculum Evaluation",
+        "Curriculum Implementation",
+        "Curriculum Development",
+        "Curriculum Assessment"
+      ],
+      "correct_answer": "Curriculum Development",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 38, Curriculum Development requires careful consideration of the social setting, especially the relationship between education and society."
+    },
+    {
+      "id": 65,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Games, music, and religious rituals are observable facts of which of the following?",
+      "options": [
+        "Society",
+        "Education",
+        "Culture",
+        "Curriculum"
+      ],
+      "correct_answer": "Culture",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 37, culture is reflected in an array of observable facts including dress, food, games, music, and religious or patriotic rituals."
+    },
+    {
+      "id": 66,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "How many types of curriculum are there in general?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correct_answer": "Four",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 39, there are four major types of curriculum: Explicit/Written, Implicit/Hidden, Null, and Co-curricular."
+    },
+    {
+      "id": 67,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which one of these curricula possesses the defined mission of the school?",
+      "options": [
+        "Hidden Curriculum",
+        "Null Curriculum",
+        "Written Curriculum",
+        "Implicit Curriculum"
+      ],
+      "correct_answer": "Written Curriculum",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 39, the Explicit/Written curriculum possesses the defined mission of the school, subjects to be taught, and measurable learning objectives."
+    },
+    {
+      "id": 68,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "Y-Z7vqAabIM",
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which one of these curricula includes 'values' and 'norms' that are set by society?",
+      "options": [
+        "Explicit curriculum",
+        "Implicit curriculum",
+        "Co-curricular curriculum",
+        "Formal curriculum"
+      ],
+      "correct_answer": "Implicit curriculum",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 40, the Implicit (hidden) curriculum includes values, norms, attitudes, and behaviors informally absorbed from the school culture."
+    },
+    {
+      "id": 69,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "What does 'Null Curriculum' mean?",
+      "options": [
+        "Course that has no content",
+        "Course with extra activities",
+        "Course based on practical work",
+        "Course with no examinations"
+      ],
+      "correct_answer": "Course that has no content",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 41, the Null curriculum refers to topics, perspectives, and skills excluded from the curriculum (options students are not taught)."
+    },
+    {
+      "id": 70,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "Y-Z7vqAabIM"
+      ],
+      "question": "Which one of these curricula is about the options students cannot afford or perspectives they may never know about?",
+      "options": [
+        "Written",
+        "Null",
+        "Implicit",
+        "Extra curriculum"
+      ],
+      "correct_answer": "Null",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 41, the Null curriculum represents the options students cannot afford and perspectives excluded from their intellectual repertoire."
+    },
+    {
+      "id": 71,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which curriculum includes school-based activities and programs intended to supplement the academic aspect of the school experience?",
+      "options": [
+        "Hidden curriculum",
+        "Co-curricular curriculum",
+        "Implicit curriculum",
+        "Formal curriculum"
+      ],
+      "correct_answer": "Co-curricular curriculum",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 42, the Co-curricular curriculum includes voluntary school-based activities (athletics, drama, clubs, debates) supplementing academics."
+    },
+    {
+      "id": 72,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Prior planning is NOT possible in:",
+      "options": [
+        "Subject-based Curriculum",
+        "Activity-based Curriculum",
+        "Written Curriculum",
+        "Formal Curriculum"
+      ],
+      "correct_answer": "Activity-based Curriculum",
+      "video_answer_verified": true,
+      "explanation": "In an activity-based curriculum, learning emerges dynamically from students' ongoing activities and interests, making rigid prior planning impossible."
+    },
+    {
+      "id": 73,
+      "topic_order": 4,
+      "topic": "Lesson 5-6: Psychological & Socio-Cultural Foundations and Types of Curriculum",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U",
+        "EDU402_PDFs_and_Handouts"
+      ],
+      "question": "Subject-centered curriculum design revolves around:",
+      "options": [
+        "Students",
+        "Teachers",
+        "Content",
+        "Activities"
+      ],
+      "correct_answer": "Content",
+      "video_answer_verified": true,
+      "explanation": "Subject-centered designs organize the curriculum around distinct academic disciplines and subject-matter content."
+    },
+    {
+      "id": 74,
+      "topic_order": 5,
+      "topic": "Lesson 7: Curriculum Paradigms (Tyler, Schwab, Doll, Henderson & Gornik)",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "What is a loosely connected set of ideas, values, and rules that governs the conduct of inquiry?",
+      "options": [
+        "Curriculum",
+        "Culture",
+        "Paradigm",
+        "Philosophy"
+      ],
+      "correct_answer": "Paradigm",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 43, a 'paradigm' or framework is defined as a loosely connected set of ideas, values, and rules governing the conduct of inquiry."
+    },
+    {
+      "id": 75,
+      "topic_order": 5,
+      "topic": "Lesson 7: Curriculum Paradigms (Tyler, Schwab, Doll, Henderson & Gornik)",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which theory dominated curriculum theory for a number of decades and strongly influences school planning even today?",
+      "options": [
+        "Schwab's Theory",
+        "Tyler's Theory",
+        "Doll's Theory",
+        "Piaget's Theory"
+      ],
+      "correct_answer": "Tyler's Theory",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 44, Ralph W. Tyler's (1949) Technical Paradigm dominated curriculum theory for decades and continues to influence school planning today."
+    },
+    {
+      "id": 76,
+      "topic_order": 5,
+      "topic": "Lesson 7: Curriculum Paradigms (Tyler, Schwab, Doll, Henderson & Gornik)",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which theory focuses on classroom realities and encourages teachers to inquire and deliberate about the continuously changing dynamics of the commonplaces?",
+      "options": [
+        "Tyler's Theory",
+        "Joseph Schwab's Theory",
+        "Doll's Theory",
+        "Behaviorist Theory"
+      ],
+      "correct_answer": "Joseph Schwab's Theory",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 44, Joseph Schwab's Practical Paradigm centers on classroom realities and deliberation among four commonplaces: teachers, learners, subject, and milieu."
+    },
+    {
+      "id": 77,
+      "topic_order": 5,
+      "topic": "Lesson 7: Curriculum Paradigms (Tyler, Schwab, Doll, Henderson & Gornik)",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "How many curricular paradigms of Doll's curriculum are there?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correct_answer": "Three",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 45, William Doll (1993) defined three curricular paradigms: Pre-Modern, Modern, and Postmodern."
+    },
+    {
+      "id": 78,
+      "topic_order": 5,
+      "topic": "Lesson 7: Curriculum Paradigms (Tyler, Schwab, Doll, Henderson & Gornik)",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Who defined the 'Pre-Modern, Modern, and Postmodern' paradigms of the curriculum?",
+      "options": [
+        "Ralph Tyler",
+        "William Doll",
+        "John Dewey",
+        "Franklin Bobbitt"
+      ],
+      "correct_answer": "William Doll",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 45, William Doll (1993) categorized curriculum history and worldviews into Pre-Modern, Modern, and Postmodern paradigms."
+    },
+    {
+      "id": 79,
+      "topic_order": 5,
+      "topic": "Lesson 7: Curriculum Paradigms (Tyler, Schwab, Doll, Henderson & Gornik)",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which curriculum paradigm sets forth an ideal of order, symmetry, balance, and harmony?",
+      "options": [
+        "Modern Paradigm",
+        "Postmodern Paradigm",
+        "Pre-Modern Paradigm",
+        "Contemporary Paradigm"
+      ],
+      "correct_answer": "Pre-Modern Paradigm",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 45, the Pre-Modern Paradigm sets forth an ideal of order, symmetry, balance, and harmony."
+    },
+    {
+      "id": 80,
+      "topic_order": 5,
+      "topic": "Lesson 7: Curriculum Paradigms (Tyler, Schwab, Doll, Henderson & Gornik)",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "In which paradigm does education consist of striving to learn essential and eternal truths or principles for how one lives in the world?",
+      "options": [
+        "Postmodern Paradigm",
+        "Modern Paradigm",
+        "Pre-Modern Paradigm",
+        "Behaviourist Paradigm"
+      ],
+      "correct_answer": "Pre-Modern Paradigm",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 45, the Pre-Modern Paradigm views education as striving to master essential, eternal truths and traditional principles for living."
+    },
+    {
+      "id": 81,
+      "topic_order": 5,
+      "topic": "Lesson 7: Curriculum Paradigms (Tyler, Schwab, Doll, Henderson & Gornik)",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "EDU402_PDFs_and_Handouts"
+      ],
+      "question": "Which paradigm has been the dominant one of the 20th century in European and American education?",
+      "options": [
+        "Pre-Modern",
+        "Modern",
+        "Postmodern",
+        "Traditional"
+      ],
+      "correct_answer": "Modern",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 46, the Modern paradigm dominated 20th-century European and American education with its focus on standardization, efficiency, and measured outcomes."
+    },
+    {
+      "id": 82,
+      "topic_order": 5,
+      "topic": "Lesson 7: Curriculum Paradigms (Tyler, Schwab, Doll, Henderson & Gornik)",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following paradigms emphasizes an individualistic, mechanistic, progress-driven worldview, control and domination of the environment, competition, and directly perceived reality?",
+      "options": [
+        "Pre-Modern Paradigm",
+        "Postmodern Paradigm",
+        "Modern Paradigm",
+        "Traditional Paradigm"
+      ],
+      "correct_answer": "Modern Paradigm",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 46, the Modern Paradigm is characterized by an individualistic, mechanistic, progress-driven worldview emphasizing standardization and control."
+    },
+    {
+      "id": 83,
+      "topic_order": 5,
+      "topic": "Lesson 7: Curriculum Paradigms (Tyler, Schwab, Doll, Henderson & Gornik)",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Who holds a complex and multifaceted worldview?",
+      "options": [
+        "Modern",
+        "Postmodern",
+        "Pre-modern",
+        "Traditional"
+      ],
+      "correct_answer": "Postmodern",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 47, the Postmodern paradigm holds a complex, multifaceted worldview that values multiple perspectives, creativity, and authentic assessment."
+    },
+    {
+      "id": 84,
+      "topic_order": 5,
+      "topic": "Lesson 7: Curriculum Paradigms (Tyler, Schwab, Doll, Henderson & Gornik)",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "According to Henderson and Gornik (2007), curriculum paradigms can be understood by focusing on:",
+      "options": [
+        "Teachers' experience",
+        "Students' performance",
+        "School environment",
+        "Curriculum structure"
+      ],
+      "correct_answer": "Students' performance",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 48, Henderson and Gornik state that their three paradigms (Standardized Management, Constructivist Best Practices, Curriculum Wisdom) are understood by focusing on student performance and educational discourse."
+    },
+    {
+      "id": 85,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which one of these is a social process that enables people to acquire the ways, beliefs, and standards of society?",
+      "options": [
+        "Schooling",
+        "Education",
+        "Training",
+        "Teaching"
+      ],
+      "correct_answer": "Education",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 49, Education is defined as a broad social process through which people acquire the ways, beliefs, and standards of their society."
+    },
+    {
+      "id": 86,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which one of the following is a specialized aspect of the social process?",
+      "options": [
+        "Family",
+        "Schooling",
+        "Culture",
+        "Religion"
+      ],
+      "correct_answer": "Schooling",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 49, while education is the overarching social process, schooling is a specialized formal aspect of that process."
+    },
+    {
+      "id": 87,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "The mirror of society is:",
+      "options": [
+        "Family",
+        "School",
+        "Government",
+        "Economy"
+      ],
+      "correct_answer": "School",
+      "video_answer_verified": true,
+      "explanation": "The school acts as a mirror of society, reflecting its values, culture, social structure, and aspirations."
+    },
+    {
+      "id": 88,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Mini culture is:",
+      "options": [
+        "Family",
+        "Society",
+        "Classroom",
+        "Community"
+      ],
+      "correct_answer": "Classroom",
+      "video_answer_verified": true,
+      "explanation": "A classroom functions as a mini culture with its own shared norms, roles, routines, and social interactions."
+    },
+    {
+      "id": 89,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which can be described completely from the knowledge of its educational system?",
+      "options": [
+        "Culture",
+        "School",
+        "Society",
+        "Curriculum"
+      ],
+      "correct_answer": "Society",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 49, an unknown society can be described completely from knowledge of its educational system, as the social system is mirrored in its educational program."
+    },
+    {
+      "id": 90,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "What is created with the responsibility for teaching certain things in literate societies?",
+      "options": [
+        "Society",
+        "Family",
+        "School",
+        "Community"
+      ],
+      "correct_answer": "School",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 50, in literate societies, instruction becomes specialized and the School is created with the responsibility for teaching specific knowledge and skills."
+    },
+    {
+      "id": 91,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "In primitive societies, which aspect exerts primary influence upon conduct and modes of thinking?",
+      "options": [
+        "Family",
+        "Technology",
+        "Government",
+        "Industry"
+      ],
+      "correct_answer": "Family",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 50, in primitive societies without formal schools, the family directly shapes conduct and modes of thinking through informal daily interaction."
+    },
+    {
+      "id": 92,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "A set of experiences set up by the school for the purpose of disciplining children in a group is known as:",
+      "options": [
+        "Culture",
+        "Curriculum",
+        "Society",
+        "Philosophy"
+      ],
+      "correct_answer": "Curriculum",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 51, a sequence of potential experiences set up in school to discipline children and youth in group ways of thinking and acting is called the curriculum."
+    },
+    {
+      "id": 93,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "Y-Z7vqAabIM",
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Curriculum reflects the culture of:",
+      "options": [
+        "Individual",
+        "Society",
+        "School management",
+        "Teachers"
+      ],
+      "correct_answer": "Society",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 51, curriculum is always, in every society, a reflection of what people think, feel, believe, and do."
+    },
+    {
+      "id": 94,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Ideas, ideals, beliefs, skills, customs, and methods of thinking are the fabric of:",
+      "options": [
+        "Society",
+        "Education",
+        "Culture",
+        "Curriculum"
+      ],
+      "correct_answer": "Culture",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 52, culture is defined as the fabric of ideas, ideals, beliefs, skills, tools, customs, ways of thinking, and institutions into which each member is born."
+    },
+    {
+      "id": 95,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following is a part of an environment that a person himself or herself has made or created?",
+      "options": [
+        "Nature",
+        "Climate",
+        "Culture",
+        "Geography"
+      ],
+      "correct_answer": "Culture",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 52, the culture of a people is that part of the environment which humans themselves have made or created."
+    },
+    {
+      "id": 96,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which one of the following best describes a group of organized people with common loyalties and sentiments?",
+      "options": [
+        "Culture",
+        "Society",
+        "Institution",
+        "Curriculum"
+      ],
+      "correct_answer": "Society",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 53, a society is a group of organized individuals who think of themselves as a distinct group bound by common loyalties and sentiments."
+    },
+    {
+      "id": 97,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Culture varies from:",
+      "options": [
+        "Person to person only",
+        "Society to society",
+        "School to school only",
+        "Family to family only"
+      ],
+      "correct_answer": "Society to society",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 53, culture varies from society to society and also changes within the same society over a period of time."
+    },
+    {
+      "id": 98,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "How a person reacts to various stimuli depends upon:",
+      "options": [
+        "Education",
+        "Culture",
+        "Environment",
+        "Personality"
+      ],
+      "correct_answer": "Culture",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 54, what a person does, believes, and how he or she reacts to various stimuli depends upon the culture in which they grow up."
+    },
+    {
+      "id": 99,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Who analyzed culture into three categories (Universals, Specialties, and Alternatives) for the purpose of curriculum understanding?",
+      "options": [
+        "Ralph Tyler",
+        "John Dewey",
+        "Ralph Linton",
+        "Franklin Bobbitt"
+      ],
+      "correct_answer": "Ralph Linton",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 54, anthropologist Ralph Linton categorized cultural elements into Universals, Specialties, and Alternatives."
+    },
+    {
+      "id": 100,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "How many elements of culture are there according to Ralph Linton?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correct_answer": "Three",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 54–57, culture consists of three elements: Universals, Specialties, and Alternatives."
+    },
+    {
+      "id": 101,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "In which element of culture does each individual of society eat the same food, wear the same style of clothes, and use the same language?",
+      "options": [
+        "Specialties",
+        "Alternatives",
+        "Universals",
+        "Customs"
+      ],
+      "correct_answer": "Universals",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 55, Universals are cultural elements generally shared and accepted by all adult members of a society."
+    },
+    {
+      "id": 102,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "_______ are the ways of thinking and acting associated with social class and vocational group.",
+      "options": [
+        "Universals",
+        "Alternatives",
+        "Specialties",
+        "Cultural Core"
+      ],
+      "correct_answer": "Specialties",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 56 & 63, Specialties are ways of thinking and acting associated with a specific occupational/vocational group or social class."
+    },
+    {
+      "id": 103,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which element of culture contains a relatively large portion of the cultural elements in an industrial society?",
+      "options": [
+        "Universals",
+        "Alternatives",
+        "Specialties",
+        "Norms"
+      ],
+      "correct_answer": "Specialties",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 56, due to the advanced division of labor in industrial societies, Specialties contain a relatively large portion of cultural elements."
+    },
+    {
+      "id": 104,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "The elements of culture that are exercised by people by choice and depart from commonly accepted practices are called:",
+      "options": [
+        "Universals",
+        "Specialties",
+        "Alternatives",
+        "Cultural Core"
+      ],
+      "correct_answer": "Alternatives",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 57, Alternatives are cultural elements exercised by individual choice that depart from commonly accepted practices and enter via invention or diffusion."
+    },
+    {
+      "id": 105,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which element of culture is un-integrated and inconsistent with the central body of cultural content?",
+      "options": [
+        "Universals",
+        "Cultural Core",
+        "Alternatives",
+        "Specialties"
+      ],
+      "correct_answer": "Alternatives",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 58 (Group II), Alternatives surround the central core and are un-integrated and frequently inconsistent candidates for cultural admission."
+    },
+    {
+      "id": 106,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "The central body of elements consisting of Universals and Specialties is called:",
+      "options": [
+        "Cultural Core",
+        "Cultural Alternatives",
+        "Social Structure",
+        "Cultural Values"
+      ],
+      "correct_answer": "Cultural Core",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 58–59, the Cultural Core consists of the stable central body of Universals and Specialties."
+    },
+    {
+      "id": 107,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "sylkR97JdfA",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Cultural core refers to:",
+      "options": [
+        "Social activities",
+        "Fundamental rules",
+        "Personal interests",
+        "Modern technology"
+      ],
+      "correct_answer": "Fundamental rules",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 59, Cultural Core refers to the fundamental rules, knowledge, and skills by which people live, conduct themselves, and form moral judgments."
+    },
+    {
+      "id": 108,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Cultural core and spirit of a culture are the determinants of which type of people's habits?",
+      "options": [
+        "Educational and Social",
+        "Political and Economic",
+        "Religious and Personal",
+        "Individual and Family"
+      ],
+      "correct_answer": "Political and Economic",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 59, the cultural core shapes the general pattern and spirit of a culture that determines people's political and economic habits."
+    },
+    {
+      "id": 109,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which type of education is concerned with the problem of maintaining society as a closely knit and well-integrated unit?",
+      "options": [
+        "Special Education",
+        "Vocational Education",
+        "Common Education",
+        "Technical Education"
+      ],
+      "correct_answer": "Common Education",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 62, Common Education is based on cultural universals and maintains society as a closely knit, well-integrated unit."
+    },
+    {
+      "id": 110,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which type of education has a curriculum that emphasizes the cultural core and universal elements of culture?",
+      "options": [
+        "Common education",
+        "Vocational education",
+        "Special education",
+        "Technical education"
+      ],
+      "correct_answer": "Common education",
+      "video_answer_verified": false,
+      "verification_note": "In video kEqiM_EqA0U, Q153 mistakenly highlighted 'Special Education' while Q205 correctly highlighted 'Common education'. Per EDU402 Topic 62, Common Education emphasizes the cultural core.",
+      "explanation": "In EDU402 Topic 62, Common Education emphasizes the fundamental universals or cultural core that provide society with stability and vitality."
+    },
+    {
+      "id": 111,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "What is designed to train individuals for a particular social or vocational position?",
+      "options": [
+        "Common education",
+        "General education",
+        "Special education",
+        "Informal education"
+      ],
+      "correct_answer": "Special education",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 61 & 63, Special Education is based on the dominant specialties of a culture and trains individuals for a particular social or vocational position."
+    },
+    {
+      "id": 112,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following is the issue of cultural re-integration that is the root cause of major problems?",
+      "options": [
+        "Society",
+        "Education",
+        "Curriculum",
+        "School Management"
+      ],
+      "correct_answer": "Curriculum",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 65, rapid advancements in science and technology create the problem of cultural re-integration, which is the root cause of major curriculum problems."
+    },
+    {
+      "id": 113,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Invention affects social life in a way by conquering which of the following distances, bringing people of the world into close relationships?",
+      "options": [
+        "Social distance",
+        "Cultural distance",
+        "Geographical distance",
+        "Economic distance"
+      ],
+      "correct_answer": "Geographical distance",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 65, modern scientific inventions conquer geographical distance, bringing people worldwide into close interdependence."
+    },
+    {
+      "id": 114,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "The power and efficiency of science and technology rest upon which of the following principles?",
+      "options": [
+        "Cooperation",
+        "Division of Labour",
+        "Competition",
+        "Individual Effort"
+      ],
+      "correct_answer": "Division of Labour",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 66, the power and efficiency of science and technology rest upon the principle of Division of Labour and specialization."
+    },
+    {
+      "id": 115,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following is broken into highly specialized bodies of information under the industrial division of labor?",
+      "options": [
+        "Society",
+        "Culture",
+        "Curriculum",
+        "Education"
+      ],
+      "correct_answer": "Curriculum",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 67, under the factory-model division of labor, the curriculum is broken into highly specialized, fragmented bodies of information."
+    },
+    {
+      "id": 116,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Students become conscious of social class distinction between which grades?",
+      "options": [
+        "1st and 3rd",
+        "2nd and 4th",
+        "4th and 6th",
+        "6th and 8th"
+      ],
+      "correct_answer": "4th and 6th",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 70, research shows students become conscious of class distinctions between the 4th and 6th grades based on clothing and possessions."
+    },
+    {
+      "id": 117,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following families is NOT a producing unit, but primarily a consuming unit?",
+      "options": [
+        "Rural family",
+        "Joint family",
+        "Urban family",
+        "Agricultural family"
+      ],
+      "correct_answer": "Urban family",
+      "video_answer_verified": false,
+      "verification_note": "In video kEqiM_EqA0U, Q157 mistakenly highlighted 'Rural Family' while Q223 correctly highlighted 'Urban family'. Per EDU402 Topic 75, the Urban family is mostly a consuming unit.",
+      "explanation": "In EDU402 Topic 74–75, rural families act as both producing and consuming units, whereas the modern urban family is primarily a consuming unit."
+    },
+    {
+      "id": 118,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Impersonal nature and remote associations grow out due to the interdependence of:",
+      "options": [
+        "Family",
+        "Individual",
+        "Society",
+        "School"
+      ],
+      "correct_answer": "Society",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 77, impersonal relationships and remote associations emerge due to the complex specialization and interdependence of modern society."
+    },
+    {
+      "id": 119,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which kind of policies are rigid structures limiting the choices and actions of individuals?",
+      "options": [
+        "Educational policies",
+        "Government policies",
+        "Policies of organizations",
+        "Social policies"
+      ],
+      "correct_answer": "Policies of organizations",
+      "video_answer_verified": false,
+      "verification_note": "In video kEqiM_EqA0U, Q115 correctly selected 'Policies of Organizations', whereas Q240 mistakenly highlighted 'Policies of community'. Per Topic 77, it is policies of social organizations.",
+      "explanation": "In EDU402 Topic 77, policies of large social organizations act as rigid structures applied uniformly, limiting individual choices and actions."
+    },
+    {
+      "id": 120,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which should be broad and include rules and ideas for governing relationships between man and organizations and organizations themselves?",
+      "options": [
+        "Old traditions",
+        "New common sense",
+        "Personal opinions",
+        "Individual policies"
+      ],
+      "correct_answer": "New common sense",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 78, complex industrial societies require a 'new common sense' containing broad rules and ideas to govern relationships between individuals and large organizations."
+    },
+    {
+      "id": 121,
+      "topic_order": 6,
+      "topic": "Lesson 8-13: Culture, Society, Social Stratification & Community Change",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Whose responsibility is it to provide chances for children, young people, and adults to engage in the common task of rebuilding ideas and attitudes?",
+      "options": [
+        "Parents",
+        "Teachers",
+        "Curriculum developer",
+        "Social workers"
+      ],
+      "correct_answer": "Curriculum developer",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 78, it is the responsibility of the curriculum developer to provide opportunities for learners to rebuild ideas and attitudes for social adjustment."
+    },
+    {
+      "id": 122,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Criteria for the selection of materials, identification of content, development of teaching methods, and preparation of tests and exams are called:",
+      "options": [
+        "Activities",
+        "Objectives",
+        "Evaluation",
+        "Organization"
+      ],
+      "correct_answer": "Objectives",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 79, educational objectives serve as the guiding criteria for selecting materials, identifying content, developing methods, and preparing tests."
+    },
+    {
+      "id": 123,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "If we wish to study a program systematically and intelligently, it is important that we must clearly know about the:",
+      "options": [
+        "Methods",
+        "Objectives",
+        "Results",
+        "Resources"
+      ],
+      "correct_answer": "Objectives",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 79, clearly knowing the educational objectives aimed at is essential to studying any educational program systematically and intelligently."
+    },
+    {
+      "id": 124,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "The role of scientific _______ in gathering information and knowledge to decide educational objectives is very important.",
+      "options": [
+        "Method",
+        "Analysis",
+        "Investigation",
+        "Notion"
+      ],
+      "correct_answer": "Investigation",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 80, scientific investigation plays a vital role in gathering reliable information and knowledge to decide educational objectives."
+    },
+    {
+      "id": 125,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following plays an important role in making value judgments when deciding educational objectives?",
+      "options": [
+        "Personal opinion",
+        "Value judgment",
+        "Social pressure",
+        "Political influence"
+      ],
+      "correct_answer": "Value judgment",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 80, selecting objectives is a matter of choice that requires value judgments guided by a comprehensive philosophy of education."
+    },
+    {
+      "id": 126,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "All of the following are sources of information to make decisions about educational objectives EXCEPT:",
+      "options": [
+        "Society",
+        "Students",
+        "Subject Matter",
+        "Curriculum Developer"
+      ],
+      "correct_answer": "Curriculum Developer",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 82, the four sources of information for objectives are studies of learners (students), contemporary life (society), subject specialists, and philosophy—not the curriculum developer."
+    },
+    {
+      "id": 127,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "A gap between conceptions of a desirable norm and actual status is called:",
+      "options": [
+        "Value",
+        "Need",
+        "Culture",
+        "Tension"
+      ],
+      "correct_answer": "Need",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 84–85, an educational 'need' is defined as the gap between what is (actual status) and what should be (desirable norm)."
+    },
+    {
+      "id": 128,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following is the result of tensions in an organism?",
+      "options": [
+        "Equilibrium",
+        "Stability",
+        "Disequilibrium",
+        "Satisfaction"
+      ],
+      "correct_answer": "Disequilibrium",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 84, when internal or external tensions arise due to unmet needs, disequilibrium results until those needs are fulfilled."
+    },
+    {
+      "id": 129,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Who identifies the tensions in organisms that must be brought into equilibrium?",
+      "options": [
+        "Sociologists",
+        "Teachers",
+        "Psychologists",
+        "Philosophers"
+      ],
+      "correct_answer": "Psychologists",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 85, dynamic psychologists identify tensions in organisms that must be brought into equilibrium to maintain a healthy condition."
+    },
+    {
+      "id": 130,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Classification of needs according to 'Prescott' is:",
+      "options": [
+        "Physical, social, and integrative",
+        "Economic, political, and social",
+        "Personal, cultural, and educational",
+        "Basic, secondary, and special"
+      ],
+      "correct_answer": "Physical, social, and integrative",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 84, Prescott classified human needs into three categories: Physical, Social, and Integrative."
+    },
+    {
+      "id": 131,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following types of needs are related to the philosophy of life?",
+      "options": [
+        "Physical Needs",
+        "Social Needs",
+        "Integrative Needs",
+        "Economic Needs"
+      ],
+      "correct_answer": "Integrative Needs",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 84, Prescott defines Integrative needs as the need to relate oneself to something larger and beyond oneself—the need for a philosophy of life."
+    },
+    {
+      "id": 132,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Children enjoy a great deal of educational development from interaction in:",
+      "options": [
+        "School only",
+        "Home and community",
+        "Playground only",
+        "Workplace"
+      ],
+      "correct_answer": "Home and community",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 86, children gain substantial educational development through interaction in the home and community, so schools should focus on filling remaining gaps."
+    },
+    {
+      "id": 133,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following should focus on the fulfillment of gaps in the present development of students?",
+      "options": [
+        "Family",
+        "School",
+        "Government",
+        "Community"
+      ],
+      "correct_answer": "School",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 86, rather than duplicating home and community experiences, the School should focus its efforts on filling gaps in students' development."
+    },
+    {
+      "id": 134,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "One way to find out what is currently going on in the class is:",
+      "options": [
+        "Interview",
+        "Observation",
+        "Questionnaire",
+        "Discussion"
+      ],
+      "correct_answer": "Observation",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 91–92, classroom observation by the teacher is the direct method for discovering what is happening in class."
+    },
+    {
+      "id": 135,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which method of social investigation provides information about students' activities in school, social relations, and school habits?",
+      "options": [
+        "Student interview",
+        "Parent interview",
+        "Observation by the teacher",
+        "Written test"
+      ],
+      "correct_answer": "Observation by the teacher",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 92, observation by the teacher is used for fact-finding about students' school activities, social relations, and school habits."
+    },
+    {
+      "id": 136,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which method of social investigation provides informal data about students' feelings, attitudes, interests, and philosophy of life?",
+      "options": [
+        "Teacher observation",
+        "Student interview",
+        "Parent interview",
+        "Written test"
+      ],
+      "correct_answer": "Student interview",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 92, a student interview provides informal qualitative data about how students feel, their attitudes, interests, and philosophy of life."
+    },
+    {
+      "id": 137,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which method of social investigation provides information about students' health and social relations?",
+      "options": [
+        "Student interview",
+        "Parent interview",
+        "Written test",
+        "Classroom observation"
+      ],
+      "correct_answer": "Parent interview",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 92, parent interviews provide valuable insight into students' health practices and social relations at home and in the community."
+    },
+    {
+      "id": 138,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which method of social investigation provides information about students' present status in attitudes, knowledge, and skills?",
+      "options": [
+        "Observation",
+        "Test",
+        "Parent interview",
+        "Student interview"
+      ],
+      "correct_answer": "Test",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 92, tests measure students' present status in academic skills (reading, writing, computation), knowledge, attitudes, and problem solving."
+    },
+    {
+      "id": 139,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "What is 'Data' in curriculum investigation?",
+      "options": [
+        "Personal opinions",
+        "Information collected in an investigation",
+        "A set of rules",
+        "A teaching method"
+      ],
+      "correct_answer": "Information collected in an investigation",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 93, data is defined as information collected in an investigation using various sources, instruments, or tools."
+    },
+    {
+      "id": 140,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Basic",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which of the following is the main characteristic of contemporary life?",
+      "options": [
+        "Traditional and outdated",
+        "Advanced and up to date",
+        "Simple and unchanging",
+        "Primitive and ancient"
+      ],
+      "correct_answer": "Advanced and up to date",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 96, Contemporary Life (CL) is characterized as advanced, modern, up to date, and continually evolving."
+    },
+    {
+      "id": 141,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which type of efforts are required to focus upon the critical aspects of complex contemporary life?",
+      "options": [
+        "Political",
+        "Educational",
+        "Personal",
+        "Economic"
+      ],
+      "correct_answer": "Educational",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 98, because contemporary life is complex and continually changing, educational efforts must focus on its critical aspects."
+    },
+    {
+      "id": 142,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which one of the following is NOT a source of information level to study contemporary life?",
+      "options": [
+        "Individuals",
+        "Social groups",
+        "Religion",
+        "Communities"
+      ],
+      "correct_answer": "Religion",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 101–103, the three levels of sources of information for studying contemporary life are Individuals, Social Groups, and Communities."
+    },
+    {
+      "id": 143,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "How many levels are there in the sources of information for studying contemporary life?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correct_answer": "Three",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 101, there are three levels of sources of information: (I) Individuals/People, (II) Social Groups, and (III) Community."
+    },
+    {
+      "id": 144,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Intermediate",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "How many levels are there for the analysis of data of contemporary life?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correct_answer": "Three",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 107, data from contemporary life is analyzed at three levels: (1) Nation-wide, (2) Community-wide, and (3) Area served by one school."
+    },
+    {
+      "id": 145,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "Who can propose technical and specialized objectives for any subject?",
+      "options": [
+        "Parents",
+        "Subject Specialist Teacher",
+        "School Principal",
+        "Students"
+      ],
+      "correct_answer": "Subject Specialist Teacher",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 109, Subject Specialists (textbook writers and curriculum commissions) propose objectives for subjects, though critics note they can sometimes be overly technical."
+    },
+    {
+      "id": 146,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "1riEGIidG2Q",
+        "kEqiM_EqA0U"
+      ],
+      "question": "Which one of the following is NOT a function of the Science Committee Report?",
+      "options": [
+        "Improving science education",
+        "Promoting scientific knowledge",
+        "Consumption of money",
+        "Developing scientific skills"
+      ],
+      "correct_answer": "Consumption of money",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 115–116, the Science Committee Report highlights improving health, conservation of resources, and providing a satisfying world picture—not consumption of money."
+    },
+    {
+      "id": 147,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "'Faith in intelligence as a method of dealing with important problems rather than depending upon the authority of an autocratic or aristocratic group' is a key value of:",
+      "options": [
+        "Education",
+        "Democracy",
+        "Society",
+        "Culture"
+      ],
+      "correct_answer": "Democracy",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 120, faith in intelligence over autocratic authority is listed as one of the four core democratic values in educational philosophy."
+    },
+    {
+      "id": 148,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "kEqiM_EqA0U"
+      ],
+      "question": "If a school intends to enable children to change society, it will include objectives like:",
+      "options": [
+        "Social awareness",
+        "Critical thinking",
+        "Problem-solving skills",
+        "All of these"
+      ],
+      "correct_answer": "All of these",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 122, when a school aims to prepare students to improve and reform society, it emphasizes critical analysis, problem-solving, freedom, and self-discipline."
+    },
+    {
+      "id": 149,
+      "topic_order": 7,
+      "topic": "Lesson 14-23: Educational Purposes, Needs, Investigation & Objectives",
+      "difficulty": "Hard",
+      "source_video_ids": [
+        "EDU402_PDFs_and_Handouts"
+      ],
+      "question": "Profound personality change of children through educational experience is most feasible during:",
+      "options": [
+        "Preschool and primary level",
+        "Higher secondary level",
+        "University level",
+        "Adult vocational training"
+      ],
+      "correct_answer": "Preschool and primary level",
+      "video_answer_verified": true,
+      "explanation": "In EDU402 Topic 125 (Psychology of Learning), personality change through educational experience is possible to a great deal during preschool and primary levels, whereas it is much harder by age 16."
+    }
+  ]
+}
