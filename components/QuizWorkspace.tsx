@@ -14,9 +14,12 @@ import {
   BookOpen,
   CheckCircle2,
   Clock,
+  ExternalLink,
+  FileText,
   Flag,
   Info,
   Play,
+  PlayCircle,
   RotateCcw,
   Shuffle,
   Sparkles,
@@ -69,14 +72,19 @@ function formatClock(totalSecs: number): string {
 
 export function QuizWorkspace({ course, dataset }: QuizWorkspaceProps) {
   const [stage, setStage] = useState<WorkspaceStage>("prep");
+  const validMcqIds = useMemo(
+    () => new Set(dataset.mcqs.map((m) => m.id)),
+    [dataset.mcqs]
+  );
+
   const savedSession = useSyncExternalStore(
     subscribeStorage,
-    () => loadQuizSession(course.id),
+    () => loadQuizSession(course.id, dataset.total_unique_mcqs, validMcqIds),
     () => null
   );
   const summary = useSyncExternalStore(
     subscribeStorage,
-    () => loadCourseSummary(course.id),
+    () => loadCourseSummary(course.id, dataset.total_unique_mcqs),
     () => null
   );
 
@@ -561,6 +569,100 @@ export function QuizWorkspace({ course, dataset }: QuizWorkspaceProps) {
               </p>
             </div>
           </div>
+
+          {dataset.sources && dataset.sources.length > 0 && (
+            <section
+              aria-labelledby="course-references-heading"
+              className="mt-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900 sm:p-8"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h2
+                    id="course-references-heading"
+                    className="text-base font-bold text-slate-900 dark:text-slate-100"
+                  >
+                    References &amp; Video Sources
+                  </h2>
+                  <p className="mt-0.5 text-xs text-slate-600 dark:text-slate-400">
+                    Original study videos and materials used to compile this{" "}
+                    {course.code} MCQ bank.
+                  </p>
+                </div>
+                <span className="rounded-full bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                  {dataset.sources.length}{" "}
+                  {dataset.sources.length === 1 ? "source" : "sources"}
+                </span>
+              </div>
+
+              <ul className="mt-4 space-y-2.5">
+                {dataset.sources.map((src, idx) => {
+                  const key = src.video_id ?? src.source_id ?? `${src.title}-${idx}`;
+                  if (src.url) {
+                    return (
+                      <li key={key}>
+                        <a
+                          href={src.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group flex items-start justify-between gap-3 rounded-xl border border-slate-200/90 bg-slate-50/70 px-4 py-3 transition-colors hover:border-blue-300 hover:bg-blue-50/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700/80 dark:bg-slate-800/50 dark:hover:border-blue-500/50 dark:hover:bg-blue-950/30"
+                        >
+                          <div className="flex items-start gap-3 min-w-0">
+                            <PlayCircle
+                              className="mt-0.5 h-4 w-4 shrink-0 text-red-600 dark:text-red-400"
+                              aria-hidden="true"
+                            />
+                            <div className="min-w-0">
+                              <div className="text-sm font-medium text-slate-900 group-hover:text-blue-700 dark:text-slate-100 dark:group-hover:text-blue-400 break-words">
+                                {src.title}
+                              </div>
+                              {src.note && (
+                                <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
+                                  {src.note}
+                                </p>
+                              )}
+                            </div>
+                          </div>
+                          <div className="flex shrink-0 items-center gap-2 pt-0.5">
+                            {typeof src.raw_mcqs_count === "number" && (
+                              <span className="hidden sm:inline-flex rounded-md bg-white px-2 py-0.5 text-[11px] font-medium text-slate-600 ring-1 ring-inset ring-slate-200 dark:bg-slate-900 dark:text-slate-300 dark:ring-slate-700">
+                                {src.raw_mcqs_count} MCQs
+                              </span>
+                            )}
+                            <ExternalLink
+                              className="h-4 w-4 text-slate-400 group-hover:text-blue-600 dark:group-hover:text-blue-400"
+                              aria-hidden="true"
+                            />
+                          </div>
+                        </a>
+                      </li>
+                    );
+                  }
+
+                  return (
+                    <li
+                      key={key}
+                      className="flex items-start gap-3 rounded-xl border border-slate-200/90 bg-slate-50/70 px-4 py-3 dark:border-slate-700/80 dark:bg-slate-800/50"
+                    >
+                      <FileText
+                        className="mt-0.5 h-4 w-4 shrink-0 text-slate-500 dark:text-slate-400"
+                        aria-hidden="true"
+                      />
+                      <div className="min-w-0">
+                        <div className="text-sm font-medium text-slate-900 dark:text-slate-100 break-words">
+                          {src.title}
+                        </div>
+                        {src.note && (
+                          <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
+                            {src.note}
+                          </p>
+                        )}
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          )}
         </main>
       </div>
     );

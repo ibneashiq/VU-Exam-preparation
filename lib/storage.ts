@@ -43,9 +43,26 @@ function readCached<T>(key: string): T | null {
   }
 }
 
-export function loadQuizSession(courseId: string): QuizSessionState | null {
+export function loadQuizSession(
+  courseId: string,
+  expectedTotal?: number,
+  validIds?: Set<number>
+): QuizSessionState | null {
   const parsed = readCached<QuizSessionState>(`${SESSION_PREFIX}${courseId}`);
   if (!parsed || !Array.isArray(parsed.questionOrder)) return null;
+  if (
+    expectedTotal !== undefined &&
+    parsed.mode !== "incorrect" &&
+    parsed.questionOrder.length !== expectedTotal
+  ) {
+    return null;
+  }
+  if (
+    validIds &&
+    parsed.questionOrder.some((id) => !validIds.has(id))
+  ) {
+    return null;
+  }
   return parsed;
 }
 
@@ -64,8 +81,16 @@ export function saveQuizSession(session: QuizSessionState): void {
   }
 }
 
-export function loadCourseSummary(courseId: string): CourseScoreSummary | null {
-  return readCached<CourseScoreSummary>(`${SUMMARY_PREFIX}${courseId}`);
+export function loadCourseSummary(
+  courseId: string,
+  expectedTotal?: number
+): CourseScoreSummary | null {
+  const parsed = readCached<CourseScoreSummary>(`${SUMMARY_PREFIX}${courseId}`);
+  if (!parsed) return null;
+  if (expectedTotal !== undefined && parsed.lastTotal > expectedTotal) {
+    return null;
+  }
+  return parsed;
 }
 
 export function saveCourseSummary(

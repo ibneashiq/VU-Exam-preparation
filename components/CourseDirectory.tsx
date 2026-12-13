@@ -163,8 +163,12 @@ export function CourseDirectory({ courses }: CourseDirectoryProps) {
           {filteredCourses.length > 0 ? (
             <div className="grid gap-4 sm:grid-cols-2">
               {filteredCourses.map((course) => {
-                const summary = isClient ? loadCourseSummary(course.id) : null;
-                const session = isClient ? loadQuizSession(course.id) : null;
+                const summary = isClient
+                  ? loadCourseSummary(course.id, course.totalQuestions)
+                  : null;
+                const session = isClient
+                  ? loadQuizSession(course.id, course.totalQuestions)
+                  : null;
                 const answeredCount = session
                   ? Object.keys(session.answers).length
                   : 0;

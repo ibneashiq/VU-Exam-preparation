@@ -9,10 +9,22 @@ export interface MCQ {
   verification_note?: string;
 }
 
+export interface CourseSource {
+  video_id?: string;
+  source_id?: string;
+  type?: string;
+  url?: string;
+  title: string;
+  status?: string;
+  raw_mcqs_count?: number;
+  note?: string;
+}
+
 export interface CourseDataset {
   course: string;
   exam_type: string;
   total_unique_mcqs: number;
+  sources?: CourseSource[];
   mcqs: MCQ[];
 }
 
