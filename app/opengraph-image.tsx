@@ -71,7 +71,7 @@ export default function OpenGraphImage() {
             color: "#94a3b8",
           }}
         >
-          <span>EDU101 • EDU201 • EDU301 • EDU402 (474 MCQs)</span>
+          <span>EDU101 • EDU201 • EDU301 • EDU402 • EDU405 (610 MCQs)</span>
           <span>vu-exam-preparation.vercel.app</span>
         </div>
       </div>
