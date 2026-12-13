@@ -49,9 +49,18 @@ export const COURSES: CourseMeta[] = [
     code: "EDU405",
     title: "Classroom Assessment",
     category: "Mid-Term",
-    totalQuestions: 136,
+    totalQuestions: 73,
     dataPath: "/data/midterm/edu405.json",
-    examScope: "Topics 1–30 • Lectures 1–7",
+    examScope: "Quizzes 1 & 2 • Topic-Wise Bank",
+  },
+  {
+    id: "psy406-midterm",
+    code: "PSY406",
+    title: "Educational Psychology",
+    category: "Mid-Term",
+    totalQuestions: 126,
+    dataPath: "/data/midterm/psy406.json",
+    examScope: "Quizzes 1 & 2 • Lessons 1–21",
   },
 ];
 

@@ -8,7 +8,8 @@
 - EDU201 (Learning Theories — Mid-Term, 108 MCQs): https://vu-exam-preparation.vercel.app/course/edu201-midterm
 - EDU301 (General Methods of Teaching — Mid-Term, 136 MCQs): https://vu-exam-preparation.vercel.app/course/edu301-midterm
 - EDU402 (Curriculum Development — Mid-Term, 149 MCQs): https://vu-exam-preparation.vercel.app/course/edu402-midterm
-- EDU405 (Classroom Assessment — Mid-Term, 136 MCQs): https://vu-exam-preparation.vercel.app/course/edu405-midterm
+- EDU405 (Classroom Assessment — Mid-Term, 73 MCQs): https://vu-exam-preparation.vercel.app/course/edu405-midterm
+- PSY406 (Educational Psychology — Mid-Term, 126 MCQs): https://vu-exam-preparation.vercel.app/course/psy406-midterm
 
 ## Key Features for Students
 - **Zero-friction practice:** Open any subject and start immediately with no account required; progress saves automatically in browser localStorage.
